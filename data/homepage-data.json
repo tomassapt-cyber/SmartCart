@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T14:02:45.610Z",
-  "seed_total_products": 105878,
+  "generated_at": "2026-11-29T11:41:12.379Z",
+  "seed_total_products": 105879,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -250,11 +250,11 @@
     },
     {
       "name": "Isdin",
-      "products": 823
+      "products": 824
     },
     {
       "name": "Avène",
-      "products": 813
+      "products": 812
     },
     {
       "name": "Nivea",
@@ -262,7 +262,7 @@
     },
     {
       "name": "La Roche-Posay",
-      "products": 789
+      "products": 790
     }
   ],
   "telegram_alerts": [
@@ -296,7 +296,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 72128,
+    "products": 72117,
     "avg_savings_pct": 29
   },
   "shard_version": "",
