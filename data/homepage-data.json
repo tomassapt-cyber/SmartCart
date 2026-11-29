@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T11:41:12.379Z",
-  "seed_total_products": 105879,
+  "generated_at": "2026-11-29T14:05:43.241Z",
+  "seed_total_products": 105861,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -234,7 +234,7 @@
   "top_brands": [
     {
       "name": "Clarins",
-      "products": 908
+      "products": 909
     },
     {
       "name": "Essence",
@@ -250,7 +250,7 @@
     },
     {
       "name": "Isdin",
-      "products": 824
+      "products": 825
     },
     {
       "name": "Avène",
@@ -262,7 +262,7 @@
     },
     {
       "name": "La Roche-Posay",
-      "products": 790
+      "products": 789
     }
   ],
   "telegram_alerts": [
