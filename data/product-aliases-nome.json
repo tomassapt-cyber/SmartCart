@@ -1,6 +1,6 @@
 {
  "_comment": "Gerado por scripts/aliases-nome.js — fichas pequenas (1–3 lojas) que são o mesmo produto que uma ficha com mais lojas, pela marca, tamanho e nome (sem CNP). Aplicado na publicação por scripts/dedup-ean-variants.js, depois dos aliases manuais, dos sintéticos e dos do CNP, que mandam. Não editar à mão: corrigir as regras ou acrescentar um par manual.",
- "_gerado": "2026-11-22",
+ "_gerado": "2026-11-29",
  "0018084844601": {
   "aliases": [
    "018084051979"
@@ -105,6 +105,14 @@
    "TIGI Bed Head Dumb Blonde Condicionador Reconstrutor 750ml (2) ⇄ BED HEAD DUMB BLONDE reconstructor 750 ml (3) · 0.83"
   ]
  },
+ "072239314876": {
+  "aliases": [
+   "0072239314876"
+  ],
+  "reason": [
+   "Dr Brown's Cheers 360 Copo Sem Bocal 300ml Azul 9m+ (2) ⇄ Dr Browns Cheers 360º Copo Sem Bocal - 300ml (Azul) 9meses+ (4) · 0.63"
+  ]
+ },
  "0729238191129": {
   "aliases": [
    "729238191129"
@@ -143,14 +151,6 @@
   ],
   "reason": [
    "Strivectin SD Advanced Plus Creme Hidratante Intensiva Antirrugas 118ml (2) ⇄ StriVectin SD Advanced Plus Creme hidratante antirrugas intensivo 118 ml (3) · 1.00"
-  ]
- },
- "0816378020416": {
-  "aliases": [
-   "816378020416"
-  ],
-  "reason": [
-   "DS Revita Shampoo Revitalizante Antiqueda de Cabelo, 205 ml (1) ⇄ Ds Laboratories Revita Champô Estimulante para a Queda de Cabelo, 205 ml (2) · 0.67"
   ]
  },
  "083078020446": {
@@ -195,14 +195,6 @@
   ],
   "reason": [
    "Olaplex Nº4P Blonde Enhancer Shampoo Tonalizante 1000ml (3) ⇄ Shampoo Tonalizante Olaplex No. 4P Blonde Enhancer 1000 ml (5) · 0.83"
-  ]
- },
- "085805066925": {
-  "aliases": [
-   "0085805066925"
-  ],
-  "reason": [
-   "Elizabeth Arden Green Tea energizing bath and gel shower 500 ml (3) ⇄ Elizabeth Arden Green Tea Bath & Shower Gel 500 ml (5) · 0.80"
   ]
  },
  "085805190903": {
@@ -283,6 +275,14 @@
   ],
   "reason": [
    "Roc Leite Desmaquilhante Multiaction 400 ml (2) ⇄ Roc lait démaquillant multi-action (5) · 0.75"
+  ]
+ },
+ "2008648722610": {
+  "aliases": [
+   "5600797592099"
+  ],
+  "reason": [
+   "SVR Topialyse Baume Protect+ 400ml + OFERTA Óleo Lavante 200ml (2) ⇄ SVR Topialyse Baume Protect 400ml + Oferta Óleo Lavante 200ml (4) · 1.00"
   ]
  },
  "2100000091911": {
@@ -402,7 +402,7 @@
    "sweetcare-ducray-elution-shampoo-dermoprotetor-cou"
   ],
   "reason": [
-   "Elution Shampoo Dermoprotetor  (3) ⇄ Ducray Elution Champô 400mL (12) · 0.67"
+   "Elution Shampoo Dermoprotetor  (3) ⇄ Ducray Elution Champô 400mL (13) · 0.67"
   ]
  },
  "3282770141214": {
@@ -450,7 +450,7 @@
    "3282770205664"
   ],
   "reason": [
-   "Ducray Kertyol Pso Balsamo X 400 Ml . (1) ⇄ Ducray Kertyol P.S.O. Bálsamo 400ml (11) · 0.67"
+   "Ducray Kertyol Pso Balsamo X 400 Ml . (2) ⇄ Ducray Kertyol P.S.O. Bálsamo 400ml (11) · 0.67"
   ]
  },
  "3282770148527": {
@@ -700,7 +700,7 @@
    "bairro-saude-lazartigue-clear-champo-antipelicular-intensivo-fa"
   ],
   "reason": [
-   "Lazartigue Clear Champô Antipelicular Intensivo Fase 1 250ml (1) ⇄ Clear Intensive Shampoo (15) · 0.60"
+   "Lazartigue Clear Champô Antipelicular Intensivo Fase 1 250ml (1) ⇄ Clear Intensive Shampoo (16) · 0.60"
   ]
  },
  "3372290001843": {
@@ -733,14 +733,6 @@
   ],
   "reason": [
    "Payot My Payot Creme Vitaminado Éclat 50 ml (1) ⇄ Payot My Payot Crème Vitaminée Eclat 50 ml (2) · 1.00"
-  ]
- },
- "3401340652787": {
-  "aliases": [
-   "3401399373817"
-  ],
-  "reason": [
-   "BIODERMA Atoderm Pp Bals Emoliente | 200 Ml (2) ⇄ Atoderm Bioderma PP Bálsamo Emoliente - 200ml (16) · 1.00"
   ]
  },
  "3401360192546": {
@@ -788,7 +780,7 @@
    "wells-8575764"
   ],
   "reason": [
-   "Excellage Nt Creme Recharge 50Ml Esthede (1) ⇄ Esthederm Excellage Creme Recarga - 50 mL (20) · 0.60"
+   "Excellage Nt Creme Recharge 50Ml Esthede (1) ⇄ Esthederm Excellage Creme Recarga - 50 mL (21) · 0.60"
   ]
  },
  "3474636920273": {
@@ -964,7 +956,7 @@
    "cosmeticfan-filorga-global-repair-cr-olhos-lab-15ml"
   ],
   "reason": [
-   "Filorga Global Repair Cr Olhos/Lab 15Ml (1) ⇄ Filorga Global-Repair Contorno de Olhos e Lábios 15 ml (26) · 1.00"
+   "Filorga Global Repair Cr Olhos/Lab 15Ml (1) ⇄ Filorga Global-Repair Contorno de Olhos e Lábios 15 ml (27) · 1.00"
   ]
  },
  "3540550017273": {
@@ -1204,7 +1196,7 @@
    "8470001847270"
   ],
   "reason": [
-   "Urgo Verrugas Res Caneta Ac Tricloroac 2ml (2) ⇄ Urgo Verrugas Resistentes Caneta Ácido Tricloroacético - 2ml (13) · 0.67"
+   "Urgo Verrugas Res Caneta Ac Tricloroac 2ml (2) ⇄ Urgo Verrugas Resistentes Caneta Ácido Tricloroacético - 2ml (14) · 0.67"
   ]
  },
  "3666057288197": {
@@ -1229,14 +1221,6 @@
   ],
   "reason": [
    "Topicrem MELA Creme de Noite Antimanchas Peeling 40 ml (1) ⇄ Topicrem Mela Creme Noturno Peeling Anti-Manchas 40 ml (10) · 1.00"
-  ]
- },
- "3701129802083": {
-  "aliases": [
-   "3401341329688"
-  ],
-  "reason": [
-   "Bioderma Atoderm Intensive Creme Facial 75ml (3) ⇄ Atoderm Intensive Facial (27) · 0.75"
   ]
  },
  "3701129803820": {
@@ -1292,7 +1276,7 @@
    "farmaciapt-lierac-premium-protetor-uv-longevidade-spf50-30ml"
   ],
   "reason": [
-   "Lierac Premium Protetor UV Longevidade SPF50+ 30ml (1) ⇄ Lierac Premium UV Longevity Fluid SPF50+ - 30ml (17) · 0.80"
+   "Lierac Premium Protetor UV Longevidade SPF50+ 30ml (1) ⇄ Lierac Premium UV Longevity Fluid SPF50+ - 30ml (18) · 0.80"
   ]
  },
  "4001638088039": {
@@ -1750,7 +1734,7 @@
    "4067971076249"
   ],
   "reason": [
-   "Schwarzkopf Professional Moisture Kick Amaciador em spray 200 ml (1) ⇄ Schwarzkopf BC Moisture Kick Spray Condicionador 200ml (2) · 0.80"
+   "Schwarzkopf Professional Moisture Kick Amaciador em spray 200 ml (1) ⇄ Schwarzkopf BC Moisture Kick Spray Condicionador 200ml (4) · 0.80"
   ]
  },
  "4067971178479": {
@@ -1758,7 +1742,7 @@
    "4067971076607"
   ],
   "reason": [
-   "Spray Acondicionador Color Freeze (3) ⇄ Schwarzkopf BC Color Freeze Spray Condicionador 200ml (4) · 0.67"
+   "Spray Acondicionador Color Freeze (3) ⇄ Schwarzkopf BC Color Freeze Spray Condicionador 200ml (5) · 0.67"
   ]
  },
  "4068359105346": {
@@ -1798,7 +1782,7 @@
    "farmaciagarcia-shiseido-fino-premium-hair-oil-70ml"
   ],
   "reason": [
-   "Shiseido Fino Premium Hair Oil 70ml (1) ⇄ Shiseido Fino Premium Touch Hair Oil 70ml (7) · 0.80"
+   "Shiseido Fino Premium Hair Oil 70ml (1) ⇄ Shiseido Fino Premium Touch Hair Oil 70ml (8) · 0.80"
   ]
  },
  "5055382314561": {
@@ -1975,14 +1959,6 @@
   ],
   "reason": [
    "BIO-OIL GEL P/ PELE SECA X 50 ML . (3) ⇄ Bio-Oil Gel para Pele Seca 50ml (23) · 1.00"
-  ]
- },
- "5609380022166": {
-  "aliases": [
-   "vidamais-barral-dermaprote-bals-reparador-10-ml"
-  ],
-  "reason": [
-   "Barral Dermaprote Bals Reparador 10 Ml (1) ⇄ Barral DermaProtect Bálsamo Reparador 10ml (10) · 1.00"
   ]
  },
  "5701943102251": {
@@ -2230,7 +2206,7 @@
    "farmaciaideal-medela-balsamo-organico-mamilos-40g"
   ],
   "reason": [
-   "MEDELA BALSAMO ORGANICO MAMILOS 40G (1) ⇄ Medela Organic Bálsamo Mamilos Dupla Ação 40g (17) · 0.60"
+   "MEDELA BALSAMO ORGANICO MAMILOS 40G (1) ⇄ Medela Organic Bálsamo Mamilos Dupla Ação 40g (18) · 0.60"
   ]
  },
  "7610700008706": {
@@ -2432,7 +2408,7 @@
    "wells-7383162"
   ],
   "reason": [
-   "Retinol Anti-Wrinkle Cream (2) ⇄ Crema Retinol (6) · 0.67"
+   "Retinol Anti-Wrinkle Cream (2) ⇄ Crema Retinol (7) · 0.67"
   ]
  },
  "8411047108338": {
@@ -2549,6 +2525,22 @@
    "Isdin Deo Sensitive 48H, Desodorizante Roll-On sem álcool, 50 ml (1) ⇄ Isdin Lambda Control Deo Sensitive 48H Desodorizante Roll-on sem Álcool 50 ml (28) · 0.78"
   ]
  },
+ "8429449016267": {
+  "aliases": [
+   "farmatogo-naturtint-hair-food-mascara-chia-protecao-150ml"
+  ],
+  "reason": [
+   "Naturtint Hair Food Máscara Chia Proteção 150ml (1) ⇄ Naturtint Máscara Capilar Chia 150 ml (2) · 0.60"
+  ]
+ },
+ "8429449016274": {
+  "aliases": [
+   "farmatogo-naturtint-hair-food-mascara-goji-revitalizante-150"
+  ],
+  "reason": [
+   "Naturtint Hair Food Máscara Goji Revitalizante 150ml (1) ⇄ Naturtint Máscara Capilar Goji 150 ml (3) · 0.60"
+  ]
+ },
  "8431166180114": {
   "aliases": [
    "8431166182996"
@@ -2605,14 +2597,6 @@
    "Creme Hidratante de Aveia Green Corners, 280 ml (1) ⇄ Creme Hidratante de Aveia Green Cornerss Care 280 ml (2) · 0.75"
   ]
  },
- "8445290612250": {
-  "aliases": [
-   "7613287781734"
-  ],
-  "reason": [
-   "Vital Proteins Collag Pept Po Neut 567g Colagenio (3) ⇄ VITAL PROTEINS COLLAGEN PEPTIDOS PO NEUTRO 567G (11) · 0.80"
-  ]
- },
  "8470001848376": {
   "aliases": [
    "3202800124318"
@@ -2651,6 +2635,14 @@
   ],
   "reason": [
    "Neostrata Resurface Espuma de Limpeza 125ml (2) ⇄ NeoStrata Resurface Espuma de Limpeza Glicólica 125ml (8) · 0.75"
+  ]
+ },
+ "8470003062749": {
+  "aliases": [
+   "sweetcare-sesderma-sebovalis-shampoo-tratamento-de"
+  ],
+  "reason": [
+   "Sebovalis Shampoo de Tratamento (2) ⇄ Sesderma Sebovalis Champô Tratamento Caspa e Seborreia 200ml (2) · 0.60"
   ]
  },
  "8470003248211": {
@@ -2796,7 +2788,7 @@
    "0876120003883"
   ],
   "reason": [
-   "Novex Máscara Capilar Estilo AfroHair 1kg (2) ⇄ Máscara Capilar Novex Afro Hair 1Kg (9) · 0.75"
+   "Novex Máscara Capilar Estilo AfroHair 1kg (2) ⇄ Máscara Capilar Novex Afro Hair 1Kg (10) · 0.75"
   ]
  },
  "8770198130736": {
@@ -2812,7 +2804,7 @@
    "8800289468001"
   ],
   "reason": [
-   "Creme Rosto Medicube Collagen Jelly 50ml (2) ⇄ Medicube Collagen Jelly Cream Creme-Gel 50ml (3) · 0.60"
+   "Creme Rosto Medicube Collagen Jelly 50ml (2) ⇄ Medicube Collagen Jelly Cream Creme-Gel 50ml (4) · 0.60"
   ]
  },
  "8800289461279": {
@@ -2820,7 +2812,7 @@
    "8800256115174"
   ],
   "reason": [
-   "Medicube Glutathione Glow Sérum 30g (2) ⇄ medicube Age-R Glutathione Glow Serum (8) · 0.75"
+   "Medicube Glutathione Glow Sérum 30g (2) ⇄ medicube Age-R Glutathione Glow Serum (10) · 0.75"
   ]
  },
  "8800289469350": {
@@ -2836,7 +2828,15 @@
    "8800289461989"
   ],
   "reason": [
-   "Medicube Rosemary PDRN Hair & Scalp Condicionador Fortificante 250ml (1) ⇄ Rosemary PDRN Hair & Scalp Conditioner 250ml (2) · 0.83"
+   "Medicube Rosemary PDRN Hair & Scalp Condicionador Fortificante 250ml (1) ⇄ Rosemary PDRN Hair & Scalp Conditioner 250ml (4) · 0.83"
+  ]
+ },
+ "8806133616536": {
+  "aliases": [
+   "8806133615058"
+  ],
+  "reason": [
+   "Dr.Ceuracle Vegan Kombucha Tea Gel Cream (2) ⇄ Dr.Ceuracle Gel-Creme de Chá Vegan Kombuchá 75 ml (3) · 0.67"
   ]
  },
  "8809255786552": {
@@ -2852,7 +2852,7 @@
    "8809525936229"
   ],
   "reason": [
-   "Black Rice Toner 150ml (1) ⇄ I'm From Black Rice Tónico 150ml (2) · 1.00"
+   "Black Rice Toner 150ml (1) ⇄ I'm From Black Rice Tónico 150ml (3) · 1.00"
   ]
  },
  "8809581074767": {
@@ -2860,7 +2860,7 @@
    "8809525936274"
   ],
   "reason": [
-   "Rice Toner 150ml (2) ⇄ Tónico Rice Toner · I'm from (4) · 1.00"
+   "Rice Toner 150ml (2) ⇄ Tónico Rice Toner · I'm from (5) · 1.00"
   ]
  },
  "8809598453043": {
@@ -2876,7 +2876,7 @@
    "8809598450547"
   ],
   "reason": [
-   "Limpador Facial Espuma Calmante AC Collection (2) ⇄ Cosrx Espuma de limpeza calmante AC Collection 150 ml (10) · 0.83"
+   "Limpador Facial Espuma Calmante AC Collection (3) ⇄ Cosrx Espuma de limpeza calmante AC Collection 150 ml (10) · 0.83"
   ]
  },
  "8809640730696": {
@@ -2884,15 +2884,7 @@
    "8809640734670"
   ],
   "reason": [
-   "Anua Heartleaf 70% Creme Calmante Intenso 50ml (3) ⇄ Anua Heartleaf 70% Intense Creme Calmante 50ml (4) · 1.00"
-  ]
- },
- "8809640736117": {
-  "aliases": [
-   "8809640735813"
-  ],
-  "reason": [
-   "Anua 8 Gel de Limpeza Hidratante com Ácido Hialurónico 150ml (3) ⇄ Anua 8 Hyaluronic Acid Moisturizing Gentle Gel Cleanser 150ml (9) · 1.00"
+   "Anua Heartleaf 70% Creme Calmante Intenso 50ml (3) ⇄ Anua Heartleaf 70% Intense Creme Calmante 50ml (5) · 1.00"
   ]
  },
  "8809640739002": {
@@ -2900,7 +2892,15 @@
    "8809640737251"
   ],
   "reason": [
-   "ANUA 3 Ceramide Panthenol Moisture Barrier Creme Hidratante 100ml (2) ⇄ Ceramide Panthenol Moisture Barrier Cream (6) · 1.00"
+   "ANUA 3 Ceramide Panthenol Moisture Barrier Creme Hidratante 100ml (3) ⇄ Ceramide Panthenol Moisture Barrier Cream (6) · 1.00"
+  ]
+ },
+ "8809663751500": {
+  "aliases": [
+   "8809587521135"
+  ],
+  "reason": [
+   "Collagen Power Firming Eye Cream     (3) ⇄ Mizon Creme de olhos reafirmante Collagen Power 25 ml (4) · 1.00"
   ]
  },
  "8809663751524": {
@@ -2916,7 +2916,7 @@
    "8809429956095"
   ],
   "reason": [
-   "Beta-Glucan Power Moisture Serum (2) ⇄ IUNIK Beta-Glucan Power Moisture Sérum Hidratante 50ml (4) · 0.83"
+   "Beta-Glucan Power Moisture Serum (2) ⇄ IUNIK Beta-Glucan Power Moisture Sérum Hidratante 50ml (5) · 0.83"
   ]
  },
  "8809738316139": {
@@ -2924,7 +2924,7 @@
    "farmaciagarcia-27-beauty-of-joseon-revive-eye-serum-ginseng-retin"
   ],
   "reason": [
-   "Beauty of Joseon Revive Eye Sérum 30ml (1) ⇄ Beauty of Joseon Revive Sérum 30 ml (19) · 0.67"
+   "Beauty of Joseon Revive Eye Sérum 30ml (1) ⇄ Beauty of Joseon Revive Sérum 30 ml (20) · 0.67"
   ]
  },
  "8809747940776": {
@@ -2932,7 +2932,7 @@
    "8806150614485"
   ],
   "reason": [
-   "MISSHA Complexidade Perfect Cover BB Cream SPF 42 Nr.27 Honey Beige / 50 ml (1) ⇄ Missha M Perfect Cover BB Creme SPF42 27 Honey Beige 50ml (5) · 0.78"
+   "MISSHA Complexidade Perfect Cover BB Cream SPF 42 Nr.27 Honey Beige / 50 ml (2) ⇄ Missha M Perfect Cover BB Creme SPF42 27 Honey Beige 50ml (5) · 0.78"
   ]
  },
  "8809835060584": {
@@ -2940,15 +2940,7 @@
    "8809835061086"
   ],
   "reason": [
-   "Cica Calming Sérum (3) ⇄ Cica Sérum Calmante (6) · 1.00"
-  ]
- },
- "8809835060911": {
-  "aliases": [
-   "8809835062397"
-  ],
-  "reason": [
-   "Tocobo - Mint Cooling Lip Mask - Moisturising and Regenerating Lip Mask - 20ml (1) ⇄ TOCOBO Mint Cooling Lip Mask (2) · 0.67"
+   "Cica Calming Sérum (3) ⇄ Cica Sérum Calmante (7) · 1.00"
   ]
  },
  "8809913830191": {
@@ -2964,15 +2956,15 @@
    "8809913830313"
   ],
   "reason": [
-   "SKIN1004 Madagascar Centella Probio-Cica Bakuchiol Eye Cream (3) ⇄ Madagascar Centella Probio-Cica Bakuchiol Contorno de Olhos (9) · 0.86"
+   "SKIN1004 Madagascar Centella Probio-Cica Bakuchiol Eye Cream (3) ⇄ Madagascar Centella Probio-Cica Bakuchiol Contorno de Olhos (10) · 0.86"
   ]
  },
- "8809913830931": {
+ "8809913831129": {
   "aliases": [
-   "8809913833116"
+   "8809913830122"
   ],
   "reason": [
-   "SKIN1004 Tone Brightening Glow Mask (3) ⇄ SKIN1004 Madagascar Centella Tone Brightening Glow Mask (5) · 0.67"
+   "SKIN1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum Twin Pack (3) ⇄ SKIN1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum 50ml x 2ea (Twin Pack) (4) · 0.91"
   ]
  },
  "8809937361718": {
@@ -2988,7 +2980,15 @@
    "8809968133100"
   ],
   "reason": [
-   "Beauty of Joseon Cuidados Calming Barrier Serum Green Tea-HA™ + Panthenol 30 ml (1) ⇄ Beauty of Joseon Calming Serum Green Tea + Panthenol (2) · 0.71"
+   "Beauty of Joseon Cuidados Calming Barrier Serum Green Tea-HA™ + Panthenol 30 ml (2) ⇄ Beauty of Joseon Calming Serum Green Tea + Panthenol (4) · 0.71"
+  ]
+ },
+ "8809968131052": {
+  "aliases": [
+   "8809968130895"
+  ],
+  "reason": [
+   "Beauty of Joseon Glow Sérum Facial Iluminador de Própolis e Niacinamida 60ml (2) ⇄ Glow Serum - Propolis & Niacinamide 60ml (4) · 0.67"
   ]
  },
  "882381004644": {

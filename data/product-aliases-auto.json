@@ -8,7 +8,7 @@
   ]
  },
  "_comment": "Gerado por scripts/aliases-sinteticos.js — fichas sem EAN (código de loja) que são o mesmo produto que uma ficha com EAN. Aplicado na publicação por scripts/dedup-ean-variants.js, depois dos aliases manuais (data/product-aliases.json), que mandam. Não editar à mão: corrigir as regras ou acrescentar um par manual.",
- "_gerado": "2026-11-22",
+ "_gerado": "2026-11-29",
  "0020714382742": {
   "aliases": [
    "sweetcare-clinique-men-age-defense-contorno-olhos-"
@@ -555,14 +555,6 @@
    "Prodigieuse Hyalu Boost Sérum Antimanchas ⇄ Nuxe Prodigieuse Hyalu Boost Sérum éclat anti taches (0.83)"
   ]
  },
- "3264680047275": {
-  "aliases": [
-   "wells-472964"
-  ],
-  "reason": [
-   "Super Serum Longevity ⇄ Nuxe Super Serum [10] Longevity 50mL (1.00)"
-  ]
- },
  "3264680048104": {
   "aliases": [
    "wells-7652013"
@@ -577,6 +569,14 @@
   ],
   "reason": [
    "Bruma Corpo e Cabelo Sensual Era ⇄ Nuxe Bruma Perfumada Corpo e Cabelo Sensual Era (0.83)"
+  ]
+ },
+ "3264680048951": {
+  "aliases": [
+   "byfarma-nuxe-sun-stick-serum-fps50-25g"
+  ],
+  "reason": [
+   "Nuxe Sun Stick Sérum FPS50+ 25g ⇄ Nuxe Sun Sérum Stick Solar SPF50+ 25g (1.00)"
   ]
  },
  "3274872451605": {
@@ -681,6 +681,14 @@
   ],
   "reason": [
    "René Furterer Initia Gel Duche 200ml ⇄ Rene Furterer Initia Gel de banho refrescante, 200ml. (0.75)"
+  ]
+ },
+ "3282770100891": {
+  "aliases": [
+   "byfarma-avene-cleanance-hydra-creme-suavizante-40ml"
+  ],
+  "reason": [
+   "Avène Cleanance Hydra Creme Suavizante 40 mL ⇄ Avène Cleanance Hydra Creme Hidratante e Suavizante 40 ml (1.00)"
   ]
  },
  "3282770105131": {
@@ -971,14 +979,6 @@
   ],
   "reason": [
    "Kelual Squanorm Refresh Anticaspa Shampoo ⇄ Ducray Kelual-Squanorm Shampoo Refresh Anticaspa Purificante 200ml (0.83)"
-  ]
- },
- "3282771001547": {
-  "aliases": [
-   "dermis-avene-hyaluron-proc-serum-peeling-30ml"
-  ],
-  "reason": [
-   "Avène Hyaluron Activ Procedure Sérum Peeling 30ml ⇄ Avene Hyaluron Procedure Serum Peeling 30ml (0.80)"
   ]
  },
  "3282779039499": {
@@ -1435,14 +1435,6 @@
    "Lazartigue Pré-Champô Purificante Regulador 75ml ⇄ Lazartigue Pré Shampoo Purificante 75ml (0.75)"
   ]
  },
- "3372290143024": {
-  "aliases": [
-   "farmaciagarcia-lazartigue-stronger-serum-antiqueda-fortificante-5"
-  ],
-  "reason": [
-   "Lazartigue Stronger Sérum Antiqueda Fortificante 50ml ⇄ Lazartigue Stronger Serum Fortificante 50mL (0.75)"
-  ]
- },
  "3372290143123": {
   "aliases": [
    "farmaciagarcia-lazartigue-thicker-serum-antiqueda-redensificante-"
@@ -1515,22 +1507,6 @@
    "Nutri-Filler Creme Nutritivo e Reconstituite  ⇄ Filorga Nutri-Filler Creme Nutritivo 50ml (0.75)"
   ]
  },
- "3401320541643": {
-  "aliases": [
-   "farmaciagarcia-svr-spirial-cr-transpir-50-ml"
-  ],
-  "reason": [
-   "SVR Spirial Creme Anti-Transpirante 50 ml ⇄ SVR Spirial Creme Transpirante 50mL (1.00)"
-  ]
- },
- "3401326466056": {
-  "aliases": [
-   "sweetcare-svr-spirial-bille-roll-antitranspirante-"
-  ],
-  "reason": [
-   "Spirial Desodorizante Antitranspirante Roll-On ⇄ SVR SPIRIAL DEO ROLL ON 50ML 2=1 (1.00)"
-  ]
- },
  "3401340652619": {
   "aliases": [
    "wells-4874471"
@@ -1577,14 +1553,6 @@
   ],
   "reason": [
    "Máscara Facial Super Hidratante Hydra-Filler ⇄ Filorga Máscara Super Hidratante Hydra-Filler 23 gr (0.80)"
-  ]
- },
- "3401360237575": {
-  "aliases": [
-   "sweetcare-svr-densitum-bi-serum-anti-gravidade-den"
-  ],
-  "reason": [
-   "Densitium Bi-Sérum Volume ⇄ Densitium Bi-Serum (0.75)"
   ]
  },
  "3401381328825": {
@@ -1715,6 +1683,14 @@
   ],
   "reason": [
    "Solaire Into Repair Protetor Solar Antirrugas Refirmante para Rosto  ⇄ Institut Esthederm After Sun Repair Firming Anti-Wrinkle Face Care 50ml (0.71)"
+  ]
+ },
+ "3461020017923": {
+  "aliases": [
+   "sweetcare-institut-esthederm-osmoclean-gel-limpeza"
+  ],
+  "reason": [
+   "Osmoclean Gel de Limpeza ⇄ Gel de limpeza purificante OSMOCLEAN (0.75)"
   ]
  },
  "3461022002118": {
@@ -2095,6 +2071,14 @@
    "MUSTELA SOLAR LT SPF50+ 100ML ⇄ Mustela Solar Lt Spf50+ 100ml Nf (0.75)"
   ]
  },
+ "3504105033798": {
+  "aliases": [
+   "wells-7734698"
+  ],
+  "reason": [
+   "Creme Anti-Estrias ⇄ Mustela Creme de Estrias 250ml (1.00)"
+  ]
+ },
  "3504105033897": {
   "aliases": [
    "sweetcare-mustela-maternidade-creme-prevencao-estr",
@@ -2127,14 +2111,6 @@
   ],
   "reason": [
    "Lierac Lift Integral Creme Remodelante 50ml ⇄ LIERAC LIFT INTEGRAL CREME TENSOR REMODELANTE 50 ML (0.80)"
-  ]
- },
- "3508240002299": {
-  "aliases": [
-   "cosmeticfan-lierac-lift-integral-serum-tensor-contorno-de-olho"
-  ],
-  "reason": [
-   "LIERAC LIFT INTEGRAL Sérum tensor contorno de olhos e pálpebras 15ml ⇄ Lierac Lift Integral Sérum Contorno Olhos e Pálpebras 15ml (0.83)"
   ]
  },
  "3522930000693": {
@@ -2235,14 +2211,6 @@
   ],
   "reason": [
    "Caudalie Vinoperfect Creme Noite Glicolico 50mL ⇄ Vinoperfect Creme de Noite Glicólico Antimanchas - 50ml - Caudalie (0.80)"
-  ]
- },
- "352293000524": {
-  "aliases": [
-   "sweetcare-caudalie-premier-cru-contorno-olhos-anti"
-  ],
-  "reason": [
-   "Premier Cru Contorno de Olhos 15mL + Creme 15mL + Sérum 10mL ⇄ Caudalie Premier Cru Creme olhos 15mL + Serum 10 + Creme 15mL (1.00)"
   ]
  },
  "3522930005810": {
@@ -3467,14 +3435,6 @@
    "Oléo Lavante Relipidante Topialyse Micelar ⇄ SVR Topialyse Óleo Lavante Micelar 400ml (0.80)"
   ]
  },
- "3662361002467": {
-  "aliases": [
-   "sweetcare-svr-densitum-rico-creme-refirmante-pele-"
-  ],
-  "reason": [
-   "Densitium Creme Rico Refirmante ⇄ Densitium Crème Riche (0.75)"
-  ]
- },
  "3662361002566": {
   "aliases": [
    "wells-8794781"
@@ -3617,14 +3577,6 @@
   ],
   "reason": [
    "SOS Lashes Serum Mascara     ⇄ SOS Lashes Serum (0.75)"
-  ]
- },
- "3666057098024": {
-  "aliases": [
-   "sweetcare-clarins-creme-rico-hidratante-muito-seca"
-  ],
-  "reason": [
-   "Hydra Essentiel [HA2] Crème Riche Désaltérante  ⇄ Hydra Essentiel Crème Riche Désaltérante (0.83)"
   ]
  },
  "3666057139987": {
@@ -3887,6 +3839,14 @@
    "Champô Reparador Délice de Karité ⇄ Champô Reparador com Karité (0.75)"
   ]
  },
+ "3760100183405": {
+  "aliases": [
+   "wells-7631597"
+  ],
+  "reason": [
+   "Esfoliante de Corpo Monoi à la Folie ⇄ Evoluderm Esfoliante Corporal Estimulante Monoï à la Folie 150ml (0.80)"
+  ]
+ },
  "3760100183412": {
   "aliases": [
    "wells-7631588"
@@ -3951,12 +3911,28 @@
    "Creme de Mãos Calmante com Aloe Vera ⇄ Creme De Mãos Evoluderm Aloe Vera 30 ml (0.80)"
   ]
  },
+ "3760100683806": {
+  "aliases": [
+   "wells-7731058"
+  ],
+  "reason": [
+   "Creme de Mãos Calmante com Lavanda ⇄ Creme De Mãos Evoluderm Lavanda 30 ml (0.75)"
+  ]
+ },
  "3760100683813": {
   "aliases": [
    "wells-7731057"
   ],
   "reason": [
    "Creme de Mãos Refrescate com Limão ⇄ Creme De Mãos Evoluderm Limão 30 ml (0.75)"
+  ]
+ },
+ "3760100689389": {
+  "aliases": [
+   "wells-8910146"
+  ],
+  "reason": [
+   "Glow Cream Vitamin C ⇄ Evoluderm Vitamin C Glow Creme de Rosto, 50 ml (0.75)"
   ]
  },
  "3760141876915": {
@@ -3997,6 +3973,22 @@
   ],
   "reason": [
    "Gel de Limpeza Purificante para Rosto  ⇄ Etat Pur Gel de Limpeza Purificante 200mL (0.75)"
+  ]
+ },
+ "3760420250450": {
+  "aliases": [
+   "wells-8910143"
+  ],
+  "reason": [
+   "Micellar Foam Aloe Vera ⇄ Evoluderm Espuma Micelar Aloé Vera 150ml (0.75)"
+  ]
+ },
+ "3760420250795": {
+  "aliases": [
+   "wells-8910144"
+  ],
+  "reason": [
+   "Acid Hyaluronic Serum Plumping ⇄ Sérum Hyaluronic Acid (0.75)"
   ]
  },
  "3800225901383": {
@@ -5483,6 +5475,14 @@
    "Curl Shampoo Hidratante ⇄ Bumble and bumble Bb. Curl Moisturizing Shampoo (0.75)"
   ]
  },
+ "694419301348": {
+  "aliases": [
+   "sweetcare-footlogix-hydrating-hands-mousse-hidrata"
+  ],
+  "reason": [
+   "Hydrating Hands Mousse para Mãos ⇄ Footlogix Mousse Hidratante para Mãos 125ml (1.00)"
+  ]
+ },
  "7290013627216": {
   "aliases": [
    "druni-weightless-hydrating-mask-moroccanoil-ma"
@@ -5521,6 +5521,14 @@
   ],
   "reason": [
    "Bio-Performance Micro-Click Sérum Concentrado ⇄ Shiseido Bio-Performance Micro-Click Concentrate 1,4 ml (0.83)"
+  ]
+ },
+ "729238227293": {
+  "aliases": [
+   "wells-8904212"
+  ],
+  "reason": [
+   "Power Infusing Hand Cream ⇄ Shiseido Ultimune Power Infusing Hand Cream (0.80)"
   ]
  },
  "732013301194": {
@@ -5669,12 +5677,36 @@
    "Firming Body Creme Refirmante de Corpo  ⇄ Shiseido Global Body Care Firming Body Cream (0.75)"
   ]
  },
+ "768614212331": {
+  "aliases": [
+   "wells-8014387"
+  ],
+  "reason": [
+   "Loção Protetor Solar SPF 30 Expert ⇄ Expert Sun Protector Lotion SPF 30 (0.80)"
+  ]
+ },
+ "768614212348": {
+  "aliases": [
+   "wells-8014383"
+  ],
+  "reason": [
+   "Creme Rosto Protetor Solar SPF 50+ Expert ⇄ Expert Sun Protector Face Cream SPF 50+ (0.83)"
+  ]
+ },
  "768614212553": {
   "aliases": [
    "sweetcare-shiseido-future-solution-lx-espuma-limpe"
   ],
   "reason": [
    "Future Solution LX Espuma de Limpeza Extra Rica ⇄ Shiseido Future Solution LX Extra Rich Cleansing Foam 125 ml (0.86)"
+  ]
+ },
+ "768614224471": {
+  "aliases": [
+   "wells-482806"
+  ],
+  "reason": [
+   "Power Infusing Serum Refill ⇄ Shiseido Ultimune Power Infusing Serum Recarga / 50 ml (0.80)"
   ]
  },
  "7750075021532": {
@@ -6631,6 +6663,14 @@
    "Anti-Hair Loss Prep Shampoo ⇄ Champô antiqueda Sensilis Prep 250 ml (0.75)"
   ]
  },
+ "8428749013822": {
+  "aliases": [
+   "sweetcare-sensilis-origin-pro-egf-5-creme-anti-ida"
+  ],
+  "reason": [
+   "Origin Exo Energy Creme Regenerador ⇄ Sensilis Origin Exo Energy Creme 50ml (0.80)"
+  ]
+ },
  "8428749677901": {
   "aliases": [
    "sweetcare-rilastil-smagliature-ampolas-anti-estria"
@@ -6757,6 +6797,14 @@
   ],
   "reason": [
    "Flavo-C Intensive Sérum ⇄ Sérum Flavo-C Intense (1.00)"
+  ]
+ },
+ "8429449014980": {
+  "aliases": [
+   "farmatogo-naturtint-reparacao-cc-cream-anti-envelhecimento-2"
+  ],
+  "reason": [
+   "Naturtint Reparação CC Cream Anti-Envelhecimento 200ml ⇄ CC Cream Anti-Edad (0.75)"
   ]
  },
  "8429449015369": {
@@ -7397,6 +7445,14 @@
    "Nutratopic Pro-AMP Creme Corporal Emoliente ⇄ ISDIN Nutratopic Pro-Amp Creme Emoliente Pele Atópica 200ml (0.71)"
   ]
  },
+ "8470002073241": {
+  "aliases": [
+   "sweetcare-sesderma-azelac-gel-facial-hidratante-pe"
+  ],
+  "reason": [
+   "Azelac Gel Facial Hidratante ⇄ Azelac Moisturizing Gel (0.75)"
+  ]
+ },
  "8470002104433": {
   "aliases": [
    "sweetcare-isdin-ureadin-deo-roll-hidratante-desodo",
@@ -7425,14 +7481,6 @@
    "Babynaturals Creme Facial Hidratante  ⇄ ISDIN Babynaturals Creme facial hidratante diário (0.80)"
   ]
  },
- "8470002259539": {
-  "aliases": [
-   "sweetcare-sesderma-azelac-cuidado-acne-vermelhidao"
-  ],
-  "reason": [
-   "Azelac Loção para Rosto Couro Cabeludo e Corpo com Vermelhidão ⇄ Sesderma Azelac Loção para Rosto, Couro Cabeludo e Corpo 100 ml (0.86)"
-  ]
- },
  "8470002570658": {
   "aliases": [
    "wells-4893127"
@@ -7455,6 +7503,14 @@
   ],
   "reason": [
    "Post-Solar After Sun Loção Calmante e Refrescante  ⇄ ISDIN After Sun Loção 200ML- Efeito calmante e refrescante (0.71)"
+  ]
+ },
+ "8470003635158": {
+  "aliases": [
+   "sweetcare-sesderma-hidraloe-creme-facial-hidratant"
+  ],
+  "reason": [
+   "Hidraloe Creme Hidratante Rosto ⇄ Hidraloe Moisturizing Facial Cream (1.00)"
   ]
  },
  "8471434000096": {

@@ -1,6 +1,6 @@
 {
  "_comment": "Gerado por scripts/aliases-cnp.js — fichas do mesmo produto com códigos de barras diferentes, ligadas pelo mesmo CNP nas farmácias e confirmadas pela marca, tamanho, nome e versão. Aplicado na publicação por scripts/dedup-ean-variants.js, depois dos aliases manuais e dos sintéticos, que mandam. Não editar à mão: corrigir as regras ou acrescentar um par manual.",
- "_gerado": "2026-11-22",
+ "_gerado": "2026-11-29",
  "0083078511173": {
   "aliases": [
    "083078511173"
@@ -23,14 +23,6 @@
   ],
   "reason": [
    "CNP 6823807 · Skinceuticals C E Ferulic Sérum Antioxidante 30ml (12) ⇄ SkinCeuticals Prevent CE Ferulic Sérum Antioxidante 30ml (15)"
-  ]
- },
- "072239314876": {
-  "aliases": [
-   "0072239314876"
-  ],
-  "reason": [
-   "CNP 6332445 · Dr Brown's Cheers 360 Copo Sem Bocal 300ml Azul 9m+ (2) ⇄ Dr Browns Cheers 360º Copo Sem Bocal - 300ml (Azul) 9meses+ (4)"
   ]
  },
  "1220000230002": {
@@ -89,14 +81,6 @@
    "CNP 6946244 · Ducray Bálsamo Labial Keracnyl Repair, reparador dos lábios danificados por tratamentos antiacneicos orais 15 ml (10) ⇄ Ducray Keracnyl Repair Bálsamo Labial 15ml (17)"
   ]
  },
- "3282770072747": {
-  "aliases": [
-   "3282770398267"
-  ],
-  "reason": [
-   "CNP 6966606 · A-Derma Protect Kids Spray Solar Corpo Criança SPF50+ pele frágil ao sol 200ml (11) ⇄ A-Derma Protect Kids Spray Solar Infantil FPS50+ 200 ml (24)"
-  ]
- },
  "3282770073072": {
   "aliases": [
    "3282770149678"
@@ -126,15 +110,15 @@
    "3282779241519"
   ],
   "reason": [
-   "CNP 6576199 · Avène Solar Compacto Cor Dourado SPF 50+ 10g (4) ⇄ Avène Solar Compact Color FPS50 Dourado 10 Gramas (50)"
+   "CNP 6576199 · Avène Solar Compacto Cor Dourado SPF 50+ 10g (4) ⇄ Avène Solar Compact Color FPS50 Dourado 10 Gramas (51)"
   ]
  },
- "3282770104783": {
+ "3282770104790": {
   "aliases": [
-   "3282779284721"
+   "3282779284714"
   ],
   "reason": [
-   "CNP 6804955 · A-Derma Cytelium Spray - 100ml (9) ⇄ A-Derma Cytelium Spray Secante Suavizante 100ml (44)"
+   "CNP 6529511 · A-Derma Cytelium Loção Secante Suavizante 100ml (2) ⇄ A-Derma Cytelium Loção 100ml (30)"
   ]
  },
  "3282770105896": {
@@ -195,14 +179,6 @@
    "CNP 6980128 · Ducray Kelual Elution Shampoo Anti-Caspa Uso Diário 400ml (14) ⇄ Ducray Elution Champô Anticaspa Uso Diário 400ml (14)"
   ]
  },
- "3282770113358": {
-  "aliases": [
-   "3282770143799"
-  ],
-  "reason": [
-   "CNP 7519348 · Klorane Creme de Banho Nutritivo com Cupuaçu Orgânico Flor de Frangipani 200 ml (2) ⇄ KLORANE CREME DUCHE FLOR FRANGIPANI 200 ml (6)"
-  ]
- },
  "3282770140453": {
   "aliases": [
    "3282779051231",
@@ -211,6 +187,14 @@
   "reason": [
    "CNP 6588947 · Ducray Kélual DS Champô Anticaspa Anti-Recidiva 100ml (4) ⇄ Kelual Ds (54)",
    "CNP 6588947 · Ducray Kelual DS Champô Tratamento Anticaspa 100ml (2) ⇄ Kelual Ds (54)"
+  ]
+ },
+ "3282770140859": {
+  "aliases": [
+   "3282779359917"
+  ],
+  "reason": [
+   "CNP 6944454 · Rene Furterer Tonucia Máscara Redensificante 100ml (2) ⇄ Máscara desembaraçante e volumizadora Tonucia da René Furterer, 100 ml (18)"
   ]
  },
  "3282770140996": {
@@ -227,14 +211,6 @@
   ],
   "reason": [
    "CNP 6463885 · Klorane Capilar Sérum Quininina E Edelvaisse Bio 100ml (4) ⇄ Klorane Capilar Sérum com Quinina &amp; Edelvaisse Bio 100ml (7)"
-  ]
- },
- "3282770143423": {
-  "aliases": [
-   "3282770394856"
-  ],
-  "reason": [
-   "CNP 6056739 · A-DERMA Exomega Control Óleo Lavante Emoliente Anti-Comichão Pack de 2 x 500 ml (5) ⇄ A-Derma Exomega Control Óleo Duche Emoliente 2x500ml (9)"
   ]
  },
  "3282770143560": {
@@ -349,12 +325,20 @@
    "CNP 7478073 · A-Derma Exomega Control Creme Emoliente - 50 mL - Farmácia Barreiro... (11) ⇄ A-Derma Exomega Control Creme Emoliente pele seca 50ml (16)"
   ]
  },
+ "3282770150445": {
+  "aliases": [
+   "2800010252943"
+  ],
+  "reason": [
+   "CNP 7087403 · Klorane Capilar Champô Desembaraçador Amêndoa 400ml (4) ⇄ Klorane Shampoo Envolvente de Amêndoa 400 ml (26)"
+  ]
+ },
  "3282770152906": {
   "aliases": [
    "3282770105155"
   ],
   "reason": [
-   "CNP 6968511 · René Furterer Sublime Curl Champô Ativador de Caracóis - 200 mL - F... (8) ⇄ Sublime Curl (20)"
+   "CNP 6968511 · René Furterer Sublime Curl Champô Ativador de Caracóis - 200 mL - F... (9) ⇄ Sublime Curl (20)"
   ]
  },
  "3282770153187": {
@@ -379,6 +363,14 @@
   ],
   "reason": [
    "CNP 6959619 · Gel Creme Reparador After Sun (5) ⇄ Gel After-Sun (41)"
+  ]
+ },
+ "3282770203943": {
+  "aliases": [
+   "3282770075809"
+  ],
+  "reason": [
+   "CNP 6980151 · DUCRAY  DEXYANE CREME EMOLIENTE ANTIPRURIDO 200 ml (6) ⇄ Ducray Dexyane Creme Emoliente (10)"
   ]
  },
  "3282770206746": {
@@ -444,14 +436,16 @@
    "3282770037319"
   ],
   "reason": [
-   "CNP 6931766 · Avène Cleanance Água Micelar Pele Oleosa - 400 mL - Farmácia Barrei... (5) ⇄ Avène Cleanance Água Micelar 400 ml (47)"
+   "CNP 6931766 · Avène Cleanance Água Micelar Pele Oleosa - 400 mL - Farmácia Barrei... (5) ⇄ Avène Cleanance Água Micelar 400 ml (48)"
   ]
  },
  "3282770390322": {
   "aliases": [
+   "3282770037326",
    "3282770207798"
   ],
   "reason": [
+   "CNP 6989889 · Avene Cleanance água Micelar 100ml (2) ⇄ Avène Água Micelar Cleanance, limpeza e desmaquilhagem da pele oleosa 100ml (10)",
    "CNP 6989889 · Avene Cleanance Água Micelar  - 100ml (2) ⇄ Avène Água Micelar Cleanance, limpeza e desmaquilhagem da pele oleosa 100ml (10)"
   ]
  },
@@ -513,6 +507,14 @@
    "CNP 6041657 · Avene Xeracalm Ad Creme Relipidante 400mL (16) ⇄ Avène Xeracalm AD Creme Relipidizante 400 ml (18)"
   ]
  },
+ "3282771000473": {
+  "aliases": [
+   "3282779446174"
+  ],
+  "reason": [
+   "CNP 7550145 · Champô Klorane Acelerador de Crescimento 400 ml (5) ⇄ Klorane Quinina Shampoo Acelerador de Crescimento 400ml (30)"
+  ]
+ },
  "3282779001335": {
   "aliases": [
    "3282770109290"
@@ -527,14 +529,6 @@
   ],
   "reason": [
    "CNP 6082503 · Exomega Control Creme Emoliente + Oferta Exomega Óleo Banho (6) ⇄ Aderma Exomega Control Creme 400ml + Oferta Óleo Duche 200ml (8)"
-  ]
- },
- "3282779384216": {
-  "aliases": [
-   "3282779308168"
-  ],
-  "reason": [
-   "CNP 6904599 · Klorane Capilar Champô Quinina E Edelvaisse Bio 200ml + 100ml (6) ⇄ Klorane Capilar Champô Quinina Bio 200mL + Oferta Champô 100mL (12)"
   ]
  },
  "3282779392174": {
@@ -606,7 +600,7 @@
    "3372290120629"
   ],
   "reason": [
-   "CNP 6342261 · Lazartigue Volume Champ� Volumizador para Cabelo Fino 250ml (5) ⇄ Volumize Shampoo (22)"
+   "CNP 6342261 · Lazartigue Volume Champ� Volumizador para Cabelo Fino 250ml (6) ⇄ Volumize Shampoo (22)"
   ]
  },
  "3372290001249": {
@@ -643,6 +637,14 @@
    "CNP 7269985 · Arkoflex Chondro-Aid Ice3 Gel 100Ml, (4) ⇄ Arkoflex Ice3Gel Gel Frio Relaxante 100ml (19)"
   ]
  },
+ "3401340652787": {
+  "aliases": [
+   "3401399373817"
+  ],
+  "reason": [
+   "CNP 6600056 · BIODERMA Atoderm Pp Bals Emoliente | 200 Ml (2) ⇄ Atoderm Bioderma PP Bálsamo Emoliente - 200ml (16)"
+  ]
+ },
  "3401346673335": {
   "aliases": [
    "3701129811467"
@@ -673,6 +675,14 @@
   ],
   "reason": [
    "CNP 6967927 · SVR Sebiaclear Gel Moussant Anti-Imperfeições 400 ml (20) ⇄ SVR Sebiaclear Gel Limpeza - 400ml (29)"
+  ]
+ },
+ "3401381463298": {
+  "aliases": [
+   "3401341329688"
+  ],
+  "reason": [
+   "CNP 7479378 · Bioderma Atoderm Intensive Creme Facial 75ml (3) ⇄ Bioderma Atoderm Intensive Baume - 75 mL (45)"
   ]
  },
  "3401397240470": {
@@ -870,7 +880,7 @@
    "3522931006045"
   ],
   "reason": [
-   "CNP 7551440 · Caudalie Trio Creme de Mãos (6) ⇄ Caudalie Nutritivo Creme de Mãos Trio (15)"
+   "CNP 7551440 · Caudalie Trio Creme de Mãos (7) ⇄ Caudalie Nutritivo Creme de Mãos Trio (16)"
   ]
  },
  "3522931003655": {
@@ -973,14 +983,6 @@
    "CNP 7477232 · Daily Moisturising Gel de Banho Iogurte Damasco e Mel  (3) ⇄ Aveeno Daily Moisturising Gel de Banho Hidratante de Iogurte Damasco e Mel 300ml (17)"
   ]
  },
- "3574661501130": {
-  "aliases": [
-   "3574661394619"
-  ],
-  "reason": [
-   "CNP 6976423 · Creme Aveeno Daily Óleo Cremoso 300ml (2) ⇄ Aveeno Daily Moisturising Óleo Cremoso 300ml (22)"
-  ]
- },
  "3574661540894": {
   "aliases": [
    "3574661309118"
@@ -1019,6 +1021,14 @@
   ],
   "reason": [
    "CNP 6241703 · Neostrata Skin Active Tri-Therapy Sérum Lifting - 30mL - Farmácia B... (18) ⇄ Firming Skin Active Tritherapy Lifting Serum (22)"
+  ]
+ },
+ "3606000482159": {
+  "aliases": [
+   "635494133004"
+  ],
+  "reason": [
+   "CNP 6823781 · Skinceuticals Emollience 60ml (4) ⇄ SkinCeuticals Emollience Creme 60ml (10)"
   ]
  },
  "3606000495395": {
@@ -1215,6 +1225,14 @@
    "CNP 6287854 · SVR Densitium Creme Rose - 50ml (15) ⇄ SVR Densitium Creme Rosa Iluminador 50ml (34)"
   ]
  },
+ "3662361002467": {
+  "aliases": [
+   "3401347928830"
+  ],
+  "reason": [
+   "CNP 6841577 · SVR Densitium Creme Rico Antienvelhecimento - 50 mL - Farmácia Barr... (12) ⇄ Densitium Crème Riche (34)"
+  ]
+ },
  "3662361003419": {
   "aliases": [
    "3662361003112",
@@ -1241,6 +1259,14 @@
    "CNP 6936310 · Bioderma Atoderm Intensive Baume - 200 mL (9) ⇄ Bioderma Atoderm Intensive Baume Tubo 200ml (22)"
   ]
  },
+ "3701436907952": {
+  "aliases": [
+   "3252550603942"
+  ],
+  "reason": [
+   "CNP 6861831 · Roger Gallet Rose Água Fresca Perfumada 100ml (6) ⇄ Roger & Gallet Rose Água Perfumada 100ml (13)"
+  ]
+ },
  "3701436908041": {
   "aliases": [
    "3337875200943"
@@ -1263,6 +1289,22 @@
   ],
   "reason": [
    "CNP 6046128 · Roger & Gallet Sabonete Gingembre Rouge 100g (9) ⇄ Roger & Gallet Gingembre Rouge Sabonete Perfumado 100gr (19)"
+  ]
+ },
+ "3701436910952": {
+  "aliases": [
+   "3508240004699"
+  ],
+  "reason": [
+   "CNP 6951467 · Lierac Hydragenist Sérum Hidratante 30ml (4) ⇄ Serum Hydragenist (19)"
+  ]
+ },
+ "3701436912369": {
+  "aliases": [
+   "3701436900274"
+  ],
+  "reason": [
+   "CNP 7074823 · Roger&Gallet Água de Colónia 30 ml Jean Marie Farina (2) ⇄ Roger &amp; Gallet Jean Marie Farina Eau Cologne Vaporizador - 30ml (15)"
   ]
  },
  "3701436913151": {
@@ -1325,12 +1367,36 @@
    "CNP 6884510 · Noviderm Boreade Stick Reparador - 11ml (2) ⇄ Boréade R Stick lèvres réparateur apaisant (5)"
   ]
  },
+ "4005800036101": {
+  "aliases": [
+   "4005800164309"
+  ],
+  "reason": [
+   "CNP 7466466 · Creme Eucerin Pés Urea Repair 10% Ureia 100ml (2) ⇄ Eucerin UreaRepair Creme para Pés 10% Ureia 100 ml (32)"
+  ]
+ },
  "4005800036798": {
   "aliases": [
    "4005800036804"
   ],
   "reason": [
    "CNP 6620609 · EUCERIN DERMOCAPILLAIRE SHAMPOO CALMANTE PH 5pH 250ML (5) ⇄ Eucerin Dermo Capillaire Champô Apaziguante 5% Ureia 250ml (20)"
+  ]
+ },
+ "4005800126529": {
+  "aliases": [
+   "4005800126253"
+  ],
+  "reason": [
+   "CNP 6050864 · Eucerin Sun Protection Oil Control Bruma Transparente Spray SPF50 200 ml (4) ⇄ Eucerin Spray Solar Toque Seco Transparente FPS50+ 200 ml (31)"
+  ]
+ },
+ "4005800151576": {
+  "aliases": [
+   "4005800151842"
+  ],
+  "reason": [
+   "CNP 6976134 · Hansaplast Foot Protection 2 in 1 Deo Spary 150ml (3) ⇄ Hansaplast Foot Protection 2em1 Desodorizante Spray 150ml (8)"
   ]
  },
  "4005800182372": {
@@ -1347,6 +1413,14 @@
   ],
   "reason": [
    "CNP 6050799 · Eucerin Spray Corporal Solar FPS50+ 200 ml (10) ⇄ Eucerin Sun Sensitive Spray Spf50+200mL (17)"
+  ]
+ },
+ "4005800287855": {
+  "aliases": [
+   "4005800287565"
+  ],
+  "reason": [
+   "CNP 6642298 · EUCERIN UreaRepair EspumaPés 10% | 150ml (2) ⇄ Eucerin UreaRepair Espuma para Pés 10% Ureia 150 ml (23)"
   ]
  },
  "4005800288128": {
@@ -1373,6 +1447,14 @@
    "CNP 6945832 · Eucerin UreaRepair PLUS Loção 10% Ureia Pele Seca Áspera - 1l (Preço especial) (8) ⇄ Eucerin Pele Seca UreaRepair Plus Loção 10% Ureia 1L Preço Especial (10)"
   ]
  },
+ "4005800373589": {
+  "aliases": [
+   "4005800229817"
+  ],
+  "reason": [
+   "CNP 7562694 · Eucerin AtopiControl Creme de Mãos para Pele Seca 2x75 ml (5) ⇄ Eucerin AtopiControl Creme de Mãos Pack Promocional - 2 x 75 mL - F... (7)"
+  ]
+ },
  "4005808583348": {
   "aliases": [
    "4005808583416"
@@ -1386,7 +1468,7 @@
    "4005800364716"
   ],
   "reason": [
-   "CNP 7406983 · Eucerin Dermopure Triplo Efeito Gel Limpeza 400ml (10) ⇄ Eucerin DermoPure Gel de Limpeza 400ml (13)"
+   "CNP 7406983 · Eucerin Dermopure Triplo Efeito Gel Limpeza 400ml (10) ⇄ Eucerin DermoPure Gel de Limpeza 400ml (14)"
   ]
  },
  "4011396415398": {
@@ -1469,6 +1551,14 @@
    "CNP 6236851 · Apivita Lip Care Mel Bio-eco 4,4 G (3) ⇄ Apivita Cuidado Labial Bio-Eco de Mel 4,4g (4)"
   ]
  },
+ "5201279077839": {
+  "aliases": [
+   "5201279049645"
+  ],
+  "reason": [
+   "CNP 6236539 · Apivita Capilar Ch Tonific Mulher 250ml (3) ⇄ Apivita Shampoo Tonificante para Mulheres Cabelos Finos 250 ml (23)"
+  ]
+ },
  "5201279078874": {
   "aliases": [
    "5201279067977"
@@ -1519,12 +1609,12 @@
    "CNP 6236893 · Apivita Intimate Gel de Limpeza Suave Uso Diário 300ml (9) ⇄ Intimate Gel de Limpeza Diária  (18)"
   ]
  },
- "5201279094614": {
+ "5201279102395": {
   "aliases": [
-   "5201279073084"
+   "5201279049706"
   ],
   "reason": [
-   "CNP 6236695 · Apivita Condicionador Nutritivo e Reparador 150ml (7) ⇄ Apivita Keratin Repair Condicionador Nutritivo e Reparador 150 ml (24)"
+   "CNP 7523837 · Apivita Condicionador Hyaluronic Hydra 150ml (3) ⇄ Hydration Acondicionador Hidratante (25)"
   ]
  },
  "5201279103217": {
@@ -1567,20 +1657,12 @@
    "CNP 6326603 · Barral MotherProtect Loção Óleo Amêndoas Doces 200ml (6) ⇄ Barral Motherprotect Loção Óleo Amêndoa Doce - 200ml (22)"
   ]
  },
- "5600360018049": {
-  "aliases": [
-   "5609380022135"
-  ],
-  "reason": [
-   "CNP 6837591 · Barral DermaProtect Creme Emoliente Reparador Corpo 200ml (12) ⇄ Barral DermaProtect Creme Emoliente Reparador 200ml (24)"
-  ]
- },
  "5600360018100": {
   "aliases": [
    "5609380022128"
   ],
   "reason": [
-   "CNP 6837575 · Barral Dermaprote Cr Hidrat 400ml (8) ⇄ Barral Dermaprotect Creme Hidratante - 400ml (28)"
+   "CNP 6837575 · Barral Dermaprote Cr Hidrat 400ml (9) ⇄ Barral Dermaprotect Creme Hidratante - 400ml (28)"
   ]
  },
  "5600360018223": {
@@ -1596,7 +1678,7 @@
    "5609380803345"
   ],
   "reason": [
-   "CNP 6907931 · Barral Babyprotec Cr Hidrat 400ml (2) ⇄ Babyprotect Moisturizer Cream  (25)"
+   "CNP 6907931 · Barral Babyprotec Cr Hidrat 400ml (3) ⇄ Babyprotect Moisturizer Cream  (25)"
   ]
  },
  "5600360018261": {
@@ -1605,14 +1687,6 @@
   ],
   "reason": [
    "CNP 6326587 · Barral Motherprotect Creme Gordo Óleo Amêndoas Doces 200 mL (14) ⇄ Barral Creme de Óleo de Amêndoa MotherProtect 200 ml (14)"
-  ]
- },
- "5600360018529": {
-  "aliases": [
-   "5600360018629"
-  ],
-  "reason": [
-   "CNP 7267500 · Barral Coffret Creme Gordo 100ml + Creme Banho 100ml + Creme Hidradatante 100ml (5) ⇄ Barral Coffret: Creme gordo 100ml + Creme banho 100ml + Creme hidratante 100ml (6)"
   ]
  },
  "5600757718026": {
@@ -1639,6 +1713,14 @@
    "CNP 6269308 · Absorvit Infantil �leo de F�gado de Bacalhau + Vitaminas 300ml (5) ⇄ Absorvit Infantil Óleo Figado Bacalhau + Vitaminas 300mL (19)"
   ]
  },
+ "5606890293451": {
+  "aliases": [
+   "8429603002648"
+  ],
+  "reason": [
+   "CNP 6629345 · Aquilea Sueño Express Spray 12 ml (2) ⇄ Aquilea Sono Express Spray Sublingual - 12ml (21)"
+  ]
+ },
  "5606890973292": {
   "aliases": [
    "5606890001544"
@@ -1652,7 +1734,7 @@
    "2003983836602"
   ],
   "reason": [
-   "CNP 6891267 · Kpl Plus Ch Dermat Caspa/Seb 200ml (5) ⇄ KPL Plus Champô Dermatológico Caspa/Sebo - 200ml (20)"
+   "CNP 6891267 · Kpl Plus Ch Dermat Caspa/Seb 200ml (5) ⇄ KPL Plus Champô Dermatológico Caspa/Sebo - 200ml (21)"
   ]
  },
  "5609380022043": {
@@ -1669,6 +1751,14 @@
   ],
   "reason": [
    "CNP 6966093 · BIO-OIL Óleo de Corpo Regenerador da Pele | 125ml (6) ⇄ Bio-Oil Corporal 125ml (10)"
+  ]
+ },
+ "634438241973": {
+  "aliases": [
+   "0634438241973"
+  ],
+  "reason": [
+   "CNP 7109710 · PAPILLON Hand Cream Revitalising Fragancia Upton | 75ml (2) ⇄ Papillon - Creme de Mãos Hidratante e Regenerador Upton 75ml (20)"
   ]
  },
  "634438475293": {
@@ -1785,14 +1875,6 @@
    "CNP 7061580 · Rilastil Aqua Intense 72h Gel-Creme Hidratante Intensivo 40ml (3) ⇄ Rilastil Aqua Intense 72H Gel-Creme Hidratante 40 ml (20)"
   ]
  },
- "818625024444": {
-  "aliases": [
-   "818625027452"
-  ],
-  "reason": [
-   "CNP 7524272 · Medik8 Advanced Night Restore Cream 50mL (6) ⇄ Medik8 Advanced Night Restore Creme de Noite Reparador 50ml (6)"
-  ]
- },
  "8428749818908": {
   "aliases": [
    "8428749625100"
@@ -1862,7 +1944,7 @@
    "8470001685254"
   ],
   "reason": [
-   "CNP 7469460 · Isdin Ureadin Podos DB Creme Repara e Protege 100 ml (7) ⇄ ISDIN Ureadin Creme Reparador Podos Db - 100ml (39)"
+   "CNP 7469460 · Isdin Ureadin Podos DB Creme Repara e Protege 100 ml (7) ⇄ ISDIN Ureadin Creme Reparador Podos Db - 100ml (40)"
   ]
  },
  "8429420154353": {
@@ -1993,20 +2075,20 @@
    "CNP 7467407 · Repaskin Toque Seco SPF 50 facial de Sesderma. 50ml (4) ⇄ Sesderma Repaskin Toque Seco FPS50+ 50 ml (21)"
   ]
  },
- "8431567768508": {
-  "aliases": [
-   "3612625139613"
-  ],
-  "reason": [
-   "CNP 7620427 · Cerave Cleanser Hydrating Limpeza 976ml Desc25% (1) ⇄ Cerave Creme de Limpeza Hidratante Promocional (12)"
-  ]
- },
  "8437015942285": {
   "aliases": [
    "5600060386202"
   ],
   "reason": [
    "CNP 6038620 · Platinum GF Vital Age Night Cream (7) ⇄ MartiDerm Platinum GF Creme de Noite Vital-Age 50 ml (24)"
+  ]
+ },
+ "8445290612250": {
+  "aliases": [
+   "7613287781734"
+  ],
+  "reason": [
+   "CNP 7112482 · Vital Proteins Collag Pept Po Neut 567g Colagenio (3) ⇄ VITAL PROTEINS COLLAGEN PEPTIDOS PO NEUTRO 567G (11)"
   ]
  },
  "8470001538765": {
