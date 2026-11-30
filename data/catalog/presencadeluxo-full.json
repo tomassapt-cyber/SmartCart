@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-11-26T02:17:09.595017+00:00",
-  "completed_at": "2026-11-26T04:03:02.088281+00:00",
+  "scraped_at": "2026-11-30T01:26:52.018364+00:00",
+  "completed_at": "2026-11-30T03:22:36.207598+00:00",
   "source": "https://presencadeluxo.pt/1_pt_0_sitemap.xml",
   "scope": "existing-products-only",
   "in_progress": false,
@@ -7413,6 +7413,19 @@
       "url": "https://presencadeluxo.pt/igora-royal/12562-igora-royal-955-loiro-extra-claro-extra-dourado-60ml-schwarzkopf-4045787200584.html",
       "status": "ok",
       "image_url": "https://presencadeluxo.pt/131317-thickbox_default/igora-royal-955-loiro-extra-claro-extra-dourado-60ml-schwarzkopf.jpg",
+      "source": "explicit-visible-price-with-VAT-and-product-schema",
+      "additional_shipping_cost": 0.0
+    },
+    {
+      "ean": "4045787200645",
+      "name": "Schwarzkopf Igora Royal 9.98 Loiro Claro Violeta Vermelho 60ml",
+      "price": 13.21,
+      "net_price": 10.74,
+      "tax_included": true,
+      "in_stock": true,
+      "url": "https://presencadeluxo.pt/igora-royal/12565-igora-royal-998-loiro-claro-violeta-vermelho-60ml-schwarzkopf-4045787200645.html",
+      "status": "ok",
+      "image_url": "https://presencadeluxo.pt/131319-thickbox_default/igora-royal-998-loiro-claro-violeta-vermelho-60ml-schwarzkopf.jpg",
       "source": "explicit-visible-price-with-VAT-and-product-schema",
       "additional_shipping_cost": 0.0
     },
@@ -23120,14 +23133,6 @@
       "ean": "4045787639834",
       "canonical": "4045787639834",
       "existing_name": "SCHWARZKOPF BlondMe All Blondes Rich Champô 300ml",
-      "method": "GTIN",
-      "reason": "ambiguous/missing Product schema"
-    },
-    {
-      "url": "https://presencadeluxo.pt/igora-royal/12565-igora-royal-998-loiro-claro-violeta-vermelho-60ml-schwarzkopf-4045787200645.html",
-      "ean": "4045787200645",
-      "canonical": "4045787200645",
-      "existing_name": "Schwarzkopf Igora Royal Coloração Permanente 9-98 Extra Light Blonde Violet Red 60ml",
       "method": "GTIN",
       "reason": "ambiguous/missing Product schema"
     },
