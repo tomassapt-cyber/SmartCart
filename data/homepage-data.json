@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T14:05:43.241Z",
-  "seed_total_products": 105861,
+  "generated_at": "2026-11-30T13:06:50.027Z",
+  "seed_total_products": 106029,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -17,10 +17,10 @@
       "name": "Sérum Con Ácido Hialurónico",
       "brand": "CeraVe",
       "image_url": "https://www.druni.pt/media/catalog/product/5/8/5801651.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 13.14,
-      "best_store": "Easyfarma",
-      "best_store_slug": "easyfarma",
-      "best_url": "https://easyfarma.pt/products/cerave-serum-hidratante-acido-hialuronico-30ml"
+      "best_price": 13.64,
+      "best_store": "Farmácia Cuida",
+      "best_store_slug": "farmaciacuida",
+      "best_url": "https://farmaciacuida.com/products/cerave-serum-hidratante-com-acido-hialuronico-52ml"
     },
     {
       "ean": "7427244506335",
@@ -250,19 +250,19 @@
     },
     {
       "name": "Isdin",
-      "products": 825
+      "products": 824
     },
     {
       "name": "Avène",
-      "products": 812
+      "products": 822
     },
     {
       "name": "Nivea",
-      "products": 809
+      "products": 811
     },
     {
       "name": "La Roche-Posay",
-      "products": 789
+      "products": 791
     }
   ],
   "telegram_alerts": [
@@ -296,7 +296,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 72117,
+    "products": 71914,
     "avg_savings_pct": 29
   },
   "shard_version": "",
