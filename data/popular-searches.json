@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T15:37:11.224Z",
+  "generated_at": "2026-11-30T17:18:30.729Z",
   "source": "google-suggest-pt",
   "products": [
     {
@@ -19,10 +19,10 @@
       "name": "Sérum Con Ácido Hialurónico",
       "brand": "CeraVe",
       "image_url": "https://www.druni.pt/media/catalog/product/5/8/5801651.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 13.14,
-      "best_store": "Easyfarma",
-      "best_store_slug": "easyfarma",
-      "best_url": "https://easyfarma.pt/products/cerave-serum-hidratante-acido-hialuronico-30ml",
+      "best_price": 13.64,
+      "best_store": "Farmácia Cuida",
+      "best_store_slug": "farmaciacuida",
+      "best_url": "https://farmaciacuida.com/products/cerave-serum-hidratante-com-acido-hialuronico-52ml",
       "search_term": "acido hialuronico gluteos",
       "pop_score": 45
     },
@@ -55,7 +55,7 @@
       "name": "Bioderma Atoderm Creme de Mãos",
       "brand": "Bioderma",
       "image_url": "https://assets.atida.com/transform/915a1e61-d5e3-4d09-86a9-7b438830bb19/Bioderma-Atoderm-Crema-de-Manos-50-ml",
-      "best_price": 3.49,
+      "best_price": 3.99,
       "best_store": "Atida | Mifarma PT",
       "best_store_slug": "atida",
       "best_url": "https://www.atida.com/pt-pt/bioderma-atoderm-creme-de-maos-50ml",
@@ -67,10 +67,10 @@
       "name": "Avène Protetor Solar Creme FPS50+",
       "brand": "Avène",
       "image_url": "https://byfarma.pt/assets/captura-de-ecra-2025-03-26-153317.jpg",
-      "best_price": 8.8,
-      "best_store": "VallisPharma",
-      "best_store_slug": "vallispharma",
-      "best_url": "https://www.vallispharma.pt/products/avene-solar-creme-spf-50-50ml",
+      "best_price": 11.95,
+      "best_store": "A Sua Farmácia Online",
+      "best_store_slug": "asuafarmaciaonline",
+      "best_url": "https://www.asuafarmaciaonline.pt/av-ne-solar-creme-spf-50-50ml.html",
       "search_term": "la roche posay protetor solar",
       "pop_score": 31
     },
@@ -91,12 +91,12 @@
       "name": "Anti-Pigment Dual Serum",
       "brand": "Eucerin",
       "image_url": "https://www.druni.pt/media/catalog/product/5/7/5795032.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 26.03,
-      "best_store": "Pharma24",
-      "best_store_slug": "pharma24",
-      "best_url": "https://www.pharma24.pt/eucerin-anti-pigment-serum-duplo-30ml",
+      "best_price": 24.78,
+      "best_store": "Farmácia 365",
+      "best_store_slug": "farmacia365",
+      "best_url": "https://www.farmacia365.pt/eucerin-anti-pigment-dual-serum-30ml",
       "search_term": "eucerin anti-pigment dual sérum",
-      "pop_score": 26
+      "pop_score": 23
     }
   ]
 }
