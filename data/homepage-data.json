@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T16:47:12.218Z",
-  "seed_total_products": 106149,
+  "generated_at": "2026-12-01T20:43:31.330Z",
+  "seed_total_products": 106164,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -27,10 +27,10 @@
       "name": "Papillon Creme de Rosto Vitamina C",
       "brand": "Papillon",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/9/695e911d69a4e_PapillonCremedeRostoVitaminaC50ml1_1.jpg",
-      "best_price": 18.17,
-      "best_store": "Farmácia Barreiros",
-      "best_store_slug": "barreiros",
-      "best_url": "https://www.farmaciabarreiros.com/beleza/rosto/hidratacao-rosto/papillon-creme-de-rosto-vitamina-c-50-ml"
+      "best_price": 17.58,
+      "best_store": "SweetCare",
+      "best_store_slug": "sweetcare",
+      "best_url": "https://www.sweetcare.pt/papillon-creme-rosto-vitamina-c-pele-sensivel-p-020315ap"
     },
     {
       "ean": "3372290001805",
@@ -121,10 +121,20 @@
       "name": "Neutrogena Collagen Bank Coffret Creme SPF + Oferta Creme de Olhos",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/8/68ec01e3918c0_Neutrogenacollagenbankcoffretcremeofertaolhos_1.png",
-      "best_price": 12.4,
-      "best_store": "A Tua Farmácia",
-      "best_store_slug": "atuafarmacia",
-      "best_url": "https://www.atuafarmacia.pt/products/neutrogena-coffret-collagen-bank-hidratacao-firmeza-e-protecao"
+      "best_price": 13.87,
+      "best_store": "Love My Pharma",
+      "best_store_slug": "lovemypharma",
+      "best_url": "https://lovemypharma.com/products/neutrogena-coffret-collagen-bank-creme-spf30-gel-creme-olhos"
+    },
+    {
+      "ean": "3574661879185",
+      "name": "Neutrogena Corpo Pack Loção Hidratante Profunda Hidratação Intensa +",
+      "brand": "Neutrogena",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a2f19e694f15_corpo15_1.jpg",
+      "best_price": 10.55,
+      "best_store": "Love My Pharma",
+      "best_store_slug": "lovemypharma",
+      "best_url": "https://lovemypharma.com/products/ducray-locao-corpo-hidratacao-profunda-pack-promocional"
     },
     {
       "ean": "3574661540887",
@@ -137,41 +147,17 @@
       "best_url": "https://megafarma.pt/pt-pt/product/aveeno-dermexa-creme-emoliente-200ml-gel-banho-300ml"
     },
     {
-      "ean": "3574661879185",
-      "name": "Neutrogena Corpo Pack Loção Hidratante Profunda Hidratação Intensa +",
-      "brand": "Neutrogena",
-      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a2f19e694f15_corpo15_1.jpg",
-      "best_price": 9.98,
-      "best_store": "A Tua Farmácia",
-      "best_store_slug": "atuafarmacia",
-      "best_url": "https://www.atuafarmacia.pt/products/neutrogena-pack-deep-moisture-locao-corporal-750ml-400ml-hidratacao-profunda"
-    },
-    {
-      "ean": "8431567746391",
-      "name": "Vichy Homme Structure Force Creme Protocolo Homem Coffret",
-      "brand": "Vichy",
-      "image_url": "https://static.lojadafarmacia.com/37160/vichy-homme-structure-force-creme-protocolo-homem-coffret_1790933760_6abf7b00c76a2.webp",
-      "best_price": 16.82,
-      "best_store": "BeMeCare",
-      "best_store_slug": "bemecare",
-      "best_url": "https://bemecare.com/pt/artigo/vichy-homme-strucf-cr50ofchestim-nat26"
+      "ean": "8431567752002",
+      "name": "La Roche-Posay Hyalu B5 Coffret Cuidado Anti-Rugas Hidratante Creme + Sérum + Protetor Solar",
+      "brand": "La Roche-Posay",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a872f16564f8_la-roche-posay-hyalu-b5-coffret-1_1.jpg",
+      "best_price": 34.68,
+      "best_store": "byFarma",
+      "best_store_slug": "byfarma",
+      "best_url": "https://byfarma.pt/products/coffret-xmas-la-roche-posay-hyalu-b5-suractive-serum"
     }
   ],
   "em_alta": [
-    {
-      "ean": "3522930003823",
-      "name": "Caudalie Thé des Vignes Gel de Banho",
-      "brand": "Caudalie",
-      "image_url": "https://cdn1.costatic.com/img/product/400/55d4cf92587be/caudalie-the-des-p74801.jpg",
-      "best_price": 2.52,
-      "best_store": "Farmácia Barata",
-      "best_store_slug": "farmaciabarata",
-      "best_url": "https://www.farmaciabarata.pt/banheira-e-chuveiro/caudalie-gel-de-ducha-the-des-vignes.html",
-      "previous_price": 5.03,
-      "discount_pct": 50,
-      "dropped_day": 20777,
-      "verified_live": true
-    },
     {
       "ean": "8428749819905",
       "name": "Sensilis Velvet Blush colorete Ameixa Romântica,",
@@ -229,6 +215,21 @@
       "discount_pct": 35,
       "dropped_day": 20783,
       "verified_live": true
+    },
+    {
+      "ean": "3372290002116",
+      "name": "Extra-Gentle Family Shampoo",
+      "brand": "Lazartigue",
+      "image_url": "https://wells.pt/on/demandware.static/-/Sites-wells-master-catalog/default/dw74f9bc21/images/wells/850/8503453-CHAMPOS-EXTRA-GENTLE-FAMILY-SHAMPOO-LAZARTIGUE-P-01.png",
+      "best_price": 3.25,
+      "best_store": "Wells",
+      "best_store_slug": "wells",
+      "best_url": "https://wells.pt/extra-gentle-family-shampoo-415625.html",
+      "volume_ml": 500,
+      "previous_price": 5.01,
+      "discount_pct": 35,
+      "dropped_day": 20783,
+      "verified_live": true
     }
   ],
   "top_brands": [
@@ -245,16 +246,16 @@
       "products": 878
     },
     {
-      "name": "Avène",
-      "products": 840
-    },
-    {
       "name": "Chicco",
       "products": 840
     },
     {
+      "name": "Avène",
+      "products": 838
+    },
+    {
       "name": "Isdin",
-      "products": 828
+      "products": 825
     },
     {
       "name": "Nivea",
@@ -262,7 +263,7 @@
     },
     {
       "name": "La Roche-Posay",
-      "products": 790
+      "products": 791
     }
   ],
   "telegram_alerts": [
@@ -296,7 +297,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 71914,
+    "products": 71877,
     "avg_savings_pct": 29
   },
   "shard_version": "",
