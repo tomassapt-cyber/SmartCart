@@ -25,6 +25,8 @@ const { spawnSync } = require('child_process');
 const { productFingerprint, displayBrand } = require('./lib/product-fingerprint');
 const { upsertStoreItem } = require('./lib/store-item-merge');
 const { classifyDermo } = require('./lib/dermo-classify');
+// 02/12/2026: sem produtos novos — só ofertas em produtos que já existem (ver a lib)
+const { marcarNovo, retirarProdutosNovosNoFicheiro } = require('./lib/sem-produtos-novos');
 
 const ROOT = path.resolve(__dirname, '..');
 const FULL = path.join(ROOT, 'data', 'catalog', 'camelo-full.json');
@@ -81,13 +83,19 @@ const isRealEan = e => /^\d{12,14}$/.test(e || '');
         }
       }
     }
+    // EAN provisório de uma corrida anterior: a ligação por impressão digital nunca o
+    // encontra (o leitor não dá marca), e desde 26/11 o nome vem da listagem — sem isto
+    // um nome diferente criava o mesmo produto outra vez.
+    const provisorio = 'camelo-' + (ep.url || '').split('/').pop().replace(/\.html$/, '').slice(0, 50).replace(/[^a-z0-9-]/gi, '');
+    if (!target && !isRealEan(ep.ean) && eanIndex[provisorio]) target = eanIndex[provisorio];
     if (!target) {
       const dermo = classifyDermo(ep.name);
       if (!dermo) { unmatched++; continue; }
       // CNP-only → EAN sintético; o apply-cnp-merge (pós-processo) resgata-o
       // para o EAN real quando outra loja partilha o mesmo CNP.
-      const newEan = isRealEan(ep.ean) ? ep.ean : ('camelo-' + (ep.url || '').split('/').pop().replace(/\.html$/, '').slice(0, 50).replace(/[^a-z0-9-]/gi, ''));
-      target = { ean: newEan, name: ep.name, brand: displayBrand(ep.brand) || ep.brand || null, category: dermo, image_url: ep.image_url || null, _source: 'camelo-catalog' };
+      const newEan = isRealEan(ep.ean) ? ep.ean : provisorio;
+      // provisório MARCADO: serve à fusão por CNP; se não ligar a outra loja, sai no fim
+      target = marcarNovo({ ean: newEan, name: ep.name, brand: displayBrand(ep.brand) || ep.brand || null, category: dermo, image_url: ep.image_url || null, _source: 'camelo-catalog' }, STORE_SLUG);
       seed.products.push(target); eanIndex[target.ean] = target;
       const fp = productFingerprint(ep); if (fp && !fpIndex[fp]) fpIndex[fp] = target;
       createdNew++;
@@ -100,7 +108,7 @@ const isRealEan = e => /^\d{12,14}$/.test(e || '');
   console.log('══════ Resumo (camelo) ══════');
   console.log(`  Match por EAN real:        ${matchedByEan}`);
   console.log(`  Match por fingerprint:     ${matchedByFp} (upgrades synth→real: ${upgraded})`);
-  console.log(`  Produtos novos (dermo):    ${createdNew}`);
+  console.log(`  Provisórios (dermo):       ${createdNew} — só ficam os que a fusão por CNP ligar a outra loja`);
   console.log(`  Sem match (não-dermo):     ${unmatched}`);
   console.log(`  Ofertas camelo:        +${added} novas, ${updated} actualizadas (total ${sp.items.length})`);
 
@@ -113,6 +121,7 @@ const isRealEan = e => /^\d{12,14}$/.test(e || '');
   run('dedup-store-url', [path.join(ROOT, 'scripts', 'dedup-store-url.js'), '--apply', '--no-inject']);
   run('normalize-brand-display', [path.join(ROOT, 'scripts', 'normalize-brand-display.js'), '--apply', '--no-inject']);
   run('apply-cnp-merge', [path.join(ROOT, 'scripts', 'apply-cnp-merge.js'), '--apply']);
+  retirarProdutosNovosNoFicheiro(SEED_BUNDLE, STORE_SLUG);
   run('Re-injectar no demo/index/catalogo', [path.join(ROOT, 'scripts', 'inject-seed-into-demo.js')]);
   console.log('\n✅ Integração camelo completa.');
 })();

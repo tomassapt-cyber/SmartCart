@@ -1,6 +1,7 @@
 # CosMath — Farmacia Camelo daily price refresh
 # ============================================================
-# farmaciacamelo.pt DynamoCMS (mesma plataforma da vidamais): all-products?p=N -> fichas data-ref=CNP.
+# DynamoCMS (Camelo e Vida+Mais): desde 26/11/2026 lê só a listagem all-products?p=N,
+# ao ritmo do robots.txt (Crawl-delay 10 s, ~50 min) — ver scripts/lib/dynamo-listagem.js.
 #
 # Pipeline:
 #   1. scrape-camelo-catalog.js → data/catalog/camelo-full.json
@@ -13,14 +14,18 @@ on:
     - cron: '15 12 * * *'
     - cron: '15 20 * * *'   # 3x/dia (regra do user 2026-07-03)
     - cron: '15 4 * * *'   # 3x/dia
+  # ensaio na nuvem no próprio PR (3 páginas da listagem, sem publicar)
+  pull_request:
+    paths:
+      - 'scripts/scrape-camelo-catalog.js'
+      - 'scripts/integrate-camelo-catalog.js'
+      - 'scripts/lib/dynamo-listagem.js'
+      - 'scripts/test-dynamo-listagem.cjs'
+      - '.github/workflows/camelo-catalog.yml'
   workflow_dispatch:
     inputs:
       limit:
         description: 'Limit (vazio = sem limite)'
-        required: false
-        default: ''
-      resume:
-        description: 'Retomar do catálogo committed (1 = sim; vazio = scrape completo)'
         required: false
         default: ''
 
@@ -29,7 +34,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 100
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
       NODE_OPTIONS: '--max-old-space-size=4096'
@@ -66,14 +71,18 @@ jobs:
             npm install --no-audit --no-fund
           fi
 
+      - name: Testes do leitor
+        run: node scripts/test-dynamo-listagem.cjs
+
       - name: Scrape Farmacia Camelo
+        env:
+          LIMITE: ${{ github.event_name == 'pull_request' && '36' || github.event.inputs.limit }}
         run: |
-          RESUME=""
-          if [ -n "${{ github.event.inputs.resume }}" ]; then RESUME="--resume"; fi
-          if [ -n "${{ github.event.inputs.limit }}" ]; then
-            node scripts/scrape-camelo-catalog.js --limit=${{ github.event.inputs.limit }} --concurrency=4 --delay=300 $RESUME
+          # orçamento de 70 min: uma volta são ~50 min a 10 s por página; sobra tempo para integrar e gravar
+          if [ -n "$LIMITE" ]; then
+            node scripts/scrape-camelo-catalog.js --limit=$LIMITE
           else
-            node scripts/scrape-camelo-catalog.js --concurrency=4 --delay=300 $RESUME
+            node scripts/scrape-camelo-catalog.js --orcamento-min=70
           fi
 
       - name: Upload scrape artifact (safety-net)
@@ -85,9 +94,11 @@ jobs:
           retention-days: 14
 
       - name: Integrate into seed
+        if: github.event_name != 'pull_request'
         run: node scripts/integrate-camelo-catalog.js
 
       - name: Commit changes
+        if: github.event_name != 'pull_request'
         env:
           GIT_AUTHOR_NAME: CosMath Bot
           GIT_AUTHOR_EMAIL: bot@cosmath.pt
@@ -112,6 +123,7 @@ jobs:
             -m "Auto-update via GitHub Actions. Sem mexer noutras lojas."
 
       - name: Push to main (resilient — re-integra sobre origin em conflito)
+        if: github.event_name != 'pull_request'
         run: |
           set -e
           bash scripts/ci/resilient-push.sh \

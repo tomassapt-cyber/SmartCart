@@ -24,13 +24,15 @@ const COM_CRAWL_DELAY = {
 };
 // leitores que fazem UM pedido por corrida (um feed): a espera cumpre-se sozinha
 const UM_PEDIDO = new Set(['pharma2you']);
-// por corrigir: com 10 s, 2 758 fichas não cabem num job — precisam de rotação com orçamento
-const PENDENTES = new Set(['camelo', 'vidamais']);
+// por corrigir (só pode encolher). Camelo e Vida+Mais saíram a 26/11: passaram a ler a
+// listagem a 10 s (~50 min) em vez de 2 758 fichas — ver lib/dynamo-listagem.js.
+const PENDENTES = new Set([]);
 
-// lê-o diretamente (leitura alargada) ou por uma biblioteca que o lê (Shopkit, fichas existentes)
-const respeita = (txt) => /ritmoDaLoja|prepararLeitura|crawlDelayDe/.test(txt) || /require\('\.\/lib\/(shopkit-granel|fichas-existentes)'\)/.test(txt);
+// lê-o diretamente (leitura alargada) ou por uma biblioteca que o lê (Shopkit, fichas existentes, Dynamo)
+const respeita = (txt) => /ritmoDaLoja|prepararLeitura|crawlDelayDe/.test(txt) || /require\('\.\/lib\/(shopkit-granel|fichas-existentes|dynamo-listagem)'\)/.test(txt);
 const shopkit = fs.readFileSync(path.join(S, 'lib', 'shopkit-granel.js'), 'utf8');
 assert.ok(/ritmoDaLoja/.test(shopkit), 'a recolha Shopkit lê o Crawl-delay');
+assert.ok(/ritmoDaLoja/.test(fs.readFileSync(path.join(S, 'lib', 'dynamo-listagem.js'), 'utf8')), 'a listagem Dynamo lê o Crawl-delay');
 const existentes = fs.readFileSync(path.join(S, 'lib', 'fichas-existentes.js'), 'utf8');
 assert.ok(/crawl-delay/i.test(existentes) && /function crawlDelay/.test(existentes), 'fichas-existentes lê o Crawl-delay');
 
