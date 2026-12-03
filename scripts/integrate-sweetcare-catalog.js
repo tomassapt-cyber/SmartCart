@@ -25,6 +25,7 @@ const { productFingerprint, displayBrand } = require('./lib/product-fingerprint'
 const { criarProdutoPorUrl } = require('./lib/produto-por-url');
 const { criarJaNoSeed } = require('./lib/ja-no-seed');
 const { upsertStoreItem } = require('./lib/store-item-merge');
+const { marcarNovo, temCodigo, retirarProdutosNovosNoFicheiro } = require('./lib/sem-produtos-novos');
 
 const ROOT = path.resolve(__dirname, '..');
 const SWEETCARE_FULL = path.join(ROOT, 'data', 'catalog', 'sweetcare-full.json');
@@ -165,6 +166,7 @@ function isRealEan(ean) { return /^\d{8,14}$/.test(ean || ''); }
         image_url: sp.image_url || null,
         _source: 'sweetcare-catalog',
       };
+      marcarNovo(targetProduct, 'sweetcare', temCodigo(sp));   // produto novo: só aparece no site com uma 2.ª loja
       seed.products.push(targetProduct);
       eanIndex[newEan] = targetProduct;
       const fp = productFingerprint(sp);
@@ -221,6 +223,7 @@ function isRealEan(ean) { return /^\d{8,14}$/.test(ean || ''); }
   console.log('\n▶ apply-cnp-merge (resgate por CNP)...');
   if (spawnSync('node', [path.join(ROOT, 'scripts', 'apply-cnp-merge.js'), '--apply'], { cwd: ROOT, stdio: 'inherit' }).status !== 0) console.warn('⚠ apply-cnp-merge falhou — continuar.');
 
+  retirarProdutosNovosNoFicheiro(SEED_BUNDLE, 'sweetcare');   // produtos novos: escondidos até 2.ª loja; sem código e sozinhos saem
   console.log('\n▶ inject-seed-into-demo...');
   const r = spawnSync('node', [path.join(ROOT, 'scripts', 'inject-seed-into-demo.js')], { cwd: ROOT, stdio: 'inherit' });
   if (r.status === 0) console.log('\n✅ Integração completa.');

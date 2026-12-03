@@ -36,6 +36,7 @@ const { criarProdutoPorUrl } = require('./lib/produto-por-url');
 const { criarJaNoSeed } = require('./lib/ja-no-seed');
 const { upsertStoreItem } = require('./lib/store-item-merge');
 const { classifyDermo } = require('./lib/dermo-classify');
+const { marcarNovo, temCodigo, retirarProdutosNovosNoFicheiro } = require('./lib/sem-produtos-novos');
 
 const ROOT = path.resolve(__dirname, '..');
 const WELLS_FULL = path.join(ROOT, 'data', 'catalog', 'wells-full.json');
@@ -208,6 +209,7 @@ function loadJSON(file) {
           _source: 'wells-catalog',
           _wells_product_id: wp.productId,
         };
+        marcarNovo(targetProduct, 'wells', temCodigo(wp));   // produto novo: só aparece no site com uma 2.ª loja
         seed.products.push(targetProduct);
         if (fp) fpIndex[fp] = targetProduct;
         eanIndex[targetProduct.ean] = targetProduct;
@@ -280,6 +282,7 @@ function loadJSON(file) {
   console.log('\n▶ apply-cnp-merge (resgate por CNP)...');
   if (spawnSync('node', [path.join(ROOT, 'scripts', 'apply-cnp-merge.js'), '--apply'], { cwd: ROOT, stdio: 'inherit' }).status !== 0) console.warn('⚠ apply-cnp-merge falhou — continuar.');
 
+  retirarProdutosNovosNoFicheiro(SEED_BUNDLE, 'wells');   // produtos novos: escondidos até 2.ª loja; sem código e sozinhos saem
   console.log('\n▶ A re-injectar no demo.html...');
   const injectResult = spawnSync('node', [path.join(ROOT, 'scripts', 'inject-seed-into-demo.js')], {
     cwd: ROOT,

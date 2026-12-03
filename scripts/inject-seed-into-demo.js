@@ -214,7 +214,7 @@ const seedJson = JSON.parse(seed);
 (function aplicarFiltroDeVisibilidade() {
   const { applyVisibilityFilter } = require('./lib/catalog-visibility');
   const r = applyVisibilityFilter(seedJson, isNonCosmetic);
-  console.log(`🙈 Filtro de visibilidade: ${r.hidden} produtos ocultos (${r.visiveis} visíveis) · ${r.hiddenOffers} ofertas removidas do render.`);
+  console.log(`🙈 Filtro de visibilidade: ${r.hidden} produtos ocultos (${r.visiveis} visíveis) · ${r.hiddenOffers} ofertas removidas do render · ${r.novosAEspera} produtos novos à espera de 2.ª loja.`);
 })();
 
 // ── Overlay: CATEGORIA corrigida (NÃO-destrutivo) ─────────────────────────

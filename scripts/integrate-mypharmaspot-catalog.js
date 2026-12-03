@@ -31,6 +31,7 @@ const { spawnSync } = require('child_process');
 const { productFingerprint, displayBrand } = require('./lib/product-fingerprint');
 const { upsertStoreItem } = require('./lib/store-item-merge');
 const { classifyDermo } = require('./lib/dermo-classify');
+const { marcarNovo, temCodigo, retirarProdutosNovosNoFicheiro } = require('./lib/sem-produtos-novos');
 
 const ROOT = path.resolve(__dirname, '..');
 const FULL = path.join(ROOT, 'data', 'catalog', 'mypharmaspot-full.json');
@@ -98,7 +99,7 @@ const LIMIAR_PORTES_GRATIS = 9999;
       // CNP-only → EAN sintético; o apply-cnp-merge (pós-processo) resgata-o
       // para o EAN real quando outra loja partilha o mesmo CNP.
       const newEan = isRealEan(ep.ean) ? ep.ean : ('mypharmaspot-' + (ep.url || '').split('/products/').pop().split('?')[0].slice(0, 50).replace(/[^a-z0-9-]/gi, ''));
-      target = { ean: newEan, name: ep.name, brand: displayBrand(ep.brand) || ep.brand || null, category: dermo, image_url: ep.image_url || null, _source: 'mypharmaspot-catalog' };
+      target = marcarNovo({ ean: newEan, name: ep.name, brand: displayBrand(ep.brand) || ep.brand || null, category: dermo, image_url: ep.image_url || null, _source: 'mypharmaspot-catalog' }, STORE_SLUG, temCodigo(ep));
       seed.products.push(target); eanIndex[target.ean] = target;
       const fp = productFingerprint(ep); if (fp && !fpIndex[fp]) fpIndex[fp] = target;
       createdNew++;
@@ -124,6 +125,7 @@ const LIMIAR_PORTES_GRATIS = 9999;
   run('dedup-store-url', [path.join(ROOT, 'scripts', 'dedup-store-url.js'), '--apply', '--no-inject']);
   run('normalize-brand-display', [path.join(ROOT, 'scripts', 'normalize-brand-display.js'), '--apply', '--no-inject']);
   run('apply-cnp-merge', [path.join(ROOT, 'scripts', 'apply-cnp-merge.js'), '--apply']);
+  retirarProdutosNovosNoFicheiro(SEED_BUNDLE, STORE_SLUG);   // produtos novos: escondidos até 2.ª loja; sem código e sozinhos saem
   run('Re-injectar no demo/index/catalogo', [path.join(ROOT, 'scripts', 'inject-seed-into-demo.js')]);
   console.log('\n✅ Integração mypharmaspot completa.');
 })();
