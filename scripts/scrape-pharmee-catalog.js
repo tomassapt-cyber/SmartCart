@@ -5,7 +5,10 @@
  * Pharmee: JSON-LD Product na ficha com gtin13=EAN-13 real + sku/productID=CNP.
  * Sitemap flat /sitemaps/sitemap_products_pt.xml (~3k URLs .._pNNN.html).
  *
- * Uso: node scripts/scrape-pharmee-catalog.js [--limit=N] [--resume]
+ * Ritmo (02/12/2026): 5 s entre pedidos, rotação com orçamento (lib/rotacao-leitura.js) e,
+ * se a loja cortar, espera até voltar (lib/leitura-alargada.js esperarDesbloqueio).
+ *
+ * Uso: node scripts/scrape-pharmee-catalog.js [--limit=N] [--orcamento-min=M]
  */
 const fs = require('fs');
 const { imagemDoJsonLd, imagemValida } = require('./lib/imagem-valida');
@@ -18,14 +21,19 @@ const CATALOG_DIR = path.join(ROOT, 'data', 'catalog');
 const OUT_FILE = path.join(CATALOG_DIR, 'pharmee-full.json');
 const BASE = 'https://www.pharmeestore.com';
 
+const { prepararRotacao, orcamentoDosArgs } = require('./lib/rotacao-leitura');
 const args = Object.fromEntries(process.argv.slice(2).map(a => { const m = a.match(/^--([^=]+)(?:=(.*))?$/); return m ? [m[1], m[2] ?? true] : [a, true]; }));
 const LIMIT = args.limit ? parseInt(args.limit, 10) : Infinity;
 const RESUME = !!args.resume;
 const CONCURRENCY = args.concurrency ? Math.max(1, Math.min(6, parseInt(args.concurrency, 10))) : 4;
-const DELAY_MS = args.delay ? parseInt(args.delay, 10) : 300;
+// 5 s de início a início (02/12/2026). Mesmo a 1 s (o Crawl-delay) a loja corta: desde 29/11
+// as corridas vão a 0,1 fichas/s com ~22% de erros e o GitHub cancela-as às 2h30 — a
+// última publicação foi a 25/11. É o padrão da Sofarma (#175): a 5 s não cortou.
+const DELAY_MS = args.delay ? parseInt(args.delay, 10) : 5000;
+const ORCAMENTO_MIN = orcamentoDosArgs(args);
 const CHECKPOINT_EVERY = 100;
 const { UA_COSMATH: UA } = require('./lib/identidade');   // robô do CosMath, não um browser
-const { ritmoDaLoja } = require('./lib/leitura-alargada');
+const { ritmoDaLoja, esperarDesbloqueio } = require('./lib/leitura-alargada');
 
 function locs(xml) { return (xml.match(/<loc>([^<]+)<\/loc>/g) || []).map(m => m.replace(/<\/?loc>/g, '').trim().replace(/&amp;/g, '&')); }
 function slugLooksCosmetic(u) { const slug = ((u.split('/').pop() || '').replace(/_p\d+\.html$/, '') || '').replace(/-/g, ' '); return slug && !isNonCosmetic(slug); }
@@ -73,8 +81,9 @@ async function fetchText(url, attempt = 1) {
 }
 async function fetchPage(url, attempt = 1) {
   let r;
-  try { r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'pt-PT,pt;q=0.9' }, redirect: 'follow' }); }
-  catch (e) { if (attempt < 3) { await new Promise(s => setTimeout(s, 2000 * attempt)); return fetchPage(url, attempt + 1); } return { status: 'fetch_error', error: e.message }; }
+  // sem ligação: não se repete aqui — quem chama espera que a loja volte (esperarDesbloqueio)
+  try { r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'pt-PT,pt;q=0.9' }, redirect: 'follow', signal: AbortSignal.timeout(30000) }); }
+  catch (e) { return { status: 'fetch_error', error: e.message }; }
   const drop = () => { try { return r.body ? r.body.cancel().catch(() => {}) : undefined; } catch { return undefined; } };
   if (r.status === 404 || r.status === 410) { await drop(); return { status: 'not_found' }; }
   if (r.status === 429 || r.status >= 500) { await drop(); if (attempt < 3) { await new Promise(s => setTimeout(s, 3000 * attempt)); return fetchPage(url, attempt + 1); } return { status: 'http_error', http: r.status }; }
@@ -108,6 +117,12 @@ async function main() {
   const t0 = urls.length;
   urls = urls.filter(slugLooksCosmetic);
   console.log(`  ${t0} fichas → ${urls.length} após filtro de slug não-cosmético`);
+  // a 5 s as ~2 700 fichas são ~3,7 h: lê-se primeiro o que está há mais tempo sem leitura,
+  // até ao orçamento; o resto fica com a data antiga (o integrador só acrescenta/atualiza)
+  const rot = prepararRotacao({ loja: 'pharmee', itens: urls, orcamentoMin: ORCAMENTO_MIN });
+  console.log('  ' + rot.resumo);
+  urls = rot.fila;
+  const gravarMemoria = () => { if (LIMIT === Infinity) rot.gravar(); };   // o ensaio com --limit não conta como lido
   if (LIMIT !== Infinity) urls = urls.slice(0, LIMIT);
   const cp = loadCheckpoint();
   const products = cp ? cp.products : [];
@@ -122,21 +137,40 @@ async function main() {
   const start = Date.now(); let i = 0;
   const stats = { ok: 0, skipped: 0, not_found: 0, error: 0 };
   const motivos = new Map();   // porque falhou: sem isto o log só dizia «err:697»
+  // corte da loja: sem ligação, ou 429/503 depois das tentativas curtas
+  const bloqueio = r => r.status === 'fetch_error' || (r.status === 'http_error' && (r.http === 429 || r.http === 503));
+  let adiadas = 0, bloqueios = 0, esperaMs = 0;
   async function worker() {
     while (i < queue.length) {
+      if (rot.fimDoTempo()) { adiadas = queue.length - i; i = queue.length; break; }
       const url = queue[i++];
-      const r = await fetchPage(url); const scraped_at = new Date().toISOString();
+      let r = await fetchPage(url);
+      if (bloqueio(r)) {
+        // esperar que a loja volte, tentando a MESMA ficha de minuto a minuto, em vez de queimar fichas
+        bloqueios++;
+        console.log(`  🚧 a loja cortou (${r.http ? 'HTTP ' + r.http : r.error}) — tento a mesma ficha de minuto a minuto`);
+        const d = await esperarDesbloqueio(async () => { const x = await fetchPage(url); return bloqueio(x) ? { status: 'fetch_error' } : x; }, { fimDoTempo: rot.fimDoTempo });
+        esperaMs += d.esperouMs;
+        if (!d.r) { console.log(`  ✗ continua sem responder ao fim de ${Math.round(d.esperouMs / 60000)} min — paro; o resto fica para a próxima`); adiadas = queue.length - i + 1; i = queue.length; break; }
+        ritmo.atrasoMs = Math.min(10000, Math.round(ritmo.atrasoMs * 1.5));
+        console.log(`  ✓ voltou ao fim de ${Math.round(d.esperouMs / 60000)} min — passo a ${ritmo.atrasoMs} ms entre pedidos`);
+        r = d.r;
+      }
+      const scraped_at = new Date().toISOString();
       // a imagem vem relativa ("/api/api.php/getImage/…") → absoluta pelo URL da ficha
-      if (r.status === 'ok') { const d = extractProductData(r.html); if (d) { d.image_url = imagemValida(d.image_url, url); products.push(JSON.parse(JSON.stringify({ url, status: 'ok', scraped_at, ...d }))); stats.ok++; } else stats.skipped++; }
-      else if (r.status === 'not_found') stats.not_found++;
+      if (r.status === 'ok') { const d = extractProductData(r.html); if (d) { d.image_url = imagemValida(d.image_url, url); products.push(JSON.parse(JSON.stringify({ url, status: 'ok', scraped_at, ...d }))); stats.ok++; } else stats.skipped++; rot.lida(url); }
+      else if (r.status === 'not_found') { stats.not_found++; rot.lida(url); }
       else { stats.error++; const m = r.http ? `HTTP ${r.http}` : `rede: ${String(r.error || '').slice(0, 50)}`; motivos.set(m, (motivos.get(m) || 0) + 1); }
       const total = stats.ok + stats.skipped + stats.not_found + stats.error;
-      if (total % CHECKPOINT_EVERY === 0) { saveCheckpoint(products); const rate = total / ((Date.now() - start) / 1000); console.log(`  [${total}/${queue.length}] ok:${stats.ok} skip:${stats.skipped} 404:${stats.not_found} err:${stats.error} · ${rate.toFixed(1)}/s · ETA ${Math.round((queue.length - total) / rate / 60)}m`); }
+      if (total % CHECKPOINT_EVERY === 0) { saveCheckpoint(products); gravarMemoria(); const rate = total / ((Date.now() - start) / 1000); console.log(`  [${total}/${queue.length}] ok:${stats.ok} skip:${stats.skipped} 404:${stats.not_found} err:${stats.error} · ${rate.toFixed(2)}/s · ETA ${Math.round((queue.length - total) / rate / 60)}m`); }
       await new Promise(s => setTimeout(s, ritmo.crawlDelay ? ritmo.atrasoMs : ritmo.atrasoMs + Math.random() * ritmo.atrasoMs * 0.3));
     }
   }
   await Promise.all(Array.from({ length: ritmo.concorrencia }, worker));
+  gravarMemoria();
   if (motivos.size) console.log(`  erros por motivo: ${[...motivos].sort((a, b) => b[1] - a[1]).map(([m, n]) => `${n}× ${m}`).join(' · ')}`);
+  if (bloqueios) console.log(`  cortes da loja: ${bloqueios} (${Math.round(esperaMs / 60000)} min à espera)`);
+  if (adiadas) console.log(`  ⏱ orçamento esgotado: ${adiadas} fichas ficam para a próxima corrida (as lidas há menos tempo)`);
   if (products.length === 0) { console.error('✗ 0 produtos — NÃO sobrescrevo o catálogo existente.'); process.exit(1); }
   saveCheckpoint(products, false);
   if (LIMIT !== Infinity) console.log(`[--limit=${LIMIT}] smoke-test: catálogo de produção NÃO escrito.`);
