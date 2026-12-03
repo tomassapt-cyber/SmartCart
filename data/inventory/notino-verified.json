@@ -3,8 +3,8 @@
   "store_slug": "notino",
   "store_name": "Notino PT",
   "store_url": "https://www.notino.pt",
-  "verified_at": "2026-12-01T20:41:08.422Z",
-  "method": "playwright-headless (refresh 2026-12-01)",
+  "verified_at": "2026-12-03T01:45:07.359Z",
+  "method": "playwright-headless (refresh 2026-12-03)",
   "items": [
     {
       "ean": "3145891264100",
