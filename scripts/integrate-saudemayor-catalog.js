@@ -25,6 +25,7 @@ const { spawnSync } = require('child_process');
 const { productFingerprint, displayBrand } = require('./lib/product-fingerprint');
 const { upsertStoreItem } = require('./lib/store-item-merge');
 const { classifyDermo } = require('./lib/dermo-classify');
+const { marcarNovo, temCodigo, retirarProdutosNovosNoFicheiro } = require('./lib/sem-produtos-novos');
 
 const ROOT = path.resolve(__dirname, '..');
 const FULL = path.join(ROOT, 'data', 'catalog', 'saudemayor-full.json');
@@ -84,7 +85,7 @@ const isRealEan = e => /^\d{12,14}$/.test(e || '');
     if (!target) {
       const dermo = classifyDermo(ep.name);
       if (!dermo) { unmatched++; continue; }
-      target = { ean: ep.ean, name: ep.name, brand: displayBrand(ep.brand) || ep.brand || null, category: dermo, image_url: ep.image_url || null, _source: 'saudemayor-catalog' };
+      target = marcarNovo({ ean: ep.ean, name: ep.name, brand: displayBrand(ep.brand) || ep.brand || null, category: dermo, image_url: ep.image_url || null, _source: 'saudemayor-catalog' }, STORE_SLUG, temCodigo(ep));
       seed.products.push(target); eanIndex[ep.ean] = target;
       const fp = productFingerprint(ep); if (fp && !fpIndex[fp]) fpIndex[fp] = target;
       createdNew++;
@@ -110,6 +111,7 @@ const isRealEan = e => /^\d{12,14}$/.test(e || '');
   run('dedup-store-url', [path.join(ROOT, 'scripts', 'dedup-store-url.js'), '--apply', '--no-inject']);
   run('normalize-brand-display', [path.join(ROOT, 'scripts', 'normalize-brand-display.js'), '--apply', '--no-inject']);
   run('apply-cnp-merge', [path.join(ROOT, 'scripts', 'apply-cnp-merge.js'), '--apply']);
+  retirarProdutosNovosNoFicheiro(SEED_BUNDLE, STORE_SLUG);   // produtos novos: escondidos até 2.ª loja; sem código e sozinhos saem
   run('Re-injectar no demo/index/catalogo', [path.join(ROOT, 'scripts', 'inject-seed-into-demo.js')]);
   console.log('\n✅ Integração saudemayor completa.');
 })();

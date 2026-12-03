@@ -29,6 +29,7 @@ const { productFingerprint, displayBrand, sinalDeProdutoDiferente } = require('.
 const { criarProdutoPorUrl } = require('./lib/produto-por-url');
 const { criarJaNoSeed } = require('./lib/ja-no-seed');
 const { upsertStoreItem } = require('./lib/store-item-merge');
+const { marcarNovo, temCodigo, retirarProdutosNovosNoFicheiro } = require('./lib/sem-produtos-novos');
 
 const ROOT = path.resolve(__dirname, '..');
 const DRUNI_FULL = path.join(ROOT, 'data', 'catalog', 'druni-full.json');
@@ -217,6 +218,7 @@ function isRealEan(ean) {
         image_url: dp.image_url || null,
         _source: 'druni-catalog',
       };
+      marcarNovo(targetProduct, 'druni', temCodigo(dp));   // produto novo: só aparece no site com uma 2.ª loja
       seed.products.push(targetProduct);
       eanIndex[newEan] = targetProduct;
       const fp = productFingerprint(dp);
@@ -334,6 +336,7 @@ function isRealEan(ean) {
   console.log('\n▶ apply-cnp-merge (resgate por CNP)...');
   if (spawnSync('node', [path.join(ROOT, 'scripts', 'apply-cnp-merge.js'), '--apply'], { cwd: ROOT, stdio: 'inherit' }).status !== 0) console.warn('⚠ apply-cnp-merge falhou — continuar.');
 
+  retirarProdutosNovosNoFicheiro(SEED_BUNDLE, 'druni');   // produtos novos: escondidos até 2.ª loja; sem código e sozinhos saem
   console.log('\n▶ Re-injectando no demo.html + index.html...');
   const r = spawnSync('node', [path.join(ROOT, 'scripts', 'inject-seed-into-demo.js')], {
     cwd: ROOT, stdio: 'inherit',

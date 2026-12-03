@@ -31,6 +31,7 @@ const { spawnSync } = require('child_process');
 const { productFingerprint, normalizeBrand, displayBrand } = require('./lib/product-fingerprint');
 const { upsertStoreItem } = require('./lib/store-item-merge');
 const { classifyDermo } = require('./lib/dermo-classify');
+const { marcarNovo, temCodigo, retirarProdutosNovosNoFicheiro } = require('./lib/sem-produtos-novos');
 
 const ROOT = path.resolve(__dirname, '..');
 const LDF_FULL = path.join(ROOT, 'data', 'catalog', 'lojafarmacia-full.json');
@@ -150,6 +151,7 @@ function isRealEan(ean) { return /^\d{12,14}$/.test(ean || ''); }
         image_url: ep.image_url || null,
         _source: 'lojafarmacia-catalog',
       };
+      marcarNovo(target, STORE_SLUG, temCodigo(ep));   // produto novo: só aparece no site com uma 2.ª loja
       seed.products.push(target);
       eanIndex[ep.ean] = target;
       const fp = productFingerprint(ep);
@@ -206,6 +208,7 @@ function isRealEan(ean) { return /^\d{12,14}$/.test(ean || ''); }
   console.log('\n▶ apply-cnp-merge (resgate por CNP)...');
   if (spawnSync('node', [path.join(ROOT, 'scripts', 'apply-cnp-merge.js'), '--apply'], { cwd: ROOT, stdio: 'inherit' }).status !== 0) console.warn('⚠ apply-cnp-merge falhou — continuar.');
 
+  retirarProdutosNovosNoFicheiro(SEED_BUNDLE, STORE_SLUG);   // produtos novos: escondidos até 2.ª loja; sem código e sozinhos saem
   console.log('\n▶ Re-injectando no demo.html + index.html...');
   const r = spawnSync('node', [path.join(ROOT, 'scripts', 'inject-seed-into-demo.js')], { cwd: ROOT, stdio: 'inherit' });
   if (r.status === 0) console.log('\n✅ Integração loja-farmacia completa.');

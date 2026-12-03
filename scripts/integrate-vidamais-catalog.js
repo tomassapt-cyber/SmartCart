@@ -25,8 +25,8 @@ const { spawnSync } = require('child_process');
 const { productFingerprint, displayBrand } = require('./lib/product-fingerprint');
 const { upsertStoreItem } = require('./lib/store-item-merge');
 const { classifyDermo } = require('./lib/dermo-classify');
-// 02/12/2026: sem produtos novos — só ofertas em produtos que já existem (ver a lib)
-const { marcarNovo, retirarProdutosNovosNoFicheiro } = require('./lib/sem-produtos-novos');
+// 02–03/12/2026: produtos novos só aparecem no site com uma 2.ª loja (ver a lib)
+const { marcarNovo, temCodigo, retirarProdutosNovosNoFicheiro } = require('./lib/sem-produtos-novos');
 
 const ROOT = path.resolve(__dirname, '..');
 const FULL = path.join(ROOT, 'data', 'catalog', 'vidamais-full.json');
@@ -95,7 +95,7 @@ const isRealEan = e => /^\d{12,14}$/.test(e || '');
       // para o EAN real quando outra loja partilha o mesmo CNP.
       const newEan = isRealEan(ep.ean) ? ep.ean : provisorio;
       // provisório MARCADO: serve à fusão por CNP; se não ligar a outra loja, sai no fim
-      target = marcarNovo({ ean: newEan, name: ep.name, brand: displayBrand(ep.brand) || ep.brand || null, category: dermo, image_url: ep.image_url || null, _source: 'vidamais-catalog' }, STORE_SLUG);
+      target = marcarNovo({ ean: newEan, name: ep.name, brand: displayBrand(ep.brand) || ep.brand || null, category: dermo, image_url: ep.image_url || null, _source: 'vidamais-catalog' }, STORE_SLUG, temCodigo(ep));
       seed.products.push(target); eanIndex[target.ean] = target;
       const fp = productFingerprint(ep); if (fp && !fpIndex[fp]) fpIndex[fp] = target;
       createdNew++;
@@ -108,7 +108,7 @@ const isRealEan = e => /^\d{12,14}$/.test(e || '');
   console.log('══════ Resumo (vidamais) ══════');
   console.log(`  Match por EAN real:        ${matchedByEan}`);
   console.log(`  Match por fingerprint:     ${matchedByFp} (upgrades synth→real: ${upgraded})`);
-  console.log(`  Provisórios (dermo):       ${createdNew} — só ficam os que a fusão por CNP ligar a outra loja`);
+  console.log(`  Provisórios (dermo):       ${createdNew} — escondidos no site até haver 2.ª loja (sem código e sozinhos saem)`);
   console.log(`  Sem match (não-dermo):     ${unmatched}`);
   console.log(`  Ofertas vidamais:        +${added} novas, ${updated} actualizadas (total ${sp.items.length})`);
 
