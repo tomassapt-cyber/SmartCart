@@ -64,6 +64,11 @@ jobs:
       - name: Teste dos perfumes e dos tamanhos
         run: node scripts/test-perfumes-selecao.cjs
 
+      # 2026-12-03: cada integrador grava no `_source` o seu próprio nome (a Primor
+      # gravava 'cocooncenter-catalog').
+      - name: Teste da etiqueta de origem
+        run: node scripts/test-etiqueta-source.cjs
+
       # Leitura alargada (2026-11-16): a memória das fichas já vistas fora do filtro
       # (url → EAN) passa de corrida em corrida pela cache do Actions, não pelo git.
       # Se a cache se perder, a descoberta recomeça; nada se estraga. Ver

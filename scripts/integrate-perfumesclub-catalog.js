@@ -82,7 +82,7 @@ const isRealEan = e => /^\d{12,14}$/.test(e || '');
     if (!target) {
       const dermo = classifyDermo(ep.name);
       if (!dermo) { unmatched++; continue; }
-      target = { ean: ep.ean, name: ep.name, brand: displayBrand(ep.brand) || ep.brand || null, category: dermo, image_url: ep.image_url || null, _source: 'cocooncenter-catalog' };
+      target = { ean: ep.ean, name: ep.name, brand: displayBrand(ep.brand) || ep.brand || null, category: dermo, image_url: ep.image_url || null, _source: 'perfumesclub-catalog' };
       seed.products.push(target); eanIndex[ep.ean] = target;
       const fp = productFingerprint(ep); if (fp && !fpIndex[fp]) fpIndex[fp] = target;
       createdNew++;
