@@ -111,26 +111,34 @@ jobs:
               exit 0
             fi
           
-            # compare BASE...HEAD: ahead significa que target descende de current.
-            relation="$(gh api "$repo/compare/${current}...${target}" --jq '.status')"
-            case "$relation" in
-              behind)
-                echo "Sincronização antiga ignorada: deploy=$current, alvo=$target"
-                exit 0 ;;
-              identical)
-                echo "deploy já está em $target"
-                exit 0 ;;
-              ahead)
-                # A API recusa um recuo mesmo se outra corrida mexer na ref entretanto.
-                if gh api "$repo/git/refs/heads/deploy" -X PATCH -f sha="$target" -F force=false; then
-                  echo "deploy avançou para $target"
-                  exit 0
-                fi
-                echo "deploy mudou durante a atualização; nova leitura ($attempt/5)." >&2 ;;
-              *)
-                echo "Histórico divergente entre deploy=$current e alvo=$target ($relation); intervenção necessária." >&2
-                exit 1 ;;
-            esac
+            # Avançar SEM perguntar antes à API compare (03/12/2026): com o seed em pedaços,
+            # a diferença entre deploy e main ficou grande demais e a compare passou a dar
+            # 422 «this diff is taking too long to generate» — o deploy ficou parado em
+            # 01/12. O PATCH com force=false já só aceita avançar para a frente (a API
+            # recusa com 422 «Update is not a fast forward»), e não calcula diferenças.
+            if out="$(gh api "$repo/git/refs/heads/deploy" -X PATCH -f sha="$target" -F force=false 2>&1)"; then
+              echo "deploy avançou para $target"
+              exit 0
+            fi
+            echo "$out" >&2
+            if ! grep -qi 'fast.forward' <<<"$out"; then
+              echo "Erro da API ao avançar deploy; nova leitura ($attempt/5)." >&2
+              sleep 5
+              continue
+            fi
+            # Não é avanço: o alvo não descende de deploy.
+            agora="$(gh api "$repo/git/refs/heads/deploy" --jq '.object.sha')"
+            if [ "$agora" != "$current" ]; then
+              echo "deploy mudou durante a atualização; nova leitura ($attempt/5)." >&2
+              continue
+            fi
+            if [ "$DEPLOY_EVENT" = workflow_run ]; then
+              # um db-sync antigo: entretanto o cron ou um push já pôs deploy num commit mais novo
+              echo "Sincronização antiga ignorada: deploy=$current, alvo=$target"
+              exit 0
+            fi
+            echo "Histórico divergente entre deploy=$current e main=$target; intervenção necessária." >&2
+            exit 1
           done
           
           echo 'Não foi possível avançar deploy após 5 tentativas.' >&2
