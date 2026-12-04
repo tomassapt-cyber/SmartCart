@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:18:30.729Z",
+  "generated_at": "2026-12-04T06:14:26.698Z",
   "source": "google-suggest-pt",
   "products": [
     {
@@ -19,12 +19,12 @@
       "name": "Sérum Con Ácido Hialurónico",
       "brand": "CeraVe",
       "image_url": "https://www.druni.pt/media/catalog/product/5/8/5801651.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 13.64,
-      "best_store": "Farmácia Cuida",
-      "best_store_slug": "farmaciacuida",
-      "best_url": "https://farmaciacuida.com/products/cerave-serum-hidratante-com-acido-hialuronico-52ml",
+      "best_price": 13.9,
+      "best_store": "WOWFARMA",
+      "best_store_slug": "wowfarma",
+      "best_url": "https://www.wowfarma.pt/cerave-serum-hidratante-acido-hialuronico-30ml.html",
       "search_term": "acido hialuronico gluteos",
-      "pop_score": 45
+      "pop_score": 43
     },
     {
       "ean": "7427244506335",
@@ -36,7 +36,7 @@
       "best_store_slug": "barreiros",
       "best_url": "https://www.farmaciabarreiros.com/beleza/rosto/hidratacao-rosto/papillon-creme-de-rosto-vitamina-c-50-ml",
       "search_term": "vitamina c rosto melhores",
-      "pop_score": 41
+      "pop_score": 40
     },
     {
       "ean": "3372290001805",
@@ -48,14 +48,14 @@
       "best_store_slug": "pharma24",
       "best_url": "https://www.pharma24.pt/lazartigue-clear-ch-caspa-seca-250ml",
       "search_term": "shampoo anticaspa",
-      "pop_score": 40
+      "pop_score": 39
     },
     {
       "ean": "3701129804193",
       "name": "Bioderma Atoderm Creme de Mãos",
       "brand": "Bioderma",
       "image_url": "https://assets.atida.com/transform/915a1e61-d5e3-4d09-86a9-7b438830bb19/Bioderma-Atoderm-Crema-de-Manos-50-ml",
-      "best_price": 3.99,
+      "best_price": 3.79,
       "best_store": "Atida | Mifarma PT",
       "best_store_slug": "atida",
       "best_url": "https://www.atida.com/pt-pt/bioderma-atoderm-creme-de-maos-50ml",
@@ -67,36 +67,36 @@
       "name": "Avène Protetor Solar Creme FPS50+",
       "brand": "Avène",
       "image_url": "https://byfarma.pt/assets/captura-de-ecra-2025-03-26-153317.jpg",
-      "best_price": 11.95,
-      "best_store": "A Sua Farmácia Online",
-      "best_store_slug": "asuafarmaciaonline",
-      "best_url": "https://www.asuafarmaciaonline.pt/av-ne-solar-creme-spf-50-50ml.html",
+      "best_price": 12.07,
+      "best_store": "Cocooncenter",
+      "best_store_slug": "cocooncenter",
+      "best_url": "https://www.cocooncenter.pt/avene-fluido-spf50-50-ml/78656.html",
       "search_term": "la roche posay protetor solar",
-      "pop_score": 31
+      "pop_score": 30
+    },
+    {
+      "ean": "5201279072193",
+      "name": "Apivita Express Beauty Máscara Facial de Limpeza Profunda com Argila Verde 2x",
+      "brand": "Apivita",
+      "image_url": "https://assets.atida.com/transform/409c59de-e1be-40e8-9201-1724cf83efd9/Apivita-Express-Beauty-Mascarilla-Facial-Limpieza-Profunda-con-Arcilla-Verde-2x8-ml",
+      "best_price": 2.42,
+      "best_store": "Farmácia.pt",
+      "best_store_slug": "farmaciapt",
+      "best_url": "https://farmacia.pt/apivita-express-beauty-mascara-limpeza-profunda-argila-verde-2x8ml",
+      "search_term": "mascara facial coreana",
+      "pop_score": 29
     },
     {
       "ean": "020714002527",
       "name": "Esfoliante Esfoliante facial",
       "brand": "Clinique",
       "image_url": "https://cdnpt2.primor.eu/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/0/T/0TF00097_1_eb5d.jpg",
-      "best_price": 22.28,
-      "best_store": "Balvera",
-      "best_store_slug": "balvera",
-      "best_url": "https://balvera.pt/produtos/clinique-exfoliating-scrub-1",
-      "search_term": "esfoliante facial mercadona",
-      "pop_score": 30
-    },
-    {
-      "ean": "4005900550583",
-      "name": "Anti-Pigment Dual Serum",
-      "brand": "Eucerin",
-      "image_url": "https://www.druni.pt/media/catalog/product/5/7/5795032.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 24.78,
-      "best_store": "Farmácia 365",
-      "best_store_slug": "farmacia365",
-      "best_url": "https://www.farmacia365.pt/eucerin-anti-pigment-dual-serum-30ml",
-      "search_term": "eucerin anti-pigment dual sérum",
-      "pop_score": 23
+      "best_price": 21.74,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/clinique-esfoliante-esfoliante-facial-14204.html",
+      "search_term": "esfoliante facial caseiro",
+      "pop_score": 26
     }
   ]
 }
