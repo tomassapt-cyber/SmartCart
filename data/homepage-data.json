@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T04:49:57.135Z",
-  "seed_total_products": 106229,
+  "generated_at": "2026-12-04T04:14:05.432Z",
+  "seed_total_products": 106299,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -111,17 +111,17 @@
       "name": "Neutrogena Pack Creme Mãos Concentrado + Stick Labial",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/9/6932178.jpg",
-      "best_price": 3.24,
-      "best_store": "Sofarma",
-      "best_store_slug": "sofarma",
-      "best_url": "https://www.sofarma.com/pt/beleza/neutrogena-creme-maos-concentrado-+-stick-labial_p13679.html"
+      "best_price": 4.63,
+      "best_store": "Unifarma",
+      "best_store_slug": "unifarma",
+      "best_url": "https://www.unifarma.pt/products/neutrogena-formula-norueguesa-creme-de-maos-concentrado-hidratacao-intensa-50ml"
     },
     {
       "ean": "3574661874951",
       "name": "Neutrogena Collagen Bank Coffret Creme SPF + Oferta Creme de Olhos",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/8/68ec01e3918c0_Neutrogenacollagenbankcoffretcremeofertaolhos_1.png",
-      "best_price": 13.88,
+      "best_price": 13.9,
       "best_store": "Love My Pharma",
       "best_store_slug": "lovemypharma",
       "best_url": "https://lovemypharma.com/products/neutrogena-coffret-collagen-bank-creme-spf30-gel-creme-olhos"
@@ -131,7 +131,7 @@
       "name": "Neutrogena Corpo Pack Loção Hidratante Profunda Hidratação Intensa +",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a2f19e694f15_corpo15_1.jpg",
-      "best_price": 10.56,
+      "best_price": 10.58,
       "best_store": "Love My Pharma",
       "best_store_slug": "lovemypharma",
       "best_url": "https://lovemypharma.com/products/ducray-locao-corpo-hidratacao-profunda-pack-promocional"
@@ -158,35 +158,6 @@
     }
   ],
   "em_alta": [
-    {
-      "ean": "8436616950187",
-      "name": "Rose Quartz Facial Cleanser",
-      "brand": "Freshly Cosmetics",
-      "image_url": "https://wells.pt/on/demandware.static/-/Sites-wells-master-catalog/default/dw98da7664/images/wells/820/8207032-ROSTO-ROSE-QUARTZ-FACIAL-CLEANSER-FRESHLY-COSMETICS-P-01.jpg",
-      "best_price": 11.97,
-      "best_store": "Wells",
-      "best_store_slug": "wells",
-      "best_url": "https://wells.pt/rose-quartz-facial-cleanser-352576.html",
-      "volume_ml": 100,
-      "previous_price": 19.95,
-      "discount_pct": 40,
-      "dropped_day": 20783,
-      "verified_live": true
-    },
-    {
-      "ean": "4064665202663",
-      "name": "OPI Cuidados com as unhas Nail Envy Alpine Snow /",
-      "brand": "OPI",
-      "image_url": "https://www.lojashampoo.pt/image/cache/catalog/products/opi/4064665202663-800x800.jpg",
-      "best_price": 12.89,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/opi-fortalecedor-de-unhas-nail-envy-verniz-e-fortalecedor-de-unhas-110537.html#variant-0MM17517",
-      "previous_price": 19.95,
-      "discount_pct": 35,
-      "dropped_day": 20785,
-      "verified_live": true
-    },
     {
       "ean": "4005900868619",
       "name": "Nivea Body Milk Leite Corporal Nutritivo",
@@ -230,12 +201,40 @@
       "discount_pct": 35,
       "dropped_day": 20783,
       "verified_live": true
+    },
+    {
+      "ean": "3600524073466",
+      "name": "L'Oréal Men Expert Total Clean Gel de Banho",
+      "brand": "L'Oréal Paris",
+      "image_url": "https://aveirofarma.pt/image/cache/catalog/products/loreal_paris/3600524073466-800x800.jpg",
+      "best_price": 2.44,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/l-oreal-men-expert-l-oreal-men-expert-pure-carv-o-gel-de-banho-5-em-1-para-homem-71931.html",
+      "previous_price": 3.75,
+      "discount_pct": 35,
+      "dropped_day": 20783,
+      "verified_live": true
+    },
+    {
+      "ean": "3600531384159",
+      "name": "Maybelline New York Fit Me Matte & Refine Mattifying Powder Shade 105 Natural Ivory Very Fair Skin. -",
+      "brand": "Maybelline",
+      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dw24a93639/images/hi-res/002987891.jpg?sw=250&amp;sh=250&amp;sm=fit&amp;bgcolor=FFFFFF",
+      "best_price": 4.74,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/maybelline-new-york-fit-mer-po-matte-poreless-110277.html#variant-0MR14963",
+      "previous_price": 6.79,
+      "discount_pct": 30,
+      "dropped_day": 20790,
+      "verified_live": true
     }
   ],
   "top_brands": [
     {
       "name": "Clarins",
-      "products": 909
+      "products": 910
     },
     {
       "name": "Essence",
@@ -246,16 +245,16 @@
       "products": 878
     },
     {
-      "name": "Avène",
-      "products": 840
-    },
-    {
       "name": "Chicco",
       "products": 840
     },
     {
+      "name": "Avène",
+      "products": 836
+    },
+    {
       "name": "Isdin",
-      "products": 826
+      "products": 825
     },
     {
       "name": "Nivea",
@@ -297,7 +296,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 71827,
+    "products": 71874,
     "avg_savings_pct": 29
   },
   "shard_version": "",
