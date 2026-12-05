@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-05T00:09:18.629Z",
+  "scraped_at": "2026-12-05T03:25:49.854Z",
   "source": "/home/runner/work/SmartCart/SmartCart/data/catalog/druni-urls.json",
   "in_progress": false,
   "stats": {
-    "total": 5561,
-    "ok": 5543,
+    "total": 5565,
+    "ok": 5548,
     "blocked": 0,
-    "no_jsonld": 18,
+    "no_jsonld": 17,
     "error": 0
   },
   "products": [
@@ -39279,123 +39279,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2797
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/alisadores-cabelo",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/cabeleireiro-profissional/alisadores-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2519
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/modeladores-cabelo",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/cabeleireiro-profissional/modeladores-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2450
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/secadores-cabelo",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/cabeleireiro-profissional/secadores-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3171
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/utensilios-electricos",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/cabeleireiro-profissional/utensilios-electricos",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2405
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/condicionadores/sem-sulfatos-ou-silicones",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/condicionadores/sem-sulfatos-ou-silicones",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3016
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/shampoos/cabelo-fino-volume",
-      "lastmod": "2026-03-10T13:53:33+00:00",
-      "priority": 1,
-      "slug": "cabelo/shampoos/cabelo-fino-volume",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3115
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/mascaras/cabelo-fino-volume",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/mascaras/cabelo-fino-volume",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3556
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-cacheado",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-cacheado",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3210
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-fino-volume",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-fino-volume",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2907
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-danificado",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-danificado",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3372
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-seco",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-seco",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3580
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-tingido",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-tingido",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2719
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/pelo-normal",
-      "lastmod": "2026-03-10T13:53:33+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/pelo-normal",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3012
     },
     {
       "url": "https://www.druni.pt/cacao-sense-elifexir-gel-esfoliante-redutor",
@@ -84293,24 +84176,6 @@
       "latency_ms": 3982
     },
     {
-      "url": "https://www.druni.pt/ecologico/protetor-solar/after-sun",
-      "lastmod": "2026-03-10T13:53:32+00:00",
-      "priority": 1,
-      "slug": "ecologico/protetor-solar/after-sun",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2867
-    },
-    {
-      "url": "https://www.druni.pt/ecologico/cabelo-natural/pentes-y-escovas",
-      "lastmod": "2026-07-15T14:21:29+00:00",
-      "priority": 1,
-      "slug": "ecologico/cabelo-natural/pentes-y-escovas",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3333
-    },
-    {
       "url": "https://www.druni.pt/eco-line-guante-exfoliacion-bcs-body-care-luva-esfoliante-banho-e-chuveiro",
       "lastmod": "2026-12-02T04:11:44+00:00",
       "priority": 1,
@@ -101767,15 +101632,6 @@
       "latency_ms": 3003
     },
     {
-      "url": "https://www.druni.pt/formato-viagem/mini-cabelo",
-      "lastmod": "2026-03-10T13:53:32+00:00",
-      "priority": 1,
-      "slug": "formato-viagem/mini-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2641
-    },
-    {
       "url": "https://www.druni.pt/fortalecedor-raices-pantene-tratamento-capilar",
       "lastmod": "2026-12-02T04:15:19+00:00",
       "priority": 1,
@@ -114620,15 +114476,6 @@
       "latency_ms": 2783
     },
     {
-      "url": "https://www.druni.pt/heartleaf-silky-moisture-sun-cream-anua-spf-50-protetor-solar-facial",
-      "lastmod": "2026-12-02T13:41:16+00:00",
-      "priority": 1,
-      "slug": "heartleaf-silky-moisture-sun-cream-anua-spf-50-protetor-solar-facial",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 3067
-    },
-    {
       "url": "https://www.druni.pt/heartleaf-teca-capsul-abib-serum-calmante",
       "lastmod": "2026-12-02T04:21:40+00:00",
       "priority": 1,
@@ -116515,15 +116362,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2670
-    },
-    {
-      "url": "https://www.druni.pt/homen/cosmetica/cosmetica-hidratante-old",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "homen/cosmetica/cosmetica-hidratante-old",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2387
     },
     {
       "url": "https://www.druni.pt/homme-24h-hydrating-face-cream-refill-rituals-recarga-gel-creme-hidratante",
@@ -127021,6 +126859,269 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2825
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/modeladores-cabelo",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/cabeleireiro-profissional/modeladores-cabelo",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2945
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/alisadores-cabelo",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/cabeleireiro-profissional/alisadores-cabelo",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3018
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/secadores-cabelo",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/cabeleireiro-profissional/secadores-cabelo",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3452
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/condicionadores/sem-sulfatos-ou-silicones",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/condicionadores/sem-sulfatos-ou-silicones",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2920
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/mascaras/cabelo-fino-volume",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/mascaras/cabelo-fino-volume",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2931
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/utensilios-electricos",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/cabeleireiro-profissional/utensilios-electricos",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3640
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/shampoos/cabelo-fino-volume",
+      "lastmod": "2026-03-10T13:53:33+00:00",
+      "priority": 1,
+      "slug": "cabelo/shampoos/cabelo-fino-volume",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2894
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-cacheado",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-cacheado",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3841
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-danificado",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-danificado",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3626
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-fino-volume",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-fino-volume",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3056
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-seco",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-seco",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2870
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-tingido",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-tingido",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3287
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/pelo-normal",
+      "lastmod": "2026-03-10T13:53:33+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/pelo-normal",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3102
+    },
+    {
+      "url": "https://www.druni.pt/cofre-fame-in-love-ep-80-ml-rabanne-eau-de-parfum",
+      "lastmod": "2026-12-04T04:20:57+00:00",
+      "priority": 1,
+      "slug": "cofre-fame-in-love-ep-80-ml-rabanne-eau-de-parfum",
+      "category": "fragrance",
+      "status": "ok",
+      "scraped_at": "2026-12-05T03:25:40.710Z",
+      "name": "COFRE FAME IN LOVE E.P. 80 ML",
+      "brand": "RABANNE",
+      "ean": "3349668683963",
+      "description": "O estojo de presente Fame In Love de Rabanne inclui uma fragrância Eau de Parfum com notas florais, frutadas e amadeiradas, que combinam tangerina verde, manjericão, morango, jasmim, incenso, íris, baunilha, patchouli e nuances minerais. Além disso, contém uma loção corporal e um formato de viagem p",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/7/1799102.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 79.95,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 79.95,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2569
+    },
+    {
+      "url": "https://www.druni.pt/cofre-olympea-50-vapo-rabanne-eau-de-parfum",
+      "lastmod": "2026-12-04T04:20:57+00:00",
+      "priority": 1,
+      "slug": "cofre-olympea-50-vapo-rabanne-eau-de-parfum",
+      "category": "fragrance",
+      "status": "ok",
+      "scraped_at": "2026-12-05T03:25:41.426Z",
+      "name": "COFRE OLYMPEA 50 VAPO",
+      "brand": "RABANNE",
+      "ean": "3349668672813",
+      "description": "Para comemorar seu 60.º aniversário, Rabanne ilumina a pista de dança sob o brilho de sua icônica bola de discoteca.Descubra Olympéa Eau de Parfum 50 ml, acompanhado de uma Loção Corporal 100 ml e um Formato de Viagem 10 ml, para desfrutar de sua fragrância favorita onde quer que vá.Mil brilhos, uma",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/6/1666080.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 58.95,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 58.95,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2799
+    },
+    {
+      "url": "https://www.druni.pt/ecologico/cabelo-natural/pentes-y-escovas",
+      "lastmod": "2026-07-15T14:21:29+00:00",
+      "priority": 1,
+      "slug": "ecologico/cabelo-natural/pentes-y-escovas",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2667
+    },
+    {
+      "url": "https://www.druni.pt/est-daywear-sheer-tint-spf15-15ml-estee-lauder-mini-creme-hidratante-com-cor",
+      "lastmod": "2026-12-04T04:20:57+00:00",
+      "priority": 1,
+      "slug": "est-daywear-sheer-tint-spf15-15ml-estee-lauder-mini-creme-hidratante-com-cor",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-05T03:25:45.009Z",
+      "name": "EST DAYWEAR SHEER TINT SPF15 15ML",
+      "brand": "ESTEE LAUDER",
+      "ean": "0887167190252",
+      "description": "Efeito boa aparência instantaneamente.Adapta-se a todos os tipos de pele",
+      "image_url": "https://www.druni.pt/media/catalog/product/5/0/5023887.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 11.4,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 11.4,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2357
+    },
+    {
+      "url": "https://www.druni.pt/estuche-la-belle-ep-100ml-jean-paul-gaultier-eau-de-parfum-para-mulher",
+      "lastmod": "2026-12-04T04:09:34+00:00",
+      "priority": 1,
+      "slug": "estuche-la-belle-ep-100ml-jean-paul-gaultier-eau-de-parfum-para-mulher",
+      "category": "fragrance",
+      "status": "ok",
+      "scraped_at": "2026-12-05T03:25:45.722Z",
+      "name": "ESTUCHE LA BELLE EP 100ML",
+      "brand": "JEAN PAUL GAULTIER",
+      "ean": "8410225601319",
+      "description": "Este conjunto contém La Belle Eau de Parfum 100 ml + Loção corporal perfumada 75 ml + La Belle Eau de Parfum - Formato de viagem 10 ml. Para as festas de fim de ano, o tarot Gaultier te espera. Nesta leitura festiva, revela-se a carta do estojo La Belle. Este eau de parfum ambarado verde é a carta d",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/6/1649178.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 79.95,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 79.95,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2539
+    },
+    {
+      "url": "https://www.druni.pt/ecologico/protetor-solar/after-sun",
+      "lastmod": "2026-03-10T13:53:32+00:00",
+      "priority": 1,
+      "slug": "ecologico/protetor-solar/after-sun",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 3704
+    },
+    {
+      "url": "https://www.druni.pt/heartleaf-silky-moisture-sun-cream-anua-protetor-solar-facial",
+      "lastmod": "2026-12-04T04:18:14+00:00",
+      "priority": 1,
+      "slug": "heartleaf-silky-moisture-sun-cream-anua-protetor-solar-facial",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-05T03:25:48.616Z",
+      "name": "Heartleaf Silky Moisture Sun Cream",
+      "brand": "ANUA",
+      "ean": "8809640737275",
+      "description": "Proteção muito alta. Creme solar com filtros químicos de amplo espectro SPF 50+ PA++++. Com extrato de Houttuynia cordata e pantenol para acalmar e hidratar. Controla o sebo e se adapta bem sob a maquiagem.",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1469845.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 19.99,
+      "previous_price": null,
+      "_price_source": "dom",
+      "_jsonld_price": 19.99,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2311
+    },
+    {
+      "url": "https://www.druni.pt/formato-viagem/mini-cabelo",
+      "lastmod": "2026-03-10T13:53:32+00:00",
+      "priority": 1,
+      "slug": "formato-viagem/mini-cabelo",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3073
+    },
+    {
+      "url": "https://www.druni.pt/homen/cosmetica/cosmetica-hidratante-old",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "homen/cosmetica/cosmetica-hidratante-old",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2423
     }
   ]
 }
