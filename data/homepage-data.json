@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T05:52:49.287Z",
-  "seed_total_products": 106342,
+  "generated_at": "2026-12-05T11:39:38.720Z",
+  "seed_total_products": 106453,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -111,17 +111,17 @@
       "name": "Neutrogena Pack Creme Mãos Concentrado + Stick Labial",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/9/6932178.jpg",
-      "best_price": 4.63,
-      "best_store": "Unifarma",
-      "best_store_slug": "unifarma",
-      "best_url": "https://www.unifarma.pt/products/neutrogena-formula-norueguesa-creme-de-maos-concentrado-hidratacao-intensa-50ml"
+      "best_price": 4.35,
+      "best_store": "MegaFarma",
+      "best_store_slug": "megafarma",
+      "best_url": "https://megafarma.pt/pt-pt/product/neutrogena-creme-concentrado-para-maos-stick-labial"
     },
     {
       "ean": "3574661874951",
       "name": "Neutrogena Collagen Bank Coffret Creme SPF + Oferta Creme de Olhos",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/8/68ec01e3918c0_Neutrogenacollagenbankcoffretcremeofertaolhos_1.png",
-      "best_price": 13.9,
+      "best_price": 13.93,
       "best_store": "Love My Pharma",
       "best_store_slug": "lovemypharma",
       "best_url": "https://lovemypharma.com/products/neutrogena-coffret-collagen-bank-creme-spf30-gel-creme-olhos"
@@ -131,7 +131,7 @@
       "name": "Neutrogena Corpo Pack Loção Hidratante Profunda Hidratação Intensa +",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a2f19e694f15_corpo15_1.jpg",
-      "best_price": 10.58,
+      "best_price": 10.61,
       "best_store": "Love My Pharma",
       "best_store_slug": "lovemypharma",
       "best_url": "https://lovemypharma.com/products/ducray-locao-corpo-hidratacao-profunda-pack-promocional"
@@ -159,6 +159,21 @@
   ],
   "em_alta": [
     {
+      "ean": "3401360215801",
+      "name": "SVR Topialyse Creme Nutritivo Preço Especial",
+      "brand": "SVR",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/s/v/svr_topialysecreme-3.jpg",
+      "best_price": 5.67,
+      "best_store": "Pharma24",
+      "best_store_slug": "pharma24",
+      "best_url": "https://www.pharma24.pt/svr-topialyse-cr-400ml.html",
+      "volume_ml": 400,
+      "previous_price": 9.75,
+      "discount_pct": 42,
+      "dropped_day": 20792,
+      "verified_live": true
+    },
+    {
       "ean": "4005900868619",
       "name": "Nivea Body Milk Leite Corporal Nutritivo",
       "brand": "Nivea",
@@ -169,35 +184,6 @@
       "best_url": "https://www.auchan.pt/pt/beleza-e-higiene/cremes-de-corpo-e-rosto/cremes-e-oleos/leite-corporal-body-milk-nutritivo-nivea-250-ml/2137.html",
       "volume_ml": 250,
       "previous_price": 5.49,
-      "discount_pct": 35,
-      "dropped_day": 20783,
-      "verified_live": true
-    },
-    {
-      "ean": "3600542470469",
-      "name": "Garnier Body Superfood Cacau + Ceramida",
-      "brand": "Garnier",
-      "image_url": "https://aveirofarma.pt/image/cache/catalog/products/garnier/30362_main-800x800.jpg",
-      "best_price": 4.99,
-      "best_store": "Continente Online",
-      "best_store_slug": "continente",
-      "best_url": "https://www.continente.pt/produto/creme-corpo-reparador-cacau-e-ceramida-garnier-body-superfood-7613908.html",
-      "previous_price": 7.69,
-      "discount_pct": 35,
-      "dropped_day": 20788,
-      "verified_live": true
-    },
-    {
-      "ean": "3600542597845",
-      "name": "BHA + Niacinamida",
-      "brand": "Garnier",
-      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1466488.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 10.39,
-      "best_store": "Continente Online",
-      "best_store_slug": "continente",
-      "best_url": "https://www.continente.pt/produto/creme-de-rosto-hidratante-matificante-fps50-garnier-skin-active-7960954.html",
-      "volume_ml": 30,
-      "previous_price": 15.99,
       "discount_pct": 35,
       "dropped_day": 20783,
       "verified_live": true
@@ -229,6 +215,20 @@
       "discount_pct": 30,
       "dropped_day": 20790,
       "verified_live": true
+    },
+    {
+      "ean": "5901887006947",
+      "name": "Ziaja Gel de limpeza facial e corporal para pele sensível Sensível",
+      "brand": "Ziaja",
+      "image_url": "https://assets.atida.com/transform/3f21b69f-043e-4700-9647-4be1e0238653/Gel-Limpiador-Rostro-y-Cuerpo-Pieles-Sensibles-Sensitive-Ziaja-400ml",
+      "best_price": 2.65,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/ziaja-gel-cremoso-para-o-rosto-e-corpo-sensitive-24954.html",
+      "previous_price": 3.79,
+      "discount_pct": 30,
+      "dropped_day": 20786,
+      "verified_live": true
     }
   ],
   "top_brands": [
@@ -250,11 +250,11 @@
     },
     {
       "name": "Avène",
-      "products": 837
+      "products": 835
     },
     {
       "name": "Isdin",
-      "products": 827
+      "products": 825
     },
     {
       "name": "Nivea",
@@ -296,7 +296,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 71874,
+    "products": 71922,
     "avg_savings_pct": 29
   },
   "shard_version": "",
