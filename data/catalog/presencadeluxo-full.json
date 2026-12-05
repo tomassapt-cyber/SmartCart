@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-02T09:07:58.049892+00:00",
-  "completed_at": "2026-12-02T11:01:15.586218+00:00",
+  "scraped_at": "2026-12-05T12:14:33.524094+00:00",
+  "completed_at": "2026-12-05T14:10:42.369928+00:00",
   "source": "https://presencadeluxo.pt/1_pt_0_sitemap.xml",
   "scope": "existing-products-only",
   "in_progress": false,
@@ -4206,19 +4206,6 @@
       "additional_shipping_cost": 0.0
     },
     {
-      "ean": "7897706203759",
-      "name": "Condicionador Reconstrutor Afro Vida XXL 1000ml – Com Queratina Brasileira",
-      "price": 6.19,
-      "net_price": 5.04,
-      "tax_included": true,
-      "in_stock": true,
-      "url": "https://presencadeluxo.pt/afro-vida-sem-sal/9662-condicionador-reconstrutor-xxl-1000ml-afro-vida-7897706203759.html",
-      "status": "ok",
-      "image_url": "https://presencadeluxo.pt/95359-thickbox_default/condicionador-reconstrutor-xxl-1000ml-afro-vida.jpg",
-      "source": "explicit-visible-price-with-VAT-and-product-schema",
-      "additional_shipping_cost": 0.0
-    },
-    {
       "ean": "7897706203780",
       "name": "Selante Redutor Afro Vida XXL 1000ml – Hidratação, Alisamento e Brilho",
       "price": 51.27,
@@ -4228,19 +4215,6 @@
       "url": "https://presencadeluxo.pt/afro-vida-sem-sal/9663-selante-redutor-xxl-1000ml-afro-vida-7897706203780.html",
       "status": "ok",
       "image_url": "https://presencadeluxo.pt/95360-thickbox_default/selante-redutor-xxl-1000ml-afro-vida.jpg",
-      "source": "explicit-visible-price-with-VAT-and-product-schema",
-      "additional_shipping_cost": 0.0
-    },
-    {
-      "ean": "7897706203766",
-      "name": "Máscara Capilar Afro Vida XXL 1000ml – Redução de Volume e Brilho com Queratina",
-      "price": 8.49,
-      "net_price": 6.8999999999999995,
-      "tax_included": true,
-      "in_stock": true,
-      "url": "https://presencadeluxo.pt/afro-vida-sem-sal/9664-mascara-xxl-1000ml-afro-vida-7897706203766.html",
-      "status": "ok",
-      "image_url": "https://presencadeluxo.pt/95361-thickbox_default/mascara-xxl-1000ml-afro-vida.jpg",
       "source": "explicit-visible-price-with-VAT-and-product-schema",
       "additional_shipping_cost": 0.0
     },
@@ -5021,19 +4995,6 @@
       "url": "https://presencadeluxo.pt/verniz-andreia-hybrid-gel/10951-andreia-hybrid-gel-h25-5600462997242.html",
       "status": "ok",
       "image_url": "https://presencadeluxo.pt/31572-thickbox_default/andreia-hybrid-gel-h25.jpg",
-      "source": "explicit-visible-price-with-VAT-and-product-schema",
-      "additional_shipping_cost": 0.0
-    },
-    {
-      "ean": "5600462997266",
-      "name": "Andreia Hybrid Gel H26",
-      "price": 2.83,
-      "net_price": 2.31,
-      "tax_included": true,
-      "in_stock": true,
-      "url": "https://presencadeluxo.pt/verniz-andreia-hybrid-gel/10952-andreia-hybrid-gel-h26-5600462997266.html",
-      "status": "ok",
-      "image_url": "https://presencadeluxo.pt/127329-thickbox_default/andreia-hybrid-gel-h26.jpg",
       "source": "explicit-visible-price-with-VAT-and-product-schema",
       "additional_shipping_cost": 0.0
     },
@@ -23056,19 +23017,6 @@
       "additional_shipping_cost": 0.0
     },
     {
-      "ean": "5603927902805",
-      "name": "Andreia Gel Polish Celebration Edit CE2 – Rosa com Glitter Dourado 10,5 ml",
-      "price": 4.9,
-      "net_price": 3.98,
-      "tax_included": true,
-      "in_stock": true,
-      "url": "https://presencadeluxo.pt/gel-polish-andreia/92760-andreia-gel-polish-celebration-edit-ce2-rosa-com-glitter-dourado-105-ml-5603927902805.html",
-      "status": "ok",
-      "image_url": "https://presencadeluxo.pt/161150-thickbox_default/andreia-gel-polish-celebration-edit-ce2-rosa-com-glitter-dourado-105-ml.jpg",
-      "source": "explicit-visible-price-with-VAT-and-product-schema",
-      "additional_shipping_cost": 0.0
-    },
-    {
       "ean": "5603927902812",
       "name": "Andreia Gel Polish Celebration Edit CE3 – Vermelho Rubi Cintilante 10,5 ml",
       "price": 4.9,
@@ -23127,6 +23075,30 @@
       "existing_name": "AndreiaProfissional Verniz de Gel 256 - 10.5ml",
       "method": "GTIN",
       "reason": "stock/order contradiction"
+    },
+    {
+      "url": "https://presencadeluxo.pt/afro-vida-sem-sal/9662-condicionador-reconstrutor-xxl-1000ml-afro-vida-7897706203759.html",
+      "ean": "7897706203759",
+      "canonical": "7897706203759",
+      "existing_name": "Afrovida Condicionador Capilar Xxl Reconstrutor 1000 ml",
+      "method": "GTIN",
+      "reason": "stock/order contradiction"
+    },
+    {
+      "url": "https://presencadeluxo.pt/afro-vida-sem-sal/9664-mascara-xxl-1000ml-afro-vida-7897706203766.html",
+      "ean": "7897706203766",
+      "canonical": "7897706203766",
+      "existing_name": "Afro Vida Máscara XXL Hidratação Reconstrutor 1kg",
+      "method": "GTIN",
+      "reason": "stock/order contradiction"
+    },
+    {
+      "url": "https://presencadeluxo.pt/verniz-andreia-hybrid-gel/10952-andreia-hybrid-gel-h26-5600462997266.html",
+      "ean": "5600462997266",
+      "canonical": "5600462997266",
+      "existing_name": "Andreia Hybrid Gel Fusion Color Verniz Efeito Gel 10,5ml - H26 Roxo Malva",
+      "method": "GTIN",
+      "reason": "ambiguous/missing Product schema"
     },
     {
       "url": "https://presencadeluxo.pt/cuidados-cabelos-loiros-blond-me/12340-shampoo-todos-os-loiros-enriquecido-blond-me-300ml-schwarzkopf-4045787639834.html",
@@ -23717,6 +23689,14 @@
       "ean": "5603927902799",
       "canonical": "5603927902799",
       "existing_name": "Verniz Gel Andreia Gel Polish CE1 – Nude perolado translúcido com microbrilho",
+      "method": "GTIN",
+      "reason": "ambiguous/missing Product schema"
+    },
+    {
+      "url": "https://presencadeluxo.pt/gel-polish-andreia/92760-andreia-gel-polish-celebration-edit-ce2-rosa-com-glitter-dourado-105-ml-5603927902805.html",
+      "ean": "5603927902805",
+      "canonical": "5603927902805",
+      "existing_name": "Verniz Gel Andreia Gel Polish CE2 – Rosa cintilante com glitter dourado multidimensional",
       "method": "GTIN",
       "reason": "ambiguous/missing Product schema"
     },
