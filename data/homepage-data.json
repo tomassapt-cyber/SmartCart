@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T11:39:38.720Z",
-  "seed_total_products": 106453,
+  "generated_at": "2026-12-05T14:11:25.848Z",
+  "seed_total_products": 106474,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -189,6 +189,35 @@
       "verified_live": true
     },
     {
+      "ean": "3600542470469",
+      "name": "Garnier Body Superfood Cacau + Ceramida",
+      "brand": "Garnier",
+      "image_url": "https://aveirofarma.pt/image/cache/catalog/products/garnier/30362_main-800x800.jpg",
+      "best_price": 4.99,
+      "best_store": "Continente Online",
+      "best_store_slug": "continente",
+      "best_url": "https://www.continente.pt/produto/creme-corpo-reparador-cacau-e-ceramida-garnier-body-superfood-7613908.html",
+      "previous_price": 7.69,
+      "discount_pct": 35,
+      "dropped_day": 20788,
+      "verified_live": true
+    },
+    {
+      "ean": "3600542597845",
+      "name": "BHA + Niacinamida",
+      "brand": "Garnier",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1466488.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "best_price": 10.39,
+      "best_store": "Continente Online",
+      "best_store_slug": "continente",
+      "best_url": "https://www.continente.pt/produto/creme-de-rosto-hidratante-matificante-fps50-garnier-skin-active-7960954.html",
+      "volume_ml": 30,
+      "previous_price": 15.99,
+      "discount_pct": 35,
+      "dropped_day": 20783,
+      "verified_live": true
+    },
+    {
       "ean": "3600524073466",
       "name": "L'Oréal Men Expert Total Clean Gel de Banho",
       "brand": "L'Oréal Paris",
@@ -200,34 +229,6 @@
       "previous_price": 3.75,
       "discount_pct": 35,
       "dropped_day": 20783,
-      "verified_live": true
-    },
-    {
-      "ean": "3600531384159",
-      "name": "Maybelline New York Fit Me Matte & Refine Mattifying Powder Shade 105 Natural Ivory Very Fair Skin. -",
-      "brand": "Maybelline",
-      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dw24a93639/images/hi-res/002987891.jpg?sw=250&amp;sh=250&amp;sm=fit&amp;bgcolor=FFFFFF",
-      "best_price": 4.74,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/maybelline-new-york-fit-mer-po-matte-poreless-110277.html#variant-0MR14963",
-      "previous_price": 6.79,
-      "discount_pct": 30,
-      "dropped_day": 20790,
-      "verified_live": true
-    },
-    {
-      "ean": "5901887006947",
-      "name": "Ziaja Gel de limpeza facial e corporal para pele sensível Sensível",
-      "brand": "Ziaja",
-      "image_url": "https://assets.atida.com/transform/3f21b69f-043e-4700-9647-4be1e0238653/Gel-Limpiador-Rostro-y-Cuerpo-Pieles-Sensibles-Sensitive-Ziaja-400ml",
-      "best_price": 2.65,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/ziaja-gel-cremoso-para-o-rosto-e-corpo-sensitive-24954.html",
-      "previous_price": 3.79,
-      "discount_pct": 30,
-      "dropped_day": 20786,
       "verified_live": true
     }
   ],
@@ -250,11 +251,11 @@
     },
     {
       "name": "Avène",
-      "products": 835
+      "products": 837
     },
     {
       "name": "Isdin",
-      "products": 825
+      "products": 826
     },
     {
       "name": "Nivea",
