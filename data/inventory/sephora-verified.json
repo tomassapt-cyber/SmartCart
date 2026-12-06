@@ -3,8 +3,8 @@
   "store_slug": "sephora",
   "store_name": "Sephora PT",
   "store_url": "https://www.sephora.pt",
-  "verified_at": "2026-12-05T11:37:27.760Z",
-  "method": "playwright-headless (refresh 2026-12-05)",
+  "verified_at": "2026-12-06T11:29:59.244Z",
+  "method": "playwright-headless (refresh 2026-12-06)",
   "items": [
     {
       "ean": "3145891264100",
