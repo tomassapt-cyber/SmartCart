@@ -32,6 +32,7 @@ const { spawnSync } = require('child_process');
 const { productFingerprint, displayBrand, fuzzyMatch, normalizeBrand } = require('./lib/product-fingerprint');
 const { upsertStoreItem } = require('./lib/store-item-merge');
 const { classifyDermo } = require('./lib/dermo-classify');
+const { marcarNovo, temCodigo, retirarProdutosNovosNoFicheiro } = require('./lib/sem-produtos-novos');
 
 const ROOT = path.resolve(__dirname, '..');
 const BYFARMA_FULL = path.join(ROOT, 'data', 'catalog', 'byfarma-full.json');
@@ -223,6 +224,7 @@ function syntheticEan(p) {
           image_url: ep.image_url || null,
           _source: 'byfarma-catalog',
         };
+        marcarNovo(targetProduct, STORE_SLUG, temCodigo(ep));   // produto novo: só aparece no site com uma 2.ª loja
         seed.products.push(targetProduct);
         eanIndex[newEan] = targetProduct;
         const newFp = productFingerprint(ep);
@@ -305,6 +307,7 @@ function syntheticEan(p) {
   console.log('\n▶ apply-cnp-merge (resgate por CNP)...');
   if (spawnSync('node', [path.join(ROOT, 'scripts', 'apply-cnp-merge.js'), '--apply'], { cwd: ROOT, stdio: 'inherit' }).status !== 0) console.warn('⚠ apply-cnp-merge falhou — continuar.');
 
+  retirarProdutosNovosNoFicheiro(SEED_BUNDLE, STORE_SLUG);   // produtos novos: escondidos até 2.ª loja; sem código e sozinhos saem
   console.log('\n▶ Re-injectando no demo.html + index.html...');
   const r = spawnSync('node', [path.join(ROOT, 'scripts', 'inject-seed-into-demo.js')], {
     cwd: ROOT, stdio: 'inherit',

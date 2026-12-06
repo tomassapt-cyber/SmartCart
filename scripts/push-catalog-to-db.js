@@ -151,7 +151,7 @@ async function upsert(table, rows, onConflict) {
     if (rp.hidden) console.log(`  ofertas podres removidas: ${rp.hidden} (>${rp.MAX_LAG_DAYS}d atrás do refresh da loja)`);
     if (rp.mini && rp.mini.hidden) console.log(`  minis/viagem removidos de fichas do tamanho normal: ${rp.mini.hidden}`);
     const rv = applyVisibilityFilter(seed, isNonCosmetic);
-    console.log(`  filtro de visibilidade: ${rv.hidden} produtos ocultos (${rv.visiveis} publicáveis) · ${rv.hiddenOffers} ofertas`);
+    console.log(`  filtro de visibilidade: ${rv.hidden} produtos ocultos (${rv.visiveis} publicáveis) · ${rv.hiddenOffers} ofertas · ${rv.novosAEspera} novos à espera de 2.ª loja`);
   }
   const stores = (seed.stores || []).map(s => ({
     slug: s.slug, name: s.name || s.slug, base_url: s.base_url || null,

@@ -20,6 +20,7 @@ const path = require('path');
 const { spawnSync } = require('child_process');
 const { productFingerprint, displayBrand, normalizeBrand } = require('./lib/product-fingerprint');
 const { upsertStoreItem } = require('./lib/store-item-merge');
+const { marcarNovo, temCodigo, retirarProdutosNovosNoFicheiro } = require('./lib/sem-produtos-novos');
 
 const ROOT = path.resolve(__dirname, '..');
 const FULL = path.join(ROOT, 'data', 'catalog', 'manuelaserra-full.json');
@@ -116,6 +117,7 @@ function syntheticEan(p) {
           category: ep.category === 'haircare' ? 'hair' : ep.category,
           image_url: ep.image_url || null, _source: 'manuelaserra-catalog',
         };
+        marcarNovo(target, STORE_SLUG, temCodigo(ep));   // produto novo: só aparece no site com uma 2.ª loja
         seed.products.push(target); eanIndex[newEan] = target;
         const fp = productFingerprint(ep); if (fp && !fpIndex[fp]) fpIndex[fp] = target;
         createdNew++;
@@ -146,13 +148,17 @@ function syntheticEan(p) {
 
   if (NO_POST) { console.log('(--no-post: sem pós-processo/inject)'); return; }
 
-  for (const [label, script, extra] of [
+  for (const passo of [
     ['dedup-audit', 'dedup-audit.js', ['--apply']],
     ['normalize-brand-display', 'normalize-brand-display.js', ['--apply', '--no-inject']],
     // Resgate cross-store por CNP (synth→real, regra anti-over-merge)
     ['apply-cnp-merge', 'apply-cnp-merge.js', ['--apply']],
+    'produtos-novos',   // depois da fusão por CNP, antes de injetar
     ['inject', 'inject-seed-into-demo.js', []],
   ]) {
+    // produtos novos: escondidos até 2.ª loja; sem código e sozinhos saem
+    if (passo === 'produtos-novos') { retirarProdutosNovosNoFicheiro(SEED_BUNDLE, STORE_SLUG); continue; }
+    const [label, script, extra] = passo;
     console.log(`\n▶ ${label}…`);
     const r = spawnSync('node', [path.join(ROOT, 'scripts', script), ...extra], { cwd: ROOT, stdio: 'inherit' });
     if (r.status !== 0) console.warn(`⚠ ${label} falhou — continuar.`);

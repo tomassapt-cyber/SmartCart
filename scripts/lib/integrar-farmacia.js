@@ -23,6 +23,8 @@ const { spawnSync } = require('child_process');
 const { productFingerprint, normalizeBrand, displayBrand, stripAccents, extractVolumeMl, safeFuzzyMatch, looseMatchKey, GENERIC_BRAND_LABELS, isNonCosmetic } = require('./product-fingerprint');
 const { upsertStoreItem } = require('./store-item-merge');
 const { classifyDermo } = require('./dermo-classify');
+// 03/12/2026: produtos novos só aparecem no site com uma 2.ª loja (ver a lib)
+const { marcarNovo, temCodigo, retirarProdutosNovosNoFicheiro } = require('./sem-produtos-novos');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const CATALOG_DIR = path.join(ROOT, 'data', 'catalog');
@@ -150,7 +152,7 @@ function integrarFarmacia(cfg) {
       const novoEan = isRealEan(ep.ean) ? ep.ean : `${SLUG}-${ep.cnp}`;
       if (productByEan[novoEan]) { target = productByEan[novoEan]; }
       else {
-        target = { ean: novoEan, name: ep.name, brand: displayBrand(brand) || brand, category: dermo, image_url: ep.image_url || null, _source: `${SLUG}-catalog` };
+        target = marcarNovo({ ean: novoEan, name: ep.name, brand: displayBrand(brand) || brand, category: dermo, image_url: ep.image_url || null, _source: `${SLUG}-catalog` }, SLUG, temCodigo(ep));
         seed.products.push(target); productByEan[novoEan] = target;
         const fp = productFingerprint(target); if (fp && !fpIndex[fp]) fpIndex[fp] = target;
         n.criados++;
@@ -180,6 +182,7 @@ function integrarFarmacia(cfg) {
     run('dedup-audit', [path.join(ROOT, 'scripts', 'dedup-audit.js'), '--apply']);
     run('apply-cnp-merge', [path.join(ROOT, 'scripts', 'apply-cnp-merge.js'), '--apply']);
   }
+  retirarProdutosNovosNoFicheiro(SEED_BUNDLE, SLUG);   // produtos novos: escondidos até 2.ª loja; sem código e sozinhos saem
   if (NO_INJECT) { console.log('↩  --no-inject: não re-injectado.'); return; }
   run('Re-injectar no demo/index/catalogo', [path.join(ROOT, 'scripts', 'inject-seed-into-demo.js')]);
   console.log(`\n✅ Integração ${SLUG} completa.`);
