@@ -8,7 +8,7 @@
   ]
  },
  "_comment": "Gerado por scripts/aliases-sinteticos.js — fichas sem EAN (código de loja) que são o mesmo produto que uma ficha com EAN. Aplicado na publicação por scripts/dedup-ean-variants.js, depois dos aliases manuais (data/product-aliases.json), que mandam. Não editar à mão: corrigir as regras ou acrescentar um par manual.",
- "_gerado": "2026-11-29",
+ "_gerado": "2026-12-06",
  "0020714382742": {
   "aliases": [
    "sweetcare-clinique-men-age-defense-contorno-olhos-"
@@ -169,14 +169,6 @@
    "Medik8 Total Moisture Daily Facial Creme Refill 50mL ⇄ Medik8 Creme Facial Diário Hidratante Total - Recarga 50 ml (1.00)"
   ]
  },
- "083078005726": {
-  "aliases": [
-   "camelo-carmex-hidratante-labial-lima-em-stick-spf15-425gr"
-  ],
-  "reason": [
-   "Carmex Hidratante Labial Lima em Stick SPF15 - 4,25gr ⇄ Carmex Stick Hidratante Labial Spf15 Lima 4,25g (1.00)"
-  ]
- },
  "085805118891": {
   "aliases": [
    "sweetcare-elizabeth-arden-ceramide-premiere-creme-"
@@ -297,12 +289,22 @@
    "Pevaryl, 10 Mg/g-30 G X 1 Creme Bisnaga Econazol ⇄ Pevaryl, 10 Mg/G-30 g x 1 Creme Bisnaga (0.75)"
   ]
  },
- "2545102017726": {
+ "2400011459664": {
   "aliases": [
-   "byfarma-daveia-emulsao-limpeza-sept-200-ml"
+   "vidamais-oleoban-creme-diario-c-25-gratis-250ml"
   ],
   "reason": [
-   "D'Aveia Emulsão Limpeza Sept 200 mL ⇄ Sept Emulsão de Limpeza  (1.00)"
+   "Oleoban Creme Diário c/ 25% Grátis 250mL ⇄ Creme Oleoban Diário 250g 25% Grátis (1.00)"
+  ]
+ },
+ "2545102017726": {
+  "aliases": [
+   "byfarma-daveia-emulsao-limpeza-sept-200-ml",
+   "vidamais-daveia-sept-emulsao-limpeza-200ml"
+  ],
+  "reason": [
+   "D'Aveia Emulsão Limpeza Sept 200 mL ⇄ Sept Emulsão de Limpeza  (1.00)",
+   "D&acute;Aveia Sept Emulsão Limpeza 200mL ⇄ Sept Emulsão de Limpeza  (0.75)"
   ]
  },
  "282770139259": {
@@ -659,6 +661,14 @@
    "Avène Bálsamo Labial Hidratante 4g ⇄ Avène Bálsamo Lábios Hidratante Stick 4G (0.75)"
   ]
  },
+ "3282770074062": {
+  "aliases": [
+   "vidamais-klorane-camomila-balsamo-apos-champo-200ml"
+  ],
+  "reason": [
+   "Klorane Camomila Bálsamo Após Champ&ocirc; 200ml ⇄ Klorane Bálsamo Após-Champô de Camomila - 200 mL - Farmácia Barreir... (0.80)"
+  ]
+ },
  "3282770074420": {
   "aliases": [
    "farmaciagarcia-klorane-capilar-balsamo-apos-champo-roma-200ml"
@@ -683,12 +693,12 @@
    "René Furterer Initia Gel Duche 200ml ⇄ Rene Furterer Initia Gel de banho refrescante, 200ml. (0.75)"
   ]
  },
- "3282770100891": {
+ "3282770100259": {
   "aliases": [
-   "byfarma-avene-cleanance-hydra-creme-suavizante-40ml"
+   "camelo-avene-cleanance-gel-de-limpeza-400ml"
   ],
   "reason": [
-   "Avène Cleanance Hydra Creme Suavizante 40 mL ⇄ Avène Cleanance Hydra Creme Hidratante e Suavizante 40 ml (1.00)"
+   "AV&Egrave;NE Cleanance Gel de Limpeza - 400ml ⇄ Av�ne Cleanance Gel de Limpeza 400ml (0.83)"
   ]
  },
  "3282770105131": {
@@ -705,6 +715,14 @@
   ],
   "reason": [
    "Klorane Cera De Magnólia Shampoo ⇄ Klorane Cera de Magnólia Champô Brilho 200ml (0.75)"
+  ]
+ },
+ "3282770106954": {
+  "aliases": [
+   "lovemypharma-champo-com-roma"
+  ],
+  "reason": [
+   "Champô com Romã 200 ml ⇄ Klorane Champô de Romã - 200 mL (1.00)"
   ]
  },
  "3282770109405": {
@@ -749,10 +767,12 @@
  },
  "3282770140934": {
   "aliases": [
-   "sweetcare-klorane-manga-shampoo-cabelos-secos-dani"
+   "sweetcare-klorane-manga-shampoo-cabelos-secos-dani",
+   "vidamais-klorane-champo-manteiga-de-manga-200ml"
   ],
   "reason": [
-   "Shampoo Nutritivo com Manteiga de Manga  ⇄ Klorane Manteiga de Manga Shampoo (0.75)"
+   "Shampoo Nutritivo com Manteiga de Manga  ⇄ Klorane Manteiga de Manga Shampoo (0.75)",
+   "Klorane Champ&ocirc; Manteiga De Manga 200mL ⇄ Klorane Manteiga de Manga Shampoo (0.75)"
   ]
  },
  "3282770140965": {
@@ -1037,6 +1057,14 @@
    "Bebé Nourishing Cream With Cold Cream ⇄ Klorane Bebé Creme Nutritivo com Cold Cream 125ml (1.00)"
   ]
  },
+ "3282779330091": {
+  "aliases": [
+   "camelo-ducray-extra-doux-champo-frequencia-400ml"
+  ],
+  "reason": [
+   "Ducray Extra-Doux Champ&ocirc; Frequência 400ml ⇄ Ducray Frequência Champô Extra Doux - 400ml (0.75)"
+  ]
+ },
  "3282779365529": {
   "aliases": [
    "sweetcare-avene-cleanance-gel-limpeza-peles-oleosa"
@@ -1059,6 +1087,14 @@
   ],
   "reason": [
    "Cold Cream Duo Mãos ⇄ Avène Duo Cold Cream Creme de Mãos Concentrado 50ml Preço Especial (0.80)"
+  ]
+ },
+ "3282779405553": {
+  "aliases": [
+   "vidamais-avene-xeracalm-ad-creme-relipidante-defi-200ml"
+  ],
+  "reason": [
+   "Av&egrave;ne Xeracalm A.D. Creme Relipidante D.E.F.I. 200mL ⇄ Av�ne Xeracalm A.D. Creme Relipidante D.E.F.I. 200ml (0.83)"
   ]
  },
  "3282779446181": {
@@ -1181,6 +1217,14 @@
   ],
   "reason": [
    "Gel-Creme de Limpeza Syndet AP+ Lipikar ⇄ La Roche Posay Lipikar Syndet AP+ Creme Lavante - 400 mL - Farmácia... (0.83)"
+  ]
+ },
+ "3337875552059": {
+  "aliases": [
+   "vallispharma-gingembre-rouge-sabonete-redondo-100-g"
+  ],
+  "reason": [
+   "Gingembre Rouge Sabonete Redondo 100 g ⇄ Roger & Gallet Sabonete Gingembre Rouge 100g (0.75)"
   ]
  },
  "3337875589239": {
@@ -1399,6 +1443,14 @@
    "Lazartigue Extra Suave Champo Refill 500 mL ⇄ Lazartigue Shampoo Extra Suave Recarga Preço Especial 500ml (1.00)"
   ]
  },
+ "3372290001249": {
+  "aliases": [
+   "camelo-lazartigue-exfoliate-pre-champo-75ml"
+  ],
+  "reason": [
+   "LAZARTIGUE Exfoliate Pré-Champô - 75ml ⇄ Exfoliate Gel Pre-Shampoo (0.75)"
+  ]
+ },
  "3372290001508": {
   "aliases": [
    "bairro-saude-lazartigue-cica-calm-champo-dermosuavizante-250ml"
@@ -1507,6 +1559,14 @@
    "Nutri-Filler Creme Nutritivo e Reconstituite  ⇄ Filorga Nutri-Filler Creme Nutritivo 50ml (0.75)"
   ]
  },
+ "3401326466056": {
+  "aliases": [
+   "sweetcare-svr-spirial-bille-roll-antitranspirante-"
+  ],
+  "reason": [
+   "Spirial Desodorizante Antitranspirante Roll-On ⇄ SVR SPIRIAL DEO ROLL ON 50ML 2=1 (1.00)"
+  ]
+ },
  "3401340652619": {
   "aliases": [
    "wells-4874471"
@@ -1521,14 +1581,6 @@
   ],
   "reason": [
    "SVR Cicavit+ Creme Calmante Antimarcas 40ml ⇄ SVR Cicavit+ Creme Apaziguante Antimarcas - 40 mL - Farmácia Barrei... (1.00)"
-  ]
- },
- "3401347928779": {
-  "aliases": [
-   "skin-svr-densitium-creme-antienvelhecimento-redensifica"
-  ],
-  "reason": [
-   "SVR Densitium Creme Antienvelhecimento Redensificante 50ml ⇄ SVR Densitium Creme Antienvelhecimento - 50 mL (0.75)"
   ]
  },
  "3401360120075": {
@@ -1553,6 +1605,14 @@
   ],
   "reason": [
    "Máscara Facial Super Hidratante Hydra-Filler ⇄ Filorga Máscara Super Hidratante Hydra-Filler 23 gr (0.80)"
+  ]
+ },
+ "3401360237575": {
+  "aliases": [
+   "sweetcare-svr-densitum-bi-serum-anti-gravidade-den"
+  ],
+  "reason": [
+   "Densitium Bi-Sérum Volume ⇄ Densitium Bi-Serum (0.75)"
   ]
  },
  "3401381328825": {
@@ -2023,14 +2083,6 @@
    "Shampoo Anti-frizz Keratin Alpha Sleek ⇄ L'Oréal Professionnel Keratin Alpha Sleek Shampoo 500ml (0.80)"
   ]
  },
- "3499320009737": {
-  "aliases": [
-   "vidamais-cetaphil-hidratante-facial-noite-x-48-ml"
-  ],
-  "reason": [
-   "CETAPHIL HIDRATANTE FACIAL NOITE X 48 ML . ⇄ Cetaphil Creme Facial Hidratante Noite 48mL (0.75)"
-  ]
- },
  "3499320015875": {
   "aliases": [
    "druni-gel-limpiador-facial-cetaphil-limpa-e-hi"
@@ -2097,6 +2149,14 @@
    "Mustela Bebe Pn Leite Hydra Corpo 500ml ⇄ Hydra Bebé Body Lotion (0.80)"
   ]
  },
+ "3504105035631": {
+  "aliases": [
+   "vidamais-mustela-bebe-hydra-rosto-40ml"
+  ],
+  "reason": [
+   "Mustela Bebe Hydra Rosto 40mL ⇄ Mustela Hydra Bebé Creme de Rosto 40ml (0.75)"
+  ]
+ },
  "3504105043858": {
   "aliases": [
    "bairro-saude-iana-relaxante-efeito-calor-100ml"
@@ -2143,6 +2203,14 @@
   ],
   "reason": [
    "Vinoperfect Sérum Éclat Anti-Taches ⇄ Caudalie Vinoperfect Serum Eclat Manchas 30mL (1.00)"
+  ]
+ },
+ "3522930003441": {
+  "aliases": [
+   "wells-7450724"
+  ],
+  "reason": [
+   "Vinopure Sérum Salicylique Anti-imperfections ⇄ Caudalie Vinopure Sérum Anti-Imperfeições 30mL (0.75)"
   ]
  },
  "3522930003595": {
@@ -2395,6 +2463,14 @@
   ],
   "reason": [
    "Piz Buin Tan & Protect SPF30 Loção Solar Intensificadora de Bronzeado 150ml ⇄ PIZ BUIN TAN & PROTECT FPS30 LOÇÃO INTENSIFICADORA DE BRONZEADO 150 ml (0.86)"
+  ]
+ },
+ "3574661308494": {
+  "aliases": [
+   "camelo-neutrogena-pack-creme-de-maos-concentrado-2x50ml"
+  ],
+  "reason": [
+   "Neutrogena Pack Creme de Mãos Concentrado - 2x50ml ⇄ Neutrogena Pack Promocional: Neutrogena Creme de Mãos Concentrado 2x50ml (0.83)"
   ]
  },
  "3574661334301": {
@@ -3295,12 +3371,10 @@
  },
  "3661434005350": {
   "aliases": [
-   "farmaciagarcia-uriage-roseliane-creme-vermelhidao-spf30-40ml",
-   "vidamais-uriage-roseliane-cr-vermelhidao-spf30-40ml"
+   "farmaciagarcia-uriage-roseliane-creme-vermelhidao-spf30-40ml"
   ],
   "reason": [
-   "Uriage Roseliane Creme Vermelhidão Spf30 40ml ⇄ Uriage Roséliane Creme Anti-Vermelhidão SPF 30 - 40 mL - Farmácia B... (1.00)",
-   "Uriage Roseliane Cr Vermelhidao Spf30 40ml ⇄ Uriage Roséliane Creme Anti-Vermelhidão SPF 30 - 40 mL - Farmácia B... (0.75)"
+   "Uriage Roseliane Creme Vermelhidão Spf30 40ml ⇄ Uriage Roséliane Creme Anti-Vermelhidão SPF 30 - 40 mL - Farmácia B... (1.00)"
   ]
  },
  "3661434005459": {
@@ -3309,6 +3383,14 @@
   ],
   "reason": [
    "Uriage Bariéderm Cica-Labial Bálsamo Labial 15ml ⇄ Uriage Bariéderm-Cica Bálsamo Protetor Labial 15 ml (0.80)"
+  ]
+ },
+ "3661434005466": {
+  "aliases": [
+   "camelo-uriage-bariederm-cica-gel-de-limpeza-200ml"
+  ],
+  "reason": [
+   "URIAGE BARI&Eacute;DERM CICA-GEL DE LIMPEZA 200ML ⇄ Uriage Bari�derm Cica Gel de Limpeza Calmante 200ml (0.71)"
   ]
  },
  "3661434006234": {
@@ -3433,6 +3515,14 @@
   ],
   "reason": [
    "Oléo Lavante Relipidante Topialyse Micelar ⇄ SVR Topialyse Óleo Lavante Micelar 400ml (0.80)"
+  ]
+ },
+ "3662361002467": {
+  "aliases": [
+   "sweetcare-svr-densitum-rico-creme-refirmante-pele-"
+  ],
+  "reason": [
+   "Densitium Creme Rico Refirmante ⇄ Densitium Crème Riche (0.75)"
   ]
  },
  "3662361002566": {
@@ -3775,6 +3865,14 @@
    "Gel de Limpeza Purificante Sébium Gel Moussant ⇄ Bioderma Sébium Gel Moussant Limpeza Purificante 500 ml (1.00)"
   ]
  },
+ "3701129817919": {
+  "aliases": [
+   "wells-8703531"
+  ],
+  "reason": [
+   "Sensibio Micellar Cleansing Oil ⇄ Bioderma Sensibio Óleo Limpeza Micelar 150ml (1.00)"
+  ]
+ },
  "3701436907921": {
   "aliases": [
    "bairro-saude-roger-gallet-feuille-de-the-agua-fresca-perfumada-"
@@ -3951,14 +4049,6 @@
    "Etat Pur Limpeza Água Micelar Purificante 200mL ⇄ Etat Pur Água Micelar Purificante 200ml (0.75)"
   ]
  },
- "3760201230404": {
-  "aliases": [
-   "sweetcare-etat-pur-nettoyants-leite-desmaquilhante"
-  ],
-  "reason": [
-   "Leite Desmaquilhante com pH Suave  ⇄ Etat Pur Leite Desmaquilhante pH Suave 200ml (1.00)"
-  ]
- },
  "3760201231456": {
   "aliases": [
    "sweetcare-etat-pur-nettoyants-espuma-limpeza-suave"
@@ -4125,14 +4215,6 @@
   ],
   "reason": [
    "Óleo de Banho Pele Atópica AtopiControl ⇄ Eucerin AtopiControl Óleo de Banho e Duche 400 ml (0.75)"
-  ]
- },
- "4005800631542": {
-  "aliases": [
-   "easyfarma-eucerin-psensivel-cr-maos-ph5-75ml"
-  ],
-  "reason": [
-   "Eucerin pH5 Creme de Mãos Pele Sensível 75ml ⇄ Eucerin pH5 Creme de Mãos 75 mL (0.75)"
   ]
  },
  "4005808221660": {
@@ -4535,14 +4617,6 @@
    "Hair Volume Sérum Brilho para o Cabelo  ⇄ New Nordic Hair Volume Sérum 75ml (0.75)"
   ]
  },
- "5038483236147": {
-  "aliases": [
-   "sweetcare-dr-scholl-fresh-step-desodorizante-pes-p"
-  ],
-  "reason": [
-   "Fresh Step Desodorizante Pés  ⇄ Scholl Fresh Step Desodorante em spray antitranspirante para pés 150 ml (0.75)"
-  ]
- },
  "5038483735381": {
   "aliases": [
    "wells-4077736"
@@ -4793,10 +4867,12 @@
  },
  "5201279070373": {
   "aliases": [
-   "bemecare-apivita-capilar-ch-suave-uso-freq-250ml"
+   "bemecare-apivita-capilar-ch-suave-uso-freq-250ml",
+   "camelo-apivita-champo-suave-uso-frequente-250ml"
   ],
   "reason": [
-   "Apivita Capilar Champo Suave Uso Frequente 250ml ⇄ Apivita Shampoo Suave Uso Frequente (0.80)"
+   "Apivita Capilar Champo Suave Uso Frequente 250ml ⇄ Apivita Shampoo Suave Uso Frequente (0.80)",
+   "APIVITA Champ&ocirc; Suave Uso Frequente - 250ml ⇄ Apivita Shampoo Suave Uso Frequente (0.80)"
   ]
  },
  "5201279071714": {
@@ -5087,6 +5163,14 @@
    "Emulsão Ultra Suave Precious Oil ⇄ Lactacyd Precious Oil Ultra Emulsão Suave Higiene Íntima 200ml (0.71)"
   ]
  },
+ "5600069221610": {
+  "aliases": [
+   "camelo-bioderma-sebium-isokit-creme-sebium-hydra-40ml-ato"
+  ],
+  "reason": [
+   "BIODERMA Sébium ISOKIT - Creme Sébium Hydra 40ml + Atoderm Bálsamo Labial 15ml ⇄ Bioderma Isokit Sébium Hydra Creme 40ml + Atoderm Bálsamo Labial 15ml (1.00)"
+  ]
+ },
  "5600254219132": {
   "aliases": [
    "sweetcare-daveia-shampoo-anticaspa-p-016036db"
@@ -5309,10 +5393,12 @@
  },
  "5609380821141": {
   "aliases": [
-   "wells-6859737"
+   "wells-6859737",
+   "camelo-barral-dermaprotect-creme-de-maos-reparador-75ml-c"
   ],
   "reason": [
-   "Creme de Mãos Reparador e Stick Labial ⇄ Barral DermaProtect Creme de mãos reparador 75 ml com Oferta de Stick reparador de lábios 4.8 g (0.71)"
+   "Creme de Mãos Reparador e Stick Labial ⇄ Barral DermaProtect Creme de mãos reparador 75 ml com Oferta de Stick reparador de lábios 4.8 g (0.71)",
+   "Barral DermaProtect Creme de Mãos Reparador 75ml c/Oferta Stick Labial Reparador 4,8gr ⇄ Barral DermaProtect Creme de mãos reparador 75 ml com Oferta de Stick reparador de lábios 4.8 g (1.00)"
   ]
  },
  "5609380821158": {
@@ -5489,14 +5575,6 @@
   ],
   "reason": [
    "Weightless Hydrating Mask ⇄ Hydration Weightless Hydrating Mask (1.00)"
-  ]
- },
- "7290113142954": {
-  "aliases": [
-   "druni-all-in-one-leave-in-conditioner-moroccan"
-  ],
-  "reason": [
-   "All In One Leave-In Conditioner ⇄ Moroccanoil Hydration Condicionador Leave-In All in One 50ml (0.83)"
   ]
  },
  "729238212466": {
@@ -6191,6 +6269,22 @@
    "Hydra Boost Creme de Rosto Refirmante ⇄ RVB LAB Hydra Boost Creme de Rosto Reafirmante com Ácido Hialurónico 50ml (0.71)"
   ]
  },
+ "8023628900943": {
+  "aliases": [
+   "camelo-rosacure-intensive-emulsao-c-cor-spf30-clair-30ml"
+  ],
+  "reason": [
+   "Rosacure Intensive Emulsão c/ Cor SPF30 Clair - 30ml ⇄ Rosacure Intensive cor Clair SPF30 30ml (0.80)"
+  ]
+ },
+ "8023628900950": {
+  "aliases": [
+   "camelo-rosacure-intensive-emulsao-c-cor-dore-spf30-30ml"
+  ],
+  "reason": [
+   "Rosacure Intensive Emulsão c/ Cor Doré SPF30 - 30ml ⇄ Rosacure Intensive SPF30 Doré Emulsão Solar com Cor 30ml (0.83)"
+  ]
+ },
  "8029352356063": {
   "aliases": [
    "sweetcare-sendo-soothing-shampoo-calmante-p-018266"
@@ -6357,6 +6451,14 @@
   ],
   "reason": [
    "Difesa Creme de Higiene ⇄ Rilastil Difesa Creme Higiene Rosto 200ml (0.75)"
+  ]
+ },
+ "8055773899933": {
+  "aliases": [
+   "sweetcare-cotril-sense-pre-shampoo-calmante-p-0270"
+  ],
+  "reason": [
+   "Sense Calming Pré-Shampoo Calmante ⇄ Cotril Sense Pré-Shampoo Calmante 150ml (1.00)"
   ]
  },
  "8058031941832": {
@@ -6823,28 +6925,12 @@
    "Máscara Capilar Nutritivo Reparador ⇄ Mascarilla Nutri-Reparadora (0.75)"
   ]
  },
- "8429979355355": {
-  "aliases": [
-   "sweetcare-sesderma-c-vit-serum-lipossomal-vitamina"
-  ],
-  "reason": [
-   "C-Vit Sérum Lipossomal Vitamina C ⇄ Sesderma C-Vit Soro Lipossomal 30 ml (0.75)"
-  ]
- },
  "8429979417343": {
   "aliases": [
    "wells-5528328"
   ],
   "reason": [
    "Reti Age Serum Anti-aging 3 Retinol ⇄ Reti Age Antiaging Serum (0.80)"
-  ]
- },
- "8429979425638": {
-  "aliases": [
-   "sweetcare-sesderma-c-vit-gel-creme-revitalizante-p"
-  ],
-  "reason": [
-   "C-Vit Gel Creme Revitalizante para Pele Mista  ⇄ Sesderma C-Vit Creme Gel Revitalizante 50ml (0.80)"
   ]
  },
  "8429979433732": {
@@ -6937,6 +7023,14 @@
    "Retisil Creme para olhos e lábios ⇄ Sesderma Retisil Contorno de Olhos e Lábios 30 ml (0.75)"
   ]
  },
+ "8429979480477": {
+  "aliases": [
+   "sweetcare-sesderma-seskavel-growth-shampoo-anti-qu"
+  ],
+  "reason": [
+   "Seskavel Growth Shampoo Antiqueda Capilar ⇄ Seskavel Growth Anti-Hair Loss Shampoo (1.00)"
+  ]
+ },
  "8429979483423": {
   "aliases": [
    "sweetcare-sesderma-ferulac-creme-facial-antioxidan"
@@ -7001,6 +7095,14 @@
   ],
   "reason": [
    "Lrposay Toleriane Rosaliac AR Spf30 50 mL ⇄ La Roche Posay Toleriane Rosaliac AR SPF30 - 50ml (0.80)"
+  ]
+ },
+ "8431754010618": {
+  "aliases": [
+   "druni-my-wish-addiction-halloween-eau-de-parfu"
+  ],
+  "reason": [
+   "My Wish Addiction ⇄ Halloween My Wish Addiction Eau de Parfum 100 30 (0.75)"
   ]
  },
  "8432225113630": {
@@ -7129,14 +7231,6 @@
   ],
   "reason": [
    "Depigment+ Fluido de Controlo ⇄ Babé Depigment+ Fluído Control (1.00)"
-  ]
- },
- "8436571632289": {
-  "aliases": [
-   "sweetcare-babe-stop-akn-fluido-matificante-hidrata"
-  ],
-  "reason": [
-   "Stop AKN Fluido Matificante ⇄ Babe Stop AKN Hidratante Matificante 50 ml (0.75)"
   ]
  },
  "8436589051478": {
@@ -7571,14 +7665,6 @@
    "Leave-In Molecular Repair Hair Mask ⇄ Leave-In Molecular Repair Mask (0.83)"
   ]
  },
- "858511001500": {
-  "aliases": [
-   "sweetcare-k18-molecular-repair-oleo-cabelo-reparad"
-  ],
-  "reason": [
-   "Molecular Repair Óleo de Cabelo ⇄ K18 Molecular Repair Hair Oil (1.00)"
-  ]
- },
  "8595003128759": {
   "aliases": [
    "wells-7946926"
@@ -7933,14 +8019,6 @@
   ],
   "reason": [
    "Collagen Reedle Shot 100 Sérum ⇄ VT Cosmetics Collagen Reedle Shot 100 (0.75)"
-  ]
- },
- "8803463006655": {
-  "aliases": [
-   "sweetcare-vt-cosmetics-pdrn-100-creme-facial-p-028"
-  ],
-  "reason": [
-   "PDRN 100 Creme ⇄ VT Cosmetics PDRN Cream (1.00)"
   ]
  },
  "8803463006853": {
@@ -8559,14 +8637,6 @@
    "Tónico Calmante Mugwort ⇄ ROUND LAB Mugwort Calming Toner (1.00)"
   ]
  },
- "8809759908429": {
-  "aliases": [
-   "sweetcare-banila-co-clean-it-zero-balsamo-limpeza-"
-  ],
-  "reason": [
-   "Clean It Zero Bálsamo de Limpeza Nutritivo ⇄ Banila Co Clean It Zero Nourishing Bálsamo de Limpeza Hidratante 100ml (0.86)"
-  ]
- },
  "8809783322642": {
   "aliases": [
    "sweetcare-isntree-onion-newpair-tonico-essencia-p-"
@@ -8815,6 +8885,14 @@
    "BLOW.DRY RINSE Condicionador Reparador ⇄ Condicionador Blow Dry Rinse Nutritivo e Reparador (0.83)"
   ]
  },
+ "9346627000209": {
+  "aliases": [
+   "sweetcare-eleven-australia-hydrate-my-hair-condici"
+  ],
+  "reason": [
+   "Hydrate My Hair Condicionador Hidratante ⇄ Eleven Australia Hydrate My Hair Moisture Conditioner (1.00)"
+  ]
+ },
  "9346627001756": {
   "aliases": [
    "sweetcare-eleven-australia-repair-my-hair-shampoo-"
@@ -8837,6 +8915,30 @@
   ],
   "reason": [
    "I Want Body Texture Spray de Volume ⇄ Eleven Australia I Want Body Texture Spray (0.80)"
+  ]
+ },
+ "9346627004399": {
+  "aliases": [
+   "sweetcare-eleven-australia-miracle-hair-treatment-"
+  ],
+  "reason": [
+   "Miracle Hair Treatment Shampoo Hidratante ⇄ Eleven Australia Miracle Hair Treatment Shampoo (0.80)"
+  ]
+ },
+ "9346627007093": {
+  "aliases": [
+   "sweetcare-eleven-australia-keep-my-curl-shampoo-p-"
+  ],
+  "reason": [
+   "Keep My Curl Shampoo ⇄ Champô Keep My Curl Moisture (0.80)"
+  ]
+ },
+ "9346627007109": {
+  "aliases": [
+   "sweetcare-eleven-australia-keep-my-curl-condiciona"
+  ],
+  "reason": [
+   "Keep My Curl Condicionador ⇄ Condicionador Keep My Curl Moisture (0.80)"
   ]
  }
 }

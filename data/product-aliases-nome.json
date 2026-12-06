@@ -1,6 +1,6 @@
 {
  "_comment": "Gerado por scripts/aliases-nome.js — fichas pequenas (1–3 lojas) que são o mesmo produto que uma ficha com mais lojas, pela marca, tamanho e nome (sem CNP). Aplicado na publicação por scripts/dedup-ean-variants.js, depois dos aliases manuais, dos sintéticos e dos do CNP, que mandam. Não editar à mão: corrigir as regras ou acrescentar um par manual.",
- "_gerado": "2026-11-29",
+ "_gerado": "2026-12-06",
  "0018084844601": {
   "aliases": [
    "018084051979"
@@ -17,12 +17,28 @@
    "Clinique Body Sparkle Skin Body Exfoliating Cream 250 ml (2) ⇄ SPARKLE SKIN body exfoliating cream 250 ml (8) · 1.00"
   ]
  },
+ "0027131004097": {
+  "aliases": [
+   "027131004097"
+  ],
+  "reason": [
+   "Estée Lauder Youth-Dew Creme para o corpo 200 ml (2) ⇄ Estée Lauder Youth Dew Body Creme 200 ml (3) · 1.00"
+  ]
+ },
  "0054402700976": {
   "aliases": [
    "054402710524"
   ],
   "reason": [
    "Australian Gold Rapid Tanning Intensifier (3) ⇄ RAPID TANNING INTENSIFIER lotion 250 ml (4) · 0.75"
+  ]
+ },
+ "0083078511142": {
+  "aliases": [
+   "vidamais-carmex-balsamo-labial-10g"
+  ],
+  "reason": [
+   "Carmex Bálsamo Labial 10g (1) ⇄ Carmex Bálsamo Labial Hidratante 10 gr (25) · 0.67"
   ]
  },
  "0085805520700": {
@@ -46,7 +62,7 @@
    "0018084013304"
   ],
   "reason": [
-   "Aveda Cherry Almond Condicionador Suavizante sem Enxaguamento 200 ml (2) ⇄ Aveda Cherry Almond Condicionador Suavizante 200ml (5) · 0.67"
+   "Aveda Cherry Almond Condicionador Suavizante sem Enxaguamento 200 ml (2) ⇄ Aveda Cherry Almond Condicionador Suavizante 200ml (6) · 0.67"
   ]
  },
  "020714676513": {
@@ -65,14 +81,6 @@
    "Michael Kors Sexy Amber Eau de Parfum para mulher - 100ML (3) ⇄ Michael Kors Sexy Amber Eau de Parfum Spray 100 ml (4) · 0.75"
   ]
  },
- "022548366455": {
-  "aliases": [
-   "0022548366455"
-  ],
-  "reason": [
-   "Michael Kors Wonderlust Eau de Parfum para mulher - 50ML (3) ⇄ Michael Kors Wonderlust Eau de Parfum Spray 50 ml (4) · 0.67"
-  ]
- },
  "022548420003": {
   "aliases": [
    "0022548420003"
@@ -89,6 +97,14 @@
    "Michael Kors Gorgeous! Eau de Parfum 30 ml (2) ⇄ Michael Kors Gorgeous! Eau de Parfum Spray 30 ml (3) · 0.67"
   ]
  },
+ "027131781721": {
+  "aliases": [
+   "0027131781721"
+  ],
+  "reason": [
+   "Estée Lauder RE-NUTRIV ULTIMATE LIFT cream 50 ml (3) ⇄ Estée Lauder Cuidado Re-Nutriv Ultimate Lift Age Correcting Cream 50 ml (5) · 0.71"
+  ]
+ },
  "05600903501540": {
   "aliases": [
    "5600903501540"
@@ -103,14 +119,6 @@
   ],
   "reason": [
    "TIGI Bed Head Dumb Blonde Condicionador Reconstrutor 750ml (2) ⇄ BED HEAD DUMB BLONDE reconstructor 750 ml (3) · 0.83"
-  ]
- },
- "072239314876": {
-  "aliases": [
-   "0072239314876"
-  ],
-  "reason": [
-   "Dr Brown's Cheers 360 Copo Sem Bocal 300ml Azul 9m+ (2) ⇄ Dr Browns Cheers 360º Copo Sem Bocal - 300ml (Azul) 9meses+ (4) · 0.63"
   ]
  },
  "0729238191129": {
@@ -171,6 +179,14 @@
   ],
   "reason": [
    "Carmex Tubo Hidratante Labial Ananás e Menta SPF 15 - 10 G - Farmác... (2) ⇄ Carmex Tubo Hidratante Labial Ananás Menta SPF15 10g (7) · 0.86"
+  ]
+ },
+ "083078023645": {
+  "aliases": [
+   "0083078023645"
+  ],
+  "reason": [
+   "Carmex Stick Banana FPS 15, 4,25 g (2) ⇄ Carmex Stick Hidratante Labial SPF15 Banana - 4,25g (3) · 0.60"
   ]
  },
  "0840216935945": {
@@ -269,12 +285,28 @@
    "Darphin Intral Soothing & Fortifying Intensive Serum (2) ⇄ Intral Sérum Intensivo Calmante e Fortificante (4) · 1.00"
   ]
  },
+ "1085350303039": {
+  "aliases": [
+   "vidamais-oleoban-skin-first-creme-antiprurido-100ml"
+  ],
+  "reason": [
+   "Oleoban Skin First Creme Antiprurido 100mL (1) ⇄ Creme Oleoban Antiprurido 100ml (2) · 0.67"
+  ]
+ },
  "1210000800176": {
   "aliases": [
    "3574660562477"
   ],
   "reason": [
    "Roc Leite Desmaquilhante Multiaction 400 ml (2) ⇄ Roc lait démaquillant multi-action (5) · 0.75"
+  ]
+ },
+ "190577917976": {
+  "aliases": [
+   "farmaciagaiajardim-1264069"
+  ],
+  "reason": [
+   "Castelbel Shine Sabonete Bolacha de Gengibre 300 g – Sabonete de Natal com Aroma Especiado (1) ⇄ Castelbel Natal Shine Sabonete Aromático Bolacha de Gengibre 300 g (3) · 0.86"
   ]
  },
  "2008648722610": {
@@ -309,12 +341,12 @@
    "Bepanthene 50mg/g 30g Creme Dexpantenol (1) ⇄ Creme Bepanthene 50mg/G 30g (2) · 0.67"
   ]
  },
- "2400011459664": {
+ "2400022414102": {
   "aliases": [
-   "care2me-oleoban-diario-creme-hidratante-protetor-250g-com-"
+   "byfarma-magnesona-1500mg10ml-20-ampolas"
   ],
   "reason": [
-   "Oleoban Diário Creme Hidratante Protetor 250g Com 25% Grátis (1) ⇄ Creme Oleoban Diário 250g 25% Grátis (1) · 0.60"
+   "Magnesona 1500mg/10ml 20 ampolas (1) ⇄ Ampolas Magnesona 1500mg-10ml 20un (1) · 0.67"
   ]
  },
  "3137370352174": {
@@ -349,14 +381,6 @@
    "Nuxuriance Ultra Creme Rico Antienvelhecimento (2) ⇄ Nuxe Nuxuriance Creme Antienvelhecimento Global Ultra Rico 50 ml (34) · 0.83"
   ]
  },
- "3274872456334": {
-  "aliases": [
-   "3274872509191"
-  ],
-  "reason": [
-   "Givenchy L’interdit Rouge Ultime Edp Spray 50ml | Orient Perfumes (2) ⇄ L'Interdit Eau de Parfum Rouge Ultime perfume para mulher - 50ML (4) · 0.71"
-  ]
- },
  "3282770014112": {
   "aliases": [
    "bairro-saude-a-derma-dermalibour-cica-repair-creme-reparador-10"
@@ -379,14 +403,6 @@
   ],
   "reason": [
    "Klorane Capilar Champô Fibras Linho 400ml (1) ⇄ Klorane Capilar Champô Fibra Linho 400ml (9) · 1.00"
-  ]
- },
- "3282770072778": {
-  "aliases": [
-   "sweetcare-a-derma-protect-ah-leite-pos-solar-p-009"
-  ],
-  "reason": [
-   "Protect Ah Leite Reparador Pós Solar  (2) ⇄ A-Derma Protect AH Leite Reparador Após Sol - 250 mL - Farmácia Bar... (27) · 0.71"
   ]
  },
  "3282770107340": {
@@ -427,14 +443,6 @@
   ],
   "reason": [
    "Gel de Banho Ultra Rico Pele Frágil - 500ML (2) ⇄ A-Derma Gel de Duche Ultra Rico Eco 500ml (4) · 0.67"
-  ]
- },
- "3282770144116": {
-  "aliases": [
-   "byfarma-a-derma-exomega-control-gel-lavante-emoliente-2-em"
-  ],
-  "reason": [
-   "A-Derma Exomega Control Gel Lavante Emoliente 2 em 1 Corpo e Cabelo 200 mL (1) ⇄ A-Derma Exomega Control Gel Limpeza Emoliente 2 em 1 Corpo e Cabelo pele atópica 200ml (14) · 0.88"
   ]
  },
  "3282770145120": {
@@ -514,7 +522,7 @@
    "3282770107500"
   ],
   "reason": [
-   "Rene Furterer Sublime Karité máscara nutritiva alisadora, 100 ml (1) ⇄ René Furterer Sublime Karité Máscara Nutritiva 100ml (32) · 0.80"
+   "Rene Furterer Sublime Karité máscara nutritiva alisadora, 100 ml (2) ⇄ René Furterer Sublime Karité Máscara Nutritiva 100ml (32) · 0.80"
   ]
  },
  "3282770396362": {
@@ -573,6 +581,14 @@
    "Cattier Baby Água Micelar de Limpeza Rosto e Corpo 500 ml (1) ⇄ Cattier Micelar Água de Limpeza Baby Face/Corpo 500ml (2) · 1.00"
   ]
  },
+ "3283950924610": {
+  "aliases": [
+   "3283950915533"
+  ],
+  "reason": [
+   "Esfoliante de Argila Cattier, 100ml. (1) ⇄ Esfoliante de Argila Branca Cattier 100Ml. (2) · 0.67"
+  ]
+ },
  "3283950925440": {
   "aliases": [
    "3283950920346"
@@ -602,7 +618,7 @@
    "8431567389666"
   ],
   "reason": [
-   "Dercos Energizante Masculino Shampoo Estimulante, 200ml. (1) ⇄ Dercos Shampoo Energizante 200ml (3) · 0.60"
+   "Dercos Energizante Masculino Shampoo Estimulante, 200ml. (1) ⇄ Dercos Shampoo Energizante 200ml (4) · 0.60"
   ]
  },
  "3337871311346": {
@@ -628,7 +644,7 @@
    "3433422405295"
   ],
   "reason": [
-   "Creme La Roche Posay Toleriane Sensitive Hidra 40ml (1) ⇄ La Roche-Posay Toleriane Sensitive Creme 40ml (53) · 0.75"
+   "Creme La Roche Posay Toleriane Sensitive Hidra 40ml (1) ⇄ La Roche-Posay Toleriane Sensitive Creme 40ml (54) · 0.75"
   ]
  },
  "3337875816809": {
@@ -711,14 +727,6 @@
    "Lazartigue Ageless Champô Antienvelhecimento 250ml (1) ⇄ Ageless Shampoo (30) · 0.67"
   ]
  },
- "3372290111528": {
-  "aliases": [
-   "bairro-saude-lazartigue-colour-protect-mascara-protecao-de-cor-"
-  ],
-  "reason": [
-   "Lazartigue Colour Protect Máscara Proteção de Cor 250ml (1) ⇄ Lazartigue Colour Protect Máscara Luminosidade 250mL (13) · 0.60"
-  ]
- },
  "3380810458152": {
   "aliases": [
    "3380811590103"
@@ -765,14 +773,6 @@
   ],
   "reason": [
    "Dolce &amp; Gabbana The One Men Eau de Toilette 100ml (3) ⇄ Dolce&Gabbana The One For Men Eau de Toilette Spray 100 ml (4) · 0.67"
-  ]
- },
- "3461020002431": {
-  "aliases": [
-   "farmaciagarcia-esthederm-cuidados-solares-adaptasun-leite-moderad"
-  ],
-  "reason": [
-   "Esthederm Cuidados Solares Adaptasun Leite Moderado 200ml (1) ⇄ Institut Esthederm Leite Corporal Sol Moderado Adaptasun 200 ml (8) · 0.67"
   ]
  },
  "3461020003568": {
@@ -828,7 +828,7 @@
    "skin-noviderm-boreade-cl-creme-lavante-200ml"
   ],
   "reason": [
-   "Noviderm Boréade CL Creme Lavante 200ml (2) ⇄ Noviderm Boréade Creme Lavante 200ml (2) · 0.75"
+   "Noviderm Boréade CL Creme Lavante 200ml (2) ⇄ Noviderm Boréade Creme Lavante 200ml (3) · 0.75"
   ]
  },
  "3504105028367": {
@@ -1007,14 +1007,6 @@
    "Neostrata Skin Active Matrix Support SPF 30 50g (1) ⇄ Neostrata Repair Skin Active Matrix Support FPS 30 50 g (6) · 0.75"
   ]
  },
- "3592619321609": {
-  "aliases": [
-   "3573994006343"
-  ],
-  "reason": [
-   "Dexeril Creme 500 ml (2) ⇄ Creme emoliente de dexeril, 500 ml (3) · 0.67"
-  ]
- },
  "3596200056208": {
   "aliases": [
    "4001638590532"
@@ -1127,6 +1119,14 @@
    "Ultra Facial Cleanser All Skin Types (2) ⇄ Kiehl's Limpeza Ultra Facial Cleanser 150 ml (2) · 0.60"
   ]
  },
+ "3607345397542": {
+  "aliases": [
+   "3616303322021"
+  ],
+  "reason": [
+   "Pure Game Eau de Toilette - 100ML (3) ⇄ Adidas Pure Game Eau de Toilette Spray – 100 ml (4) · 0.67"
+  ]
+ },
  "3612624724209": {
   "aliases": [
    "easyfarma-dercos-aminexil-clinic-serum-regenerador-booster-9"
@@ -1164,15 +1164,7 @@
    "bemecare-uriage-hyseac-cr-mat-40ml"
   ],
   "reason": [
-   "Uriage Hyseac Creme Mat 40ml (1) ⇄ Uriage Hyseac Creme Matificante - 40ml (44) · 1.00"
-  ]
- },
- "3661434035135": {
-  "aliases": [
-   "vidamais-uriage-bariederm-cr-maos-50ml"
-  ],
-  "reason": [
-   "URIAGE BARIEDERM CR MAOS 50ML (1) ⇄ Uriage Bariéderm Creme De Mãos 50ml (8) · 0.67"
+   "Uriage Hyseac Creme Mat 40ml (2) ⇄ Uriage Hyseac Creme Matificante - 40ml (45) · 1.00"
   ]
  },
  "3662361002382": {
@@ -1276,7 +1268,7 @@
    "farmaciapt-lierac-premium-protetor-uv-longevidade-spf50-30ml"
   ],
   "reason": [
-   "Lierac Premium Protetor UV Longevidade SPF50+ 30ml (1) ⇄ Lierac Premium UV Longevity Fluid SPF50+ - 30ml (18) · 0.80"
+   "Lierac Premium Protetor UV Longevidade SPF50+ 30ml (1) ⇄ Lierac Premium UV Longevity Fluid SPF50+ - 30ml (19) · 0.80"
   ]
  },
  "4001638088039": {
@@ -1396,7 +1388,7 @@
    "4005800382956"
   ],
   "reason": [
-   "Eucerin DermoPure Clinical Fluido Matificante 40 ml (2) ⇄ Dermopure Clinical Mat Fluid (21) · 1.00"
+   "Eucerin DermoPure Clinical Fluido Matificante 40 ml (2) ⇄ Dermopure Clinical Mat Fluid (22) · 1.00"
   ]
  },
  "4005808380886": {
@@ -1437,6 +1429,14 @@
   ],
   "reason": [
    "Nivea Gel de Banho Cuidado Hidratante Creme Soft 250 ml (1) ⇄ Gel De Banho Creme Care Nivea 250 ml (4) · 0.60"
+  ]
+ },
+ "4005900035028": {
+  "aliases": [
+   "4005900147257"
+  ],
+  "reason": [
+   "Invisible For Black & White Desodorizante Roll-On (2) ⇄ Desodorizante Roll-On Invisible For Black & White Original Nivea 50 ml (3) · 0.86"
   ]
  },
  "4005900118431": {
@@ -1633,14 +1633,6 @@
    "Lavera Cuidado facial Creme hidratante Aloé vera e jojoba biológicos 50 ml (1) ⇄ Crema Hidratante Jojoba Y Aloe Vera (4) · 0.71"
   ]
  },
- "4021457650095": {
-  "aliases": [
-   "4021457650118"
-  ],
-  "reason": [
-   "Tónico Facial Lavera Basis Sensitiv 200Ml. (1) ⇄ Lavera Tônico facial suave Basis Sensitiv 200 ml (2) · 0.80"
-  ]
- },
  "4021609028796": {
   "aliases": [
    "4021609042914"
@@ -1710,7 +1702,7 @@
    "bairro-saude-bepanthen-sensicontrol-gel-de-banho-diario-400-ml"
   ],
   "reason": [
-   "Bepanthene Sensicontrol Gel de Banho Diário 400ml (1) ⇄ Bepanthen SensiControl Gel de Banho 400ml (17) · 0.60"
+   "Bepanthene Sensicontrol Gel de Banho Diário 400ml (1) ⇄ Bepanthen SensiControl Gel de Banho 400ml (18) · 0.60"
   ]
  },
  "4064666339061": {
@@ -1719,14 +1711,6 @@
   ],
   "reason": [
    "Invigo Blonde Recharge Shampoo (2) ⇄ Shampoo INVIGO BLONDE RECHARGE Cabelos loiros (7) · 0.67"
-  ]
- },
- "4064666339214": {
-  "aliases": [
-   "wells-7836460"
-  ],
-  "reason": [
-   "Invigo Color Brilliance Shampoo (2) ⇄ Wella Invigo Color Brilliance Shampoo para Cabelo Grosso 500ml (5) · 0.67"
   ]
  },
  "4067971178431": {
@@ -1953,14 +1937,6 @@
    "Benamôr Creme de Rosto Batido 50ml (1) ⇄ BENAMOR CREME DE ROSTO 50 ML (6) · 0.67"
   ]
  },
- "5609238304499": {
-  "aliases": [
-   "vidamais-bio-oil-gel-p-pele-seca-x-50-ml"
-  ],
-  "reason": [
-   "BIO-OIL GEL P/ PELE SECA X 50 ML . (3) ⇄ Bio-Oil Gel para Pele Seca 50ml (23) · 1.00"
-  ]
- },
  "5701943102251": {
   "aliases": [
    "5701943103227"
@@ -2023,6 +1999,14 @@
   ],
   "reason": [
    "Ziaja Creme Facial Dia de Leite de Cabra 50 ml (1) ⇄ Creme de dia com leite de cabra (3) · 0.80"
+  ]
+ },
+ "5901887010401": {
+  "aliases": [
+   "5901887050674"
+  ],
+  "reason": [
+   "Tónico Facial De Caléndula (2) ⇄ Tónico Facial Caléndula Calêndula (3) · 1.00"
   ]
  },
  "5901887010593": {
@@ -2313,6 +2297,14 @@
    "Bvlgari BVLGARI MAN Eau de Parfum Spray Wood Essence 100 ml (2) ⇄ Bvlgari Man Wood Essence Eau de Parfum 100ml (3) · 0.80"
   ]
  },
+ "7899572815784": {
+  "aliases": [
+   "wells-8773934"
+  ],
+  "reason": [
+   "Bossa Shampo Nutritivo Crespos & Cachos (2) ⇄ Bossa Crespos & Cachos (9) · 0.60"
+  ]
+ },
  "8004283135222": {
   "aliases": [
    "bemecare-lactacyd-intimo-emulsao-hig-intima-200ml"
@@ -2361,14 +2353,6 @@
    "Yellow Professional Easy Long Condicionador 500ml (1) ⇄ Yellow Professional Scalp Care Easy Long Condicionador 500ml (2) · 0.75"
   ]
  },
- "8050444859582": {
-  "aliases": [
-   "8050444856956"
-  ],
-  "reason": [
-   "Bioclin Bio-Color Protect Champô Pós-Coloração Cabelos Pintados 200ml (3) ⇄ Bioclin Bio-Color Protect Shampoo Cabelo Pintado 200ml (4) · 0.75"
-  ]
- },
  "818625024369": {
   "aliases": [
    "0818625024369"
@@ -2377,14 +2361,20 @@
    "Medik8 C-Tetra Eye New , 7 ml (2) ⇄ Medik8 C-Tetra eye, 7 ml (3) · 0.67"
   ]
  },
- "840216930612": {
+ "818625027155": {
   "aliases": [
-   "840216935938",
-   "0840216930612"
+   "0818625028381"
   ],
   "reason": [
-   "Living Proof Perfect hair Day Condicionador 236 ml (1) ⇄ Perfect Hair Day (3) · 0.75",
-   "Perfect Hair Day Amaciador - 236ML (1) ⇄ Perfect Hair Day (3) · 0.75"
+   "Sérum de Peptídeos de Niacinamida Medik8 30 ml (1) ⇄ Niacinamide Peptides Sérum (10) · 1.00"
+  ]
+ },
+ "840216930612": {
+  "aliases": [
+   "840216935938"
+  ],
+  "reason": [
+   "Living Proof Perfect hair Day Condicionador 236 ml (2) ⇄ Perfect Hair Day (3) · 0.75"
   ]
  },
  "840216935891": {
@@ -2488,7 +2478,7 @@
    "8429420180635"
   ],
   "reason": [
-   "Isdin Isdinceutics Rejuvenate A.G.E. Reverse Night Creme 50 ml (1) ⇄ Isdinceutics A.G.E. Reverse Night Cream (49) · 0.80"
+   "Isdin Isdinceutics Rejuvenate A.G.E. Reverse Night Creme 50 ml (1) ⇄ Isdinceutics A.G.E. Reverse Night Cream (50) · 0.80"
   ]
  },
  "8429420200678": {
@@ -2513,8 +2503,8 @@
    "8429420094376"
   ],
   "reason": [
-   "Isdin Eryfotona AK-NMSC Fluido Solar FPS 100+ 50 ml (2) ⇄ ERYFOTONA AK-NMSC FLUID SPF100+ 50 ML (37) · 0.80",
-   "Isdin Eryfotona AK Fluid SPF100+ 50 ml (2) ⇄ ERYFOTONA AK-NMSC FLUID SPF100+ 50 ML (37) · 0.75"
+   "Isdin Eryfotona AK-NMSC Fluido Solar FPS 100+ 50 ml (2) ⇄ ERYFOTONA AK-NMSC FLUID SPF100+ 50 ML (39) · 0.80",
+   "Isdin Eryfotona AK Fluid SPF100+ 50 ml (2) ⇄ ERYFOTONA AK-NMSC FLUID SPF100+ 50 ML (39) · 0.75"
   ]
  },
  "8429420332669": {
@@ -2541,12 +2531,28 @@
    "Naturtint Hair Food Máscara Goji Revitalizante 150ml (1) ⇄ Naturtint Máscara Capilar Goji 150 ml (3) · 0.60"
   ]
  },
+ "8429979417534": {
+  "aliases": [
+   "sweetcare-sesderma-factor-g-renew-creme-antienvelh"
+  ],
+  "reason": [
+   "Factor G Renew Creme Rejuvenescedor (2) ⇄ Sesderma Factor g Renew Creme rejuvenescedor50ml (31) · 1.00"
+  ]
+ },
+ "8429979417541": {
+  "aliases": [
+   "sweetcare-sesderma-factor-g-renew-serum-lipossomal"
+  ],
+  "reason": [
+   "Factor G Renew Sérum Rejuvenescedor (2) ⇄ Factor G Renew Rejuvenating Serum (31) · 1.00"
+  ]
+ },
  "8431166180114": {
   "aliases": [
    "8431166182996"
   ],
   "reason": [
-   "LETI AT4 Intensive Creme 100ml (2) ⇄ Leti AT4 Creme Intensivo para Pele Atópica 100 ml (21) · 0.75"
+   "LETI AT4 Intensive Creme 100ml (2) ⇄ Leti AT4 Creme Intensivo para Pele Atópica 100 ml (22) · 0.75"
   ]
  },
  "8431567076160": {
@@ -2563,14 +2569,6 @@
   ],
   "reason": [
    "Arganour Tónico Facial, 250 Ml (2) ⇄ Tónico Facial Bio (3) · 0.67"
-  ]
- },
- "8436571632128": {
-  "aliases": [
-   "sweetcare-babe-antiox-serum-15-vitamina-c-p-020982"
-  ],
-  "reason": [
-   "Antiox Sérum (2) ⇄ Babé Antiox Serum 15% Vitamin C - 30ml (8) · 0.67"
   ]
  },
  "8436616950361": {
@@ -2605,14 +2603,6 @@
    "Pilexil Triplo Champô Anti-Queda 900 ml (1) ⇄ Pilexil Champô Antiqueda 900 ml (4) · 0.67"
   ]
  },
- "8470002095564": {
-  "aliases": [
-   "dermis-champo-natural-bio-farline-300ml-cuidado-capilar-d"
-  ],
-  "reason": [
-   "Farline Champô BIO 300ml (1) ⇄ Farline Champô de Cebola Biológica , 300 ml (1) · 0.67"
-  ]
- },
  "8470002166783": {
   "aliases": [
    "8430340065797"
@@ -2635,14 +2625,6 @@
   ],
   "reason": [
    "Neostrata Resurface Espuma de Limpeza 125ml (2) ⇄ NeoStrata Resurface Espuma de Limpeza Glicólica 125ml (8) · 0.75"
-  ]
- },
- "8470003062749": {
-  "aliases": [
-   "sweetcare-sesderma-sebovalis-shampoo-tratamento-de"
-  ],
-  "reason": [
-   "Sebovalis Shampoo de Tratamento (2) ⇄ Sesderma Sebovalis Champô Tratamento Caspa e Seborreia 200ml (2) · 0.60"
   ]
  },
  "8470003248211": {
@@ -2674,7 +2656,7 @@
    "0850018802817"
   ],
   "reason": [
-   "Olaplex 4-In-1 Moisture Mask Máscara Hidratante e Reparadora, 370 ml (1) ⇄ Olaplex Moisture Mask 4 in 1 370ml (6) · 0.75"
+   "Olaplex 4-In-1 Moisture Mask Máscara Hidratante e Reparadora, 370 ml (1) ⇄ Olaplex Moisture Mask 4 in 1 370ml (10) · 0.75"
   ]
  },
  "850045076740": {
@@ -2682,7 +2664,7 @@
    "0850045076740"
   ],
   "reason": [
-   "Olaplex Nº4 D Clean Volume Detox Champô Seco, 50 ml (3) ⇄ Olaplex Nº4D Clean Volume Detox Shampoo Seco 50ml (5) · 0.83"
+   "Olaplex Nº4 D Clean Volume Detox Champô Seco, 50 ml (3) ⇄ Olaplex Nº4D Clean Volume Detox Shampoo Seco 50ml (6) · 0.83"
   ]
  },
  "850049716215": {
@@ -2698,7 +2680,7 @@
    "0850056933889"
   ],
   "reason": [
-   "Olaplex Weightless Nourishing Mask Máscara nutritiva leve, 200 ml (2) ⇄ Weightless Nourishing Mask (9) · 0.75"
+   "Olaplex Weightless Nourishing Mask Máscara nutritiva leve, 200 ml (2) ⇄ Weightless Nourishing Mask (10) · 0.75"
   ]
  },
  "850426007004": {
@@ -2812,7 +2794,7 @@
    "8800256115174"
   ],
   "reason": [
-   "Medicube Glutathione Glow Sérum 30g (2) ⇄ medicube Age-R Glutathione Glow Serum (10) · 0.75"
+   "Medicube Glutathione Glow Sérum 30g (2) ⇄ medicube Age-R Glutathione Glow Serum (11) · 0.75"
   ]
  },
  "8800289469350": {
@@ -2828,7 +2810,15 @@
    "8800289461989"
   ],
   "reason": [
-   "Medicube Rosemary PDRN Hair & Scalp Condicionador Fortificante 250ml (1) ⇄ Rosemary PDRN Hair & Scalp Conditioner 250ml (4) · 0.83"
+   "Medicube Rosemary PDRN Hair & Scalp Condicionador Fortificante 250ml (1) ⇄ Rosemary PDRN Hair & Scalp Conditioner 250ml (5) · 0.83"
+  ]
+ },
+ "8803463006655": {
+  "aliases": [
+   "8803463020040"
+  ],
+  "reason": [
+   "PDRN 100 Creme (3) ⇄ VT Cosmetics PDRN Cream (4) · 1.00"
   ]
  },
  "8806133616536": {
@@ -2940,7 +2930,15 @@
    "8809835061086"
   ],
   "reason": [
-   "Cica Calming Sérum (3) ⇄ Cica Sérum Calmante (7) · 1.00"
+   "Cica Calming Sérum (3) ⇄ Cica Sérum Calmante (8) · 1.00"
+  ]
+ },
+ "8809835060911": {
+  "aliases": [
+   "8809835062397"
+  ],
+  "reason": [
+   "Tocobo - Mint Cooling Lip Mask - Moisturising and Regenerating Lip Mask - 20ml (2) ⇄ TOCOBO Mint Cooling Lip Mask (3) · 0.67"
   ]
  },
  "8809913830191": {
@@ -3087,12 +3085,36 @@
    "Aveeno Baby Creme Barreira 100ml (2) ⇄ Aveeno Baby Cr Barreira 100 Ml (3) · 0.67"
   ]
  },
+ "camelo-la-roche-posay-desodorizante-fisiologico-24h-50ml": {
+  "aliases": [
+   "3337872412158"
+  ],
+  "reason": [
+   "La Roche-Posay Desodorizante Fisiológico 24H Roll-On 50 ml (3) ⇄ La Roche-Posay Desodorizante Fisiológico 24H - 50ml (4) · 0.60"
+  ]
+ },
  "cosmeticfan-apivita-queen-bee-longevity-serum-30-ml": {
   "aliases": [
    "camelo-apivita-queen-bee-longevity-serum-rejuvenescedor-3"
   ],
   "reason": [
    "APIVITA Queen Bee Longevity Sérum Rejuvenescedor - 30ml (1) ⇄ Apivita Queen Bee Longevity Serum 30 mL (2) · 0.80"
+  ]
+ },
+ "dermis-champo-natural-bio-farline-300ml-cuidado-capilar-d": {
+  "aliases": [
+   "8470002095564"
+  ],
+  "reason": [
+   "Farline Champô de Cebola Biológica , 300 ml (1) ⇄ Farline Champô BIO 300ml (2) · 0.67"
+  ]
+ },
+ "easyfarma-piz-buin-allergy-locao-spf15-200ml": {
+  "aliases": [
+   "vidamais-piz-buin-allergy-fps15-leite-200ml"
+  ],
+  "reason": [
+   "Piz Buin Allergy Fps15 Leite 200mL (1) ⇄ Piz Buin Allergy Loção SPF15 200ml (2) · 1.00"
   ]
  },
  "farmaciaemcasa-7761700": {
@@ -3117,6 +3139,14 @@
   ],
   "reason": [
    "BARRAL DermaProtect Duo Creme de Pés Reparador - 2x100ml (1) ⇄ Barral DermaProtect Creme de Pés Reparador 2x100ml (3) · 0.83"
+  ]
+ },
+ "farmaciagarcia-lazartigue-volumize-champo-volume-250ml": {
+  "aliases": [
+   "bemecare-lazartigue-ch-volume-250ml"
+  ],
+  "reason": [
+   "Lazartigue Champô Volume 250ml (2) ⇄ Lazartigue Volumize Champo Volume 250ml (3) · 0.67"
   ]
  },
  "farmaciagarcia-piz-buin-hydro-infusion-gel-creme-corpo-spf30-150m": {
@@ -3197,6 +3227,14 @@
   ],
   "reason": [
    "Invigo Color Brilliance Condicionador Cabelo Grosso - 1000ML (1) ⇄ Invigo Color Brilliance Conditioner (2) · 0.67"
+  ]
+ },
+ "wells-7529052": {
+  "aliases": [
+   "0887167566248"
+  ],
+  "reason": [
+   "Revitalizing Supreme + Bright Power Soft Crème - 50ML (1) ⇄ Revitalizing Supreme+ Bright Power Soft Creme (2) · 1.00"
   ]
  }
 }
