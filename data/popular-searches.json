@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:14:26.698Z",
+  "generated_at": "2026-12-07T17:26:28.510Z",
   "source": "google-suggest-pt",
   "products": [
     {
@@ -24,7 +24,7 @@
       "best_store_slug": "wowfarma",
       "best_url": "https://www.wowfarma.pt/cerave-serum-hidratante-acido-hialuronico-30ml.html",
       "search_term": "acido hialuronico gluteos",
-      "pop_score": 43
+      "pop_score": 45
     },
     {
       "ean": "7427244506335",
@@ -48,7 +48,7 @@
       "best_store_slug": "pharma24",
       "best_url": "https://www.pharma24.pt/lazartigue-clear-ch-caspa-seca-250ml",
       "search_term": "shampoo anticaspa",
-      "pop_score": 39
+      "pop_score": 38
     },
     {
       "ean": "3701129804193",
@@ -79,10 +79,10 @@
       "name": "Apivita Express Beauty Máscara Facial de Limpeza Profunda com Argila Verde 2x",
       "brand": "Apivita",
       "image_url": "https://assets.atida.com/transform/409c59de-e1be-40e8-9201-1724cf83efd9/Apivita-Express-Beauty-Mascarilla-Facial-Limpieza-Profunda-con-Arcilla-Verde-2x8-ml",
-      "best_price": 2.42,
-      "best_store": "Farmácia.pt",
-      "best_store_slug": "farmaciapt",
-      "best_url": "https://farmacia.pt/apivita-express-beauty-mascara-limpeza-profunda-argila-verde-2x8ml",
+      "best_price": 2.32,
+      "best_store": "Perfume's Club",
+      "best_store_slug": "perfumesclub",
+      "best_url": "https://www.perfumesclub.pt/pt/apivita/express-beauty-mascarilla-de-limpieza-profunda-con-arcilla-verde/p_72193/",
       "search_term": "mascara facial coreana",
       "pop_score": 29
     },
@@ -91,10 +91,10 @@
       "name": "Esfoliante Esfoliante facial",
       "brand": "Clinique",
       "image_url": "https://cdnpt2.primor.eu/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/0/T/0TF00097_1_eb5d.jpg",
-      "best_price": 21.74,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/clinique-esfoliante-esfoliante-facial-14204.html",
+      "best_price": 22.28,
+      "best_store": "Balvera",
+      "best_store_slug": "balvera",
+      "best_url": "https://balvera.pt/produtos/clinique-exfoliating-scrub-1",
       "search_term": "esfoliante facial caseiro",
       "pop_score": 26
     }
