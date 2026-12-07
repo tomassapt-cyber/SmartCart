@@ -12,12 +12,16 @@
 name: Care to Beauty daily refresh
 
 on:
-  schedule:
-    # 2x/dia e nao 3x como as lojas pequenas: sao 16 mil fichas, ~40 min cada
-    # passagem. Horarios afastados dos das outras lojas para nao competirem
-    # pelos executores do GitHub.
-    - cron: '10 2 * * *'
-    - cron: '10 16 * * *'
+  # ⏸ HORÁRIOS DESLIGADOS desde 2026-12-07: desde outubro a leitura devolve 0 produtos (bloqueio de IP ou mudança do site); última leitura a 2026-10-14 e falhava todos os dias.
+  # Não está na caixa «em_espera» de data/lojas-so-pc.json de propósito: isso voltava a mostrar no site as
+  # ofertas antigas, que hoje a regra de idade esconde. Retomar: corrigir a leitura, ensaiar com
+  # workflow_dispatch e voltar a ligar estes horários.
+  # schedule:
+  #   # 2x/dia e nao 3x como as lojas pequenas: sao 16 mil fichas, ~40 min cada
+  #   # passagem. Horarios afastados dos das outras lojas para nao competirem
+  #   # pelos executores do GitHub.
+  #   - cron: '10 2 * * *'
+  #   - cron: '10 16 * * *'
   workflow_dispatch:
     inputs:
       limit:

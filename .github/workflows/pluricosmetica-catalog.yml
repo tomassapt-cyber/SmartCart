@@ -16,11 +16,15 @@
 name: Pluricosmetica daily refresh
 
 on:
-  schedule:
-    - cron: '45 2 * * *'      # diário known-only (rápido)
-    - cron: '45 10 * * *'
-    - cron: '45 18 * * *'
-    - cron: '30 4 * * 1'      # SEMANAL (segunda 04h30 UTC) — scan completo --full
+  # ⏸ HORÁRIOS DESLIGADOS desde 2026-12-07: desde 2026-12-04 a leitura devolve 0 produtos (bloqueio ou mudança do site); falhava 3 vezes por dia.
+  # Não está na caixa «em_espera» de data/lojas-so-pc.json de propósito: isso voltava a mostrar no site as
+  # ofertas antigas, que hoje a regra de idade esconde. Retomar: corrigir a leitura, ensaiar com
+  # workflow_dispatch e voltar a ligar estes horários.
+  # schedule:
+  #   - cron: '45 2 * * *'      # diário known-only (rápido)
+  #   - cron: '45 10 * * *'
+  #   - cron: '45 18 * * *'
+  #   - cron: '30 4 * * 1'      # SEMANAL (segunda 04h30 UTC) — scan completo --full
   workflow_dispatch:
     inputs:
       limit:

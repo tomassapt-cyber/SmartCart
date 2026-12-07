@@ -88,9 +88,12 @@ jobs:
         run: node scripts/test-rotacao-leitura.cjs
 
       - name: Step 1 — Discover URLs from sitemap
+        id: descobrir
+        # com o desafio da Cloudflare sai sem erro e com bloqueado=1: os passos seguintes não correm
         run: node scripts/discover-wells-catalog.js
 
       - name: Memória da rotação (cache)
+        if: steps.descobrir.outputs.bloqueado != '1'
         uses: actions/cache/restore@v4
         with:
           path: .cache-lojas
@@ -98,6 +101,7 @@ jobs:
           restore-keys: rotacao-wells-
 
       - name: Step 2 — Scrape products
+        if: steps.descobrir.outputs.bloqueado != '1'
         run: |
           # orçamento de 255 min: primeiro o que está há mais tempo sem ser lido; sobram
           # ~40 min dos 300 do job para integrar e gravar (o resto fica para amanhã)
@@ -115,14 +119,14 @@ jobs:
           node scripts/scrape-wells-catalog.js $ARGS --concurrency=3 --delay=1500
 
       - name: Guardar a memória da rotação
-        if: always() && github.event_name != 'pull_request' && hashFiles('.cache-lojas/wells-lidas.json') != ''
+        if: always() && steps.descobrir.outputs.bloqueado != '1' && github.event_name != 'pull_request' && hashFiles('.cache-lojas/wells-lidas.json') != ''
         uses: actions/cache/save@v4
         with:
           path: .cache-lojas
           key: rotacao-wells-${{ github.run_id }}
 
       - name: Upload scraped catalog as artifact (safety-net)
-        if: always()
+        if: always() && steps.descobrir.outputs.bloqueado != '1'
         uses: actions/upload-artifact@v4
         with:
           name: wells-catalog-data
@@ -132,6 +136,7 @@ jobs:
           retention-days: 30
 
       - name: Print summary
+        if: steps.descobrir.outputs.bloqueado != '1'
         run: |
           if [ -f data/catalog/wells-full.json ]; then
             node -e "const d=require('./data/catalog/wells-full.json'); console.log('=== Wells catalog refresh ==='); console.log('Total products:', d.products.length); console.log('Stats:', JSON.stringify(d.stats, null, 2));"
@@ -139,6 +144,7 @@ jobs:
 
       # o ensaio do PR integra a seco (mostra que o ficheiro parcial integra) e não publica
       - name: Integrate into seed (atualiza verified_at + regenera HTML)
+        if: steps.descobrir.outputs.bloqueado != '1'
         run: |
           if [ "${{ github.event_name }}" = "pull_request" ]; then
             node scripts/integrate-wells-catalog.js --dry-run
@@ -147,7 +153,7 @@ jobs:
           fi
 
       - name: Commit catalog data
-        if: github.event_name != 'pull_request'
+        if: steps.descobrir.outputs.bloqueado != '1' && github.event_name != 'pull_request'
         run: |
           git config user.name "smartcart-bot"
           git config user.email "bot@smartcart.local"
