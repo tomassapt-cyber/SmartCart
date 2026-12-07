@@ -54,7 +54,14 @@ function eanDoSku(sku) {
 (async () => {
   const t0 = Date.now();
   const porId = new Map();
+  const lidosPorColecao = {}, totalPorColecao = {};
   for (const c of COLECOES) {
+    // quantos produtos a própria loja diz que a coleção tem (para a guarda de leitura completa)
+    try {
+      const col = JSON.parse(await fetchTextResilient(`${API}/collections/${c}.json`, { expect: 'json', attempts: 4, headers: { 'user-agent': UA, 'accept-language': 'pt-PT,pt;q=0.9' } })).collection;
+      totalPorColecao[c] = Number(col && col.products_count) || null;
+    } catch { totalPorColecao[c] = null; }
+    lidosPorColecao[c] = 0;
     for (let page = 1; page <= MAX_PAG; page++) {
       let lista;
       try {
@@ -63,6 +70,7 @@ function eanDoSku(sku) {
         })).products || [];
       } catch (e) { if (/HTTP 400/.test(String(e.message))) break; throw e; }
       if (!lista.length) break;
+      lidosPorColecao[c] += lista.length;
       for (const p of lista) for (const v of p.variants || []) {
         if (porId.has(v.id)) continue;
         const preco = Number(v.price);
@@ -85,12 +93,23 @@ function eanDoSku(sku) {
       if (lista.length < 250) break;
       await dorme(1500);
     }
-    console.log(`  ${c}: ${porId.size} entradas acumuladas`);
+    console.log(`  ${c}: ${lidosPorColecao[c]} produtos lidos de ${totalPorColecao[c] ?? '?'} que a loja indica · ${porId.size} entradas acumuladas`);
   }
   const agora = new Date().toISOString();
   const produtos = [...porId.values()].map(p => ({ ...p, scraped_at: agora }));
   console.log(`  ${produtos.length} entradas · com EAN: ${produtos.filter(p => p.ean).length}`);
-  if (MAX_PAG >= 100 && produtos.length < 20000) { console.error(`✗ Só ${produtos.length} entradas (esperadas ~40 mil). Não gravo.`); process.exit(1); }
+  // Guarda de leitura completa (07/12/2026). Antes era um mínimo fixo de 20 mil entradas, do tempo em que a loja
+  // tinha ~40 mil; a loja encolheu (Dermocosmética 25,8 mil → 17,6 mil produtos) e a guarda passou a recusar
+  // todas as corridas desde 02/12. Agora: cada coleção tem de render pelo menos metade dos produtos que a própria
+  // loja indica (o products.json só lista os publicados; a 07/12 rendia ~70%), com um piso absoluto de 5 mil.
+  // Um pedido que falhe a meio já lança erro (não grava), por isso esta guarda só apanha «a loja mudou e devolve pouco».
+  if (MAX_PAG >= 100) {
+    const curtas = COLECOES.filter(c => totalPorColecao[c] && lidosPorColecao[c] < totalPorColecao[c] * 0.5);
+    if (curtas.length || produtos.length < 5000) {
+      console.error(`✗ Leitura incompleta: ${curtas.map(c => `${c} ${lidosPorColecao[c]}/${totalPorColecao[c]}`).join(', ') || `só ${produtos.length} entradas`}. Não gravo.`);
+      process.exit(1);
+    }
+  }
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
   fs.writeFileSync(OUT, JSON.stringify({ scraped_at: agora, source: PUBLICO, in_progress: false, products: produtos }));
   console.log(`✓ ${OUT} (${Math.round(fs.statSync(OUT).size / 1024)} KB) em ${Math.round((Date.now() - t0) / 60000)} min`);

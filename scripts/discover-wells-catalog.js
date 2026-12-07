@@ -26,6 +26,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { UA_COSMATH } = require('./lib/identidade');   // robô do CosMath, não um browser
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'data', 'catalog');
@@ -60,10 +61,19 @@ function categorize(slug) {
   return 'other';
 }
 
+// Desafio da Cloudflare («Just a moment…»): desde 04/12/2026 a Wells mostra-o a robôs, também no PC.
+// Não se contorna (regra do projeto). A corrida termina SEM ERRO e salta os passos seguintes
+// (output «bloqueado» do workflow), para não mandar um e-mail de falha por dia; quando a loja
+// tirar o desafio, a leitura volta sozinha. As ofertas antigas saem do site pela regra de idade.
+class Desafio extends Error {}
 async function fetchSitemap() {
-  const resp = await fetch(SITEMAP_URL);
+  const resp = await fetch(SITEMAP_URL, { headers: { 'user-agent': UA_COSMATH, 'accept-language': 'pt-PT,pt;q=0.9' } });
+  const corpo = await resp.text();
+  if ((resp.status === 403 || resp.status === 503) && (resp.headers.get('cf-mitigated') === 'challenge' || /<title>\s*Just a moment/i.test(corpo))) {
+    throw new Desafio(`HTTP ${resp.status} com o desafio da Cloudflare`);
+  }
   if (!resp.ok) throw new Error(`Sitemap fetch failed: HTTP ${resp.status}`);
-  return await resp.text();
+  return corpo;
 }
 
 // Parser XML simples (apenas extrai <url><loc>, <lastmod>, <priority>)
@@ -93,7 +103,15 @@ function parseSitemap(xml) {
 (async () => {
   fs.mkdirSync(OUT_DIR, { recursive: true });
   console.log(`📥 Fetching ${SITEMAP_URL}...`);
-  const xml = await fetchSitemap();
+  let xml;
+  try {
+    xml = await fetchSitemap();
+  } catch (e) {
+    if (!(e instanceof Desafio)) throw e;
+    console.log(`::warning::Wells: ${e.message} — o robô não o contorna; corrida terminada sem ler (sem erro).`);
+    if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'bloqueado=1\n');
+    return;
+  }
   console.log(`✓ Sitemap baixado (${(xml.length / 1024).toFixed(0)} KB)`);
 
   let entries = parseSitemap(xml);

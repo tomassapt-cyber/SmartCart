@@ -7,11 +7,15 @@
 name: Farmácia Barreiros daily refresh
 
 on:
-  schedule:
-    # 22h30 UTC
-    - cron: '30 22 * * *'
-    - cron: '30 6 * * *'   # 3x/dia (regra do user 2026-07-03)
-    - cron: '30 14 * * *'   # 3x/dia
+  # ⏸ HORÁRIOS DESLIGADOS desde 2026-12-07: a loja bloqueia o robô (mapa do site indisponível) também no PC desde outubro; última leitura a 2026-10-09 e falhava todos os dias.
+  # Não está na caixa «em_espera» de data/lojas-so-pc.json de propósito: isso voltava a mostrar no site as
+  # ofertas antigas, que hoje a regra de idade esconde. Retomar: corrigir a leitura, ensaiar com
+  # workflow_dispatch e voltar a ligar estes horários.
+  # schedule:
+  #   # 22h30 UTC
+  #   - cron: '30 22 * * *'
+  #   - cron: '30 6 * * *'   # 3x/dia (regra do user 2026-07-03)
+  #   - cron: '30 14 * * *'   # 3x/dia
   workflow_dispatch:
     inputs:
       limit:
