@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T16:31:25.142Z",
-  "seed_total_products": 106540,
+  "generated_at": "2026-12-09T16:08:22.032Z",
+  "seed_total_products": 106554,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -121,7 +121,7 @@
       "name": "Neutrogena Collagen Bank Coffret Creme SPF + Oferta Creme de Olhos",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/8/68ec01e3918c0_Neutrogenacollagenbankcoffretcremeofertaolhos_1.png",
-      "best_price": 13.98,
+      "best_price": 14,
       "best_store": "Love My Pharma",
       "best_store_slug": "lovemypharma",
       "best_url": "https://lovemypharma.com/products/neutrogena-coffret-collagen-bank-creme-spf30-gel-creme-olhos"
@@ -131,20 +131,10 @@
       "name": "Neutrogena Corpo Pack Loção Hidratante Profunda Hidratação Intensa +",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a2f19e694f15_corpo15_1.jpg",
-      "best_price": 10.67,
+      "best_price": 10.68,
       "best_store": "Love My Pharma",
       "best_store_slug": "lovemypharma",
       "best_url": "https://lovemypharma.com/products/ducray-locao-corpo-hidratacao-profunda-pack-promocional"
-    },
-    {
-      "ean": "3574661540887",
-      "name": "Aveeno Dermexa Kit Creme + Gel de Banho",
-      "brand": "Aveeno",
-      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/a/v/aveeno_dermexageldebanho_creme.jpg",
-      "best_price": 9.18,
-      "best_store": "MegaFarma",
-      "best_store_slug": "megafarma",
-      "best_url": "https://megafarma.pt/pt-pt/product/aveeno-dermexa-creme-emoliente-200ml-gel-banho-300ml"
     },
     {
       "ean": "8431567752002",
@@ -155,6 +145,16 @@
       "best_store": "byFarma",
       "best_store_slug": "byfarma",
       "best_url": "https://byfarma.pt/products/coffret-xmas-la-roche-posay-hyalu-b5-suractive-serum"
+    },
+    {
+      "ean": "8431567752088",
+      "name": "La Roche-Posay Retinol B3 Coffret Cuidado Anti-Idade Sérum + Creme + Protetor Solar",
+      "brand": "La Roche-Posay",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a8747b3a879d_la-roche-posay-retinol-b3-coff-1_1.jpg",
+      "best_price": 35.02,
+      "best_store": "byFarma",
+      "best_store_slug": "byfarma",
+      "best_url": "https://byfarma.pt/products/coffret-xmas-la-roche-posay-retinol-b3-serum"
     }
   ],
   "em_alta": [
@@ -188,20 +188,6 @@
       "verified_live": true
     },
     {
-      "ean": "3600531384159",
-      "name": "Maybelline New York Fit Me Matte & Refine Mattifying Powder Shade 105 Natural Ivory Very Fair Skin. -",
-      "brand": "Maybelline",
-      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dw24a93639/images/hi-res/002987891.jpg?sw=250&amp;sh=250&amp;sm=fit&amp;bgcolor=FFFFFF",
-      "best_price": 4.74,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/maybelline-new-york-fit-mer-po-matte-poreless-110277.html#variant-0MR14963",
-      "previous_price": 6.79,
-      "discount_pct": 30,
-      "dropped_day": 20790,
-      "verified_live": true
-    },
-    {
       "ean": "8470001663450",
       "name": "Nestlé Resource Aqua + Laranja Copo 4x - Sem Fibra | Isento de Lactose e Glúten",
       "brand": "Resource",
@@ -213,6 +199,20 @@
       "previous_price": 4.59,
       "discount_pct": 30,
       "dropped_day": 20788,
+      "verified_live": true
+    },
+    {
+      "ean": "3661434010569",
+      "name": "Uriage Bariéderm-Cica Creme de Mãos + Bariéderm Cica Lábios",
+      "brand": "Uriage",
+      "image_url": "https://assets.atida.com/transform/aa2abdac-54cd-482f-a379-ee2575b4202e/Uriage-Bariederm-Cica-Crema-Manos-50-ml-Cica-Labios-15-ml",
+      "best_price": 6.23,
+      "best_store": "A Sua Farmácia Online",
+      "best_store_slug": "asuafarmaciaonline",
+      "best_url": "https://www.asuafarmaciaonline.pt/uriage-bariederm-creme-maos-50ml.html",
+      "previous_price": 8.9,
+      "discount_pct": 30,
+      "dropped_day": 20796,
       "verified_live": true
     },
     {
@@ -250,11 +250,11 @@
     },
     {
       "name": "Avène",
-      "products": 835
+      "products": 833
     },
     {
       "name": "Isdin",
-      "products": 825
+      "products": 824
     },
     {
       "name": "Nivea",
@@ -262,7 +262,7 @@
     },
     {
       "name": "La Roche-Posay",
-      "products": 789
+      "products": 790
     }
   ],
   "telegram_alerts": [
@@ -296,7 +296,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 72013,
+    "products": 71621,
     "avg_savings_pct": 29
   },
   "shard_version": "",
