@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:26:28.510Z",
+  "generated_at": "2026-12-10T21:12:52.303Z",
   "source": "google-suggest-pt",
   "products": [
     {
@@ -19,7 +19,7 @@
       "name": "Sérum Con Ácido Hialurónico",
       "brand": "CeraVe",
       "image_url": "https://www.druni.pt/media/catalog/product/5/8/5801651.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 13.9,
+      "best_price": 14.1,
       "best_store": "WOWFARMA",
       "best_store_slug": "wowfarma",
       "best_url": "https://www.wowfarma.pt/cerave-serum-hidratante-acido-hialuronico-30ml.html",
@@ -35,8 +35,8 @@
       "best_store": "Farmácia Barreiros",
       "best_store_slug": "barreiros",
       "best_url": "https://www.farmaciabarreiros.com/beleza/rosto/hidratacao-rosto/papillon-creme-de-rosto-vitamina-c-50-ml",
-      "search_term": "vitamina c rosto melhores",
-      "pop_score": 40
+      "search_term": "vitamina c rosto para que serve",
+      "pop_score": 41
     },
     {
       "ean": "3372290001805",
@@ -60,7 +60,7 @@
       "best_store_slug": "atida",
       "best_url": "https://www.atida.com/pt-pt/bioderma-atoderm-creme-de-maos-50ml",
       "search_term": "creme de maos loccitane",
-      "pop_score": 36
+      "pop_score": 37
     },
     {
       "ean": "3282770098938",
@@ -79,10 +79,10 @@
       "name": "Apivita Express Beauty Máscara Facial de Limpeza Profunda com Argila Verde 2x",
       "brand": "Apivita",
       "image_url": "https://assets.atida.com/transform/409c59de-e1be-40e8-9201-1724cf83efd9/Apivita-Express-Beauty-Mascarilla-Facial-Limpieza-Profunda-con-Arcilla-Verde-2x8-ml",
-      "best_price": 2.32,
-      "best_store": "Perfume's Club",
-      "best_store_slug": "perfumesclub",
-      "best_url": "https://www.perfumesclub.pt/pt/apivita/express-beauty-mascarilla-de-limpieza-profunda-con-arcilla-verde/p_72193/",
+      "best_price": 2.42,
+      "best_store": "Farmácia.pt",
+      "best_store_slug": "farmaciapt",
+      "best_url": "https://farmacia.pt/apivita-express-beauty-mascara-limpeza-profunda-argila-verde-2x8ml",
       "search_term": "mascara facial coreana",
       "pop_score": 29
     },
