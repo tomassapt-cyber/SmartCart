@@ -3,8 +3,8 @@
   "store_slug": "bairro-saude",
   "store_name": "Bairro da Saúde",
   "store_url": "https://bairrodasaude.pt",
-  "verified_at": "2026-12-11T19:08:15.143Z",
-  "method": "playwright-headless (refresh 2026-12-11)",
+  "verified_at": "2026-12-12T17:50:18.996Z",
+  "method": "playwright-headless (refresh 2026-12-12)",
   "stats": {
     "total": 17,
     "verified": 7,

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T21:53:47.923Z",
-  "seed_total_products": 106706,
+  "generated_at": "2026-12-12T17:52:42.561Z",
+  "seed_total_products": 106809,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -17,10 +17,10 @@
       "name": "Sérum Con Ácido Hialurónico",
       "brand": "CeraVe",
       "image_url": "https://www.druni.pt/media/catalog/product/5/8/5801651.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 13.88,
-      "best_store": "Love My Pharma",
-      "best_store_slug": "lovemypharma",
-      "best_url": "https://lovemypharma.com/products/serum-acido-hialuronico"
+      "best_price": 14.1,
+      "best_store": "WOWFARMA",
+      "best_store_slug": "wowfarma",
+      "best_url": "https://www.wowfarma.pt/cerave-serum-hidratante-acido-hialuronico-30ml.html"
     },
     {
       "ean": "7427244506335",
@@ -173,34 +173,6 @@
       "verified_live": true
     },
     {
-      "ean": "8470001663450",
-      "name": "Nestlé Resource Aqua + Laranja Copo 4x - Sem Fibra | Isento de Lactose e Glúten",
-      "brand": "Resource",
-      "image_url": "https://cdn.shopify.com/s/files/1/0779/4429/1677/files/7387894Laranja.png?v=1750173132",
-      "best_price": 3.21,
-      "best_store": "Farmácia da Liga",
-      "best_store_slug": "farmaciadaliga",
-      "best_url": "https://www.farmaciadaliga.pt/resource-ag-gelif-laranja-125gx4.html",
-      "previous_price": 4.59,
-      "discount_pct": 30,
-      "dropped_day": 20788,
-      "verified_live": true
-    },
-    {
-      "ean": "3661434010569",
-      "name": "Uriage Bariéderm-Cica Creme de Mãos + Bariéderm Cica Lábios",
-      "brand": "Uriage",
-      "image_url": "https://assets.atida.com/transform/aa2abdac-54cd-482f-a379-ee2575b4202e/Uriage-Bariederm-Cica-Crema-Manos-50-ml-Cica-Labios-15-ml",
-      "best_price": 6.23,
-      "best_store": "A Sua Farmácia Online",
-      "best_store_slug": "asuafarmaciaonline",
-      "best_url": "https://www.asuafarmaciaonline.pt/uriage-bariederm-creme-maos-50ml.html",
-      "previous_price": 8.9,
-      "discount_pct": 30,
-      "dropped_day": 20796,
-      "verified_live": true
-    },
-    {
       "ean": "3662361005000",
       "name": "Set Retinol Ampoule A + Regalo",
       "brand": "LABORATOIRES SVR",
@@ -229,6 +201,36 @@
       "discount_pct": 30,
       "dropped_day": 20789,
       "verified_live": true
+    },
+    {
+      "ean": "3337875598774",
+      "name": "Cerave Floaming Gel Espuma de Limpeza",
+      "brand": "CeraVe",
+      "image_url": "https://assets.farmacia365.pt/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cbackground%3Dwhite%2Cfit%3Dpad,format=webp/https://assets.farmacia365.pt/images/originals/cerave-cleanser-espuma-limpeza-1l-2jbmd.webp",
+      "best_price": 11.8,
+      "best_store": "Farmácia 365",
+      "best_store_slug": "farmacia365",
+      "best_url": "https://www.farmacia365.pt/cerave-cleanser-espuma-limpeza-facial-473ml",
+      "volume_ml": 473,
+      "previous_price": 16.85,
+      "discount_pct": 30,
+      "dropped_day": 20789,
+      "verified_live": true
+    },
+    {
+      "ean": "7897042012473",
+      "name": "Crespo Divino",
+      "brand": "Skala",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/3/1308735.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "best_price": 4.19,
+      "best_store": "Ilha dos Cosméticos",
+      "best_store_slug": "ilhadoscosmeticos",
+      "best_url": "https://ilhadoscosmeticos.pt/products/skala-expert-divino-potao-creme-2-em-1-e-co-wash-1kg",
+      "volume_ml": 1,
+      "previous_price": 5.95,
+      "discount_pct": 30,
+      "dropped_day": 20793,
+      "verified_live": true
     }
   ],
   "top_brands": [
@@ -250,11 +252,11 @@
     },
     {
       "name": "Avène",
-      "products": 835
+      "products": 834
     },
     {
       "name": "Isdin",
-      "products": 827
+      "products": 825
     },
     {
       "name": "Nivea",
@@ -262,7 +264,7 @@
     },
     {
       "name": "La Roche-Posay",
-      "products": 790
+      "products": 793
     }
   ],
   "telegram_alerts": [
@@ -296,7 +298,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 71867,
+    "products": 72035,
     "avg_savings_pct": 29
   },
   "shard_version": "",
