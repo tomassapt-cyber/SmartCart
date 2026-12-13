@@ -1,6 +1,6 @@
 {
  "_comment": "Gerado por scripts/aliases-cnp.js — fichas do mesmo produto com códigos de barras diferentes, ligadas pelo mesmo CNP nas farmácias e confirmadas pela marca, tamanho, nome e versão. Aplicado na publicação por scripts/dedup-ean-variants.js, depois dos aliases manuais e dos sintéticos, que mandam. Não editar à mão: corrigir as regras ou acrescentar um par manual.",
- "_gerado": "2026-12-06",
+ "_gerado": "2026-12-13",
  "0083078005726": {
   "aliases": [
    "083078005726"
@@ -23,14 +23,6 @@
   ],
   "reason": [
    "CNP 6823807 · Skinceuticals C E Ferulic Sérum Antioxidante 30ml (12) ⇄ SkinCeuticals Prevent CE Ferulic Sérum Antioxidante 30ml (15)"
-  ]
- },
- "072239314876": {
-  "aliases": [
-   "0072239314876"
-  ],
-  "reason": [
-   "CNP 6332445 · Dr Brown's Cheers 360 Copo Sem Bocal 300ml Azul 9m+ (2) ⇄ Dr Browns Cheers 360º Copo Sem Bocal - 300ml (Azul) 9meses+ (4)"
   ]
  },
  "1220000230002": {
@@ -163,12 +155,10 @@
  },
  "3282770106282": {
   "aliases": [
-   "3282770145373",
-   "3282779028387"
+   "3282770145373"
   ],
   "reason": [
-   "CNP 6559278 · Klorane Aveia BIO Champô Extras suave cabelo normal 400ml (20) ⇄ KLORANE CAPILAR CHAMPÔ LEITE DE AVEIA 400 ml (21)",
-   "CNP 6559278 · Klorane Champô Leite de Aveia 400ml (7) ⇄ KLORANE CAPILAR CHAMPÔ LEITE DE AVEIA 400 ml (21)"
+   "CNP 6559278 · Klorane Aveia BIO Champô Extras suave cabelo normal 400ml (20) ⇄ KLORANE CAPILAR CHAMPÔ LEITE DE AVEIA 400 ml (21)"
   ]
  },
  "3282770108453": {
@@ -187,12 +177,12 @@
    "CNP 7471904 · René Furterer Triphasic Champô Estimulante Antiqueda Modelo Económico 250ml (10) ⇄ Rene Furterer Triphasic Champô Estimulante 250mL Edição Limitada (10)"
   ]
  },
- "3282770109610": {
+ "3282770113358": {
   "aliases": [
-   "3282770390032"
+   "3282770143799"
   ],
   "reason": [
-   "CNP 6980128 · Ducray Kelual Elution Shampoo Anti-Caspa Uso Diário 400ml (14) ⇄ Ducray Elution Champô Anticaspa Uso Diário 400ml (14)"
+   "CNP 7519348 · Klorane Creme de Banho Nutritivo com Cupuaçu Orgânico Flor de Frangipani 200 ml (2) ⇄ KLORANE CREME DUCHE FLOR FRANGIPANI 200 ml (6)"
   ]
  },
  "3282770140453": {
@@ -229,12 +219,28 @@
    "CNP 6463885 · Klorane Capilar Sérum Quininina E Edelvaisse Bio 100ml (4) ⇄ Klorane Capilar Sérum com Quinina &amp; Edelvaisse Bio 100ml (7)"
   ]
  },
+ "3282770143423": {
+  "aliases": [
+   "3282770394856"
+  ],
+  "reason": [
+   "CNP 6056739 · A-DERMA Exomega Control Óleo Lavante Emoliente Anti-Comichão Pack de 2 x 500 ml (5) ⇄ A-Derma Exomega Control Óleo Duche Emoliente 2x500ml (9)"
+  ]
+ },
  "3282770143737": {
   "aliases": [
    "3282770110210"
   ],
   "reason": [
    "CNP 7478107 · A-derma Exomega Control Gel Lavagem 200ml (3) ⇄ A-Derma Exomega Control Gel Moussant Emoliente  -  200ml (16)"
+  ]
+ },
+ "3282770144291": {
+  "aliases": [
+   "3282770014105"
+  ],
+  "reason": [
+   "CNP 6471128 · A-Derma Dermalib+ Creme Cica Reparador 50mL (2) ⇄ A-Derma Dermalibour+ CICA Creme Reparador Purificante pele irritada 50ml (32)"
   ]
  },
  "3282770144659": {
@@ -306,7 +312,7 @@
    "3282770108224"
   ],
   "reason": [
-   "CNP 6849745 · Rene Furterer Curbicia Champô Normalizante Leveza 150ml (9) ⇄ Curbicia Champú Normalizante (28)"
+   "CNP 6849745 · Rene Furterer Curbicia Champô Normalizante Leveza 150ml (9) ⇄ Curbicia Champú Normalizante (29)"
   ]
  },
  "3282770149524": {
@@ -354,7 +360,7 @@
    "3282770400717"
   ],
   "reason": [
-   "CNP 7134254 · Avène Hyaluron Activ B3 Creme Regeneração Celular Eco-Recarga 50 ml (18) ⇄ Avène Hyaluron Activ B3 Creme Refill 50mL (34)"
+   "CNP 7134254 · Avène Hyaluron Activ B3 Creme Regeneração Celular Eco-Recarga 50 ml (19) ⇄ Avène Hyaluron Activ B3 Creme Refill 50mL (34)"
   ]
  },
  "3282770153231": {
@@ -387,6 +393,14 @@
   ],
   "reason": [
    "CNP 6980151 · DUCRAY  DEXYANE CREME EMOLIENTE ANTIPRURIDO 200 ml (6) ⇄ Ducray Dexyane Creme Emoliente (10)"
+  ]
+ },
+ "3282770206739": {
+  "aliases": [
+   "3282770111545"
+  ],
+  "reason": [
+   "CNP 6599373 · Klorane Petit Junior Champô Desembaraçador Pêssego 500ml (15) ⇄ Klorane Petit Junior Champô Desembaraçador 500 ml (19)"
   ]
  },
  "3282770207446": {
@@ -429,6 +443,14 @@
   ],
   "reason": [
    "CNP 6915728 · Avene Corpo XeraCalm A.D Óleo Limpeza Relipidante - 400 ml (8) ⇄ Avène XeraCalm AD Óleo de Limpeza Relipidador 400 ml (15)"
+  ]
+ },
+ "3282770390032": {
+  "aliases": [
+   "3282770109610"
+  ],
+  "reason": [
+   "CNP 6980128 · Ducray Elution Champô Anticaspa Uso Diário 400ml (14) ⇄ Ducray Kelual Elution Shampoo Anti-Caspa Uso Diário 400ml (15)"
   ]
  },
  "3282770390315": {
@@ -593,6 +615,14 @@
   ],
   "reason": [
    "CNP 6363481 · Vichy Dercos Densi-Solutions Bálsamo Densificador Restaurador 200ml (5) ⇄ Dercos Densi-Solutions Bálsamo Redensificante 200ml (23)"
+  ]
+ },
+ "3337875806923": {
+  "aliases": [
+   "2009899451571"
+  ],
+  "reason": [
+   "CNP 7127316 · ROCHE POSAY HYALU B5 SERUM OLHOS 15ML (7) ⇄ Sérum Ojos (46)"
   ]
  },
  "3372290000259": {
@@ -964,7 +994,7 @@
   ],
   "reason": [
    "CNP 6908772 · Loção Hidratante After Sun Soothing & Cooling (7) ⇄ Piz Buin Aft Sun Loção Suav Refres 200ml (24)",
-   "CNP 6908772 · Piz Buin After Sun Loção Suavizante e Refrescante 200ml (4) ⇄ Piz Buin Aft Sun Loção Suav Refres 200ml (24)"
+   "CNP 6908772 · Piz Buin After Sun Loção Suavizante e Refrescante 200ml (5) ⇄ Piz Buin Aft Sun Loção Suav Refres 200ml (24)"
   ]
  },
  "3574661499345": {
@@ -981,6 +1011,14 @@
   ],
   "reason": [
    "CNP 7477232 · Daily Moisturising Gel de Banho Iogurte Damasco e Mel  (3) ⇄ Aveeno Daily Moisturising Gel de Banho Hidratante de Iogurte Damasco e Mel 300ml (17)"
+  ]
+ },
+ "3574661501130": {
+  "aliases": [
+   "3574661394619"
+  ],
+  "reason": [
+   "CNP 6976423 · Creme Aveeno Daily Óleo Cremoso 300ml (2) ⇄ Aveeno Daily Moisturising Óleo Cremoso 300ml (22)"
   ]
  },
  "3574661540894": {
@@ -1348,7 +1386,7 @@
    "4005800036804"
   ],
   "reason": [
-   "CNP 6620609 · EUCERIN DERMOCAPILLAIRE SHAMPOO CALMANTE PH 5pH 250ML (5) ⇄ Eucerin Dermo Capillaire Champô Apaziguante 5% Ureia 250ml (20)"
+   "CNP 6620609 · EUCERIN DERMOCAPILLAIRE SHAMPOO CALMANTE PH 5pH 250ML (4) ⇄ Eucerin Dermo Capillaire Champô Apaziguante 5% Ureia 250ml (20)"
   ]
  },
  "4005800126529": {
@@ -1404,7 +1442,7 @@
    "4005800036767"
   ],
   "reason": [
-   "CNP 6900191 · Eucerin Dermo Capillaire Champô Suave Ph5 250 ml (3) ⇄ Eucerin Dermocapillaire Champô Suave Ph5 250ml (18)"
+   "CNP 6900191 · Eucerin Dermo Capillaire Champô Suave Ph5 250 ml (3) ⇄ Eucerin Dermocapillaire Champô Suave Ph5 250ml (19)"
   ]
  },
  "4005800373589": {
@@ -1827,14 +1865,6 @@
    "CNP 7061580 · Rilastil Aqua Intense 72h Gel-Creme Hidratante Intensivo 40ml (3) ⇄ Rilastil Aqua Intense 72H Gel-Creme Hidratante 40 ml (20)"
   ]
  },
- "818625024789": {
-  "aliases": [
-   "818625026790"
-  ],
-  "reason": [
-   "CNP 7524249 · Medik8 R-Retinoate Day & Night Olhos (2) ⇄ Medik8 r-Retinoate Sérum De Olhos Dia & Noite 15ml (5)"
-  ]
- },
  "8428749818908": {
   "aliases": [
    "8428749625100"
@@ -1864,7 +1894,7 @@
    "8428749989905"
   ],
   "reason": [
-   "CNP 7063099 · Sensilis Upgrade Makeup Creme Efeito Lifting 01 Bege 30 ml (3) ⇄ Sensilis Upgrade [Make-Up] Creme Efeito Lifting 01 Beige 30ml (10)"
+   "CNP 7063099 · Sensilis Upgrade Makeup Creme Efeito Lifting 01 Bege 30 ml (5) ⇄ Sensilis Upgrade [Make-Up] Creme Efeito Lifting 01 Beige 30ml (10)"
   ]
  },
  "8428749844402": {
@@ -1936,7 +1966,7 @@
    "8429420160767"
   ],
   "reason": [
-   "CNP 6951111 · Isdin Fotoultra100 Active Unify SPF50+ 50ml (4) ⇄ ISDIN Fotoultra 100 Active Unify Fluído FPS50+ 50ml (30)"
+   "CNP 6951111 · Isdin Fotoultra100 Active Unify SPF50+ 50ml (4) ⇄ ISDIN Fotoultra 100 Active Unify Fluído FPS50+ 50ml (31)"
   ]
  },
  "8429420162389": {

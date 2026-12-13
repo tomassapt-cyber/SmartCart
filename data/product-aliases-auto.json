@@ -8,7 +8,7 @@
   ]
  },
  "_comment": "Gerado por scripts/aliases-sinteticos.js — fichas sem EAN (código de loja) que são o mesmo produto que uma ficha com EAN. Aplicado na publicação por scripts/dedup-ean-variants.js, depois dos aliases manuais (data/product-aliases.json), que mandam. Não editar à mão: corrigir as regras ou acrescentar um par manual.",
- "_gerado": "2026-12-06",
+ "_gerado": "2026-12-13",
  "0020714382742": {
   "aliases": [
    "sweetcare-clinique-men-age-defense-contorno-olhos-"
@@ -2133,20 +2133,10 @@
  },
  "3504105033897": {
   "aliases": [
-   "sweetcare-mustela-maternidade-creme-prevencao-estr",
    "wells-7038674"
   ],
   "reason": [
-   "Maternidade Creme Prevenção de Estrias sem Perfume  ⇄ Mustela Maternidade Creme Estrias Sem Perfume - 150ml (0.83)",
    "Creme Anti-Estrias Sem Perfume ⇄ Mustela Maternidade Creme Estrias Sem Perfume - 150ml (0.80)"
-  ]
- },
- "3504105035518": {
-  "aliases": [
-   "bemecare-mustela-bebe-pn-lt-hydra-corp-500ml"
-  ],
-  "reason": [
-   "Mustela Bebe Pn Leite Hydra Corpo 500ml ⇄ Hydra Bebé Body Lotion (0.80)"
   ]
  },
  "3504105035631": {
@@ -2495,6 +2485,14 @@
   ],
   "reason": [
    "Neutrogena Hydro Boost Contorno de Olhos 15ml ⇄ Neutrogena Hydro Boost Anti-Rugas para o Contorno dos Olhos 15 ml (0.75)"
+  ]
+ },
+ "3574661391380": {
+  "aliases": [
+   "farmaciapt-neutrogena-hydro-boost-locao-gel-corporal-hidratan"
+  ],
+  "reason": [
+   "Neutrogena Hydro Boost Loção-Gel Corporal Hidratante ⇄ Neutrogena Hydro Boost Loção Corporal Hidratante em Gel 400ml (1.00)"
   ]
  },
  "3574661450704": {
@@ -2963,14 +2961,6 @@
   "reason": [
    "SkinActive Vitamina C Crema Sérum ⇄ Vitamina C Crema Sérum (0.75)",
    "Skin Active Sérum Creme Vitamina C ⇄ Vitamina C Crema Sérum (1.00)"
-  ]
- },
- "3600542488075": {
-  "aliases": [
-   "sweetcare-garnier-pure-active-gel-limpeza-hidratan"
-  ],
-  "reason": [
-   "Pure Active Gel de Limpeza Hidratante ⇄ Gel Limpiador Hidratante (1.00)"
   ]
  },
  "3600542512183": {
@@ -6933,6 +6923,14 @@
    "Reti Age Serum Anti-aging 3 Retinol ⇄ Reti Age Antiaging Serum (0.80)"
   ]
  },
+ "8429979426345": {
+  "aliases": [
+   "sweetcare-sesderma-angioses-creme-contorno-olhos-o"
+  ],
+  "reason": [
+   "Factor G Renew Creme Óvalo do Rosto e Pescoço ⇄ Sesderma Factor G Renew Creme Contorno Rosto e Pescoço 50ml (0.71)"
+  ]
+ },
  "8429979433732": {
   "aliases": [
    "bairro-saude-sesderma-sensyses-cleanser-hyaluronic-desmaquilhan"
@@ -6941,12 +6939,12 @@
    "Sesderma Sensyses Cleanser Hyaluronic Desmaquilhante 200ml ⇄ Sesderma Sensyses Limpador Hialurônico Limpador 200 ml (1.00)"
   ]
  },
- "8429979439093": {
+ "8429979439208": {
   "aliases": [
-   "sweetcare-sesderma-c-vit-radiance-leite-corporal-l"
+   "sweetcare-sesderma-sespanthenol-gel-creme-pele-sen"
   ],
   "reason": [
-   "C-Vit Radiance Leite Corporal Luminoso  ⇄ Sesderma C-vit Radiance Leite Corporal 250 ml (0.80)"
+   "Sespanthenol Gel-Creme ⇄ Sesderma Sespanthenol Gel Creme Regenerador 100ml (0.75)"
   ]
  },
  "8429979439482": {
@@ -6957,14 +6955,6 @@
   "reason": [
    "Daeses Creme-Gel Refirmante Facial ⇄ Sesderma Daeses Gel Creme Reafirmante Facial 50 ml (1.00)",
    "Daeses Firming Facial Gel Cream ⇄ Sesderma Daeses Gel Creme Reafirmante Facial 50 ml (1.00)"
-  ]
- },
- "8429979445315": {
-  "aliases": [
-   "sweetcare-sesderma-azelac-ru-creme-maos-anti-manch"
-  ],
-  "reason": [
-   "Azelac Creme de mãos Ru Anti-manchas ⇄ Sesderma Azelac Ru Creme de Mãos 50 ml (0.80)"
   ]
  },
  "8429979446176": {
@@ -6981,14 +6971,6 @@
   ],
   "reason": [
    "Daeses Serum Lifting Efeito Imediato Ampolas ⇄ Sesderma Daeses Sérum em Ampolas Efeito Lifting Imediato 10x1.5ml (0.86)"
-  ]
- },
- "8429979446954": {
-  "aliases": [
-   "sweetcare-sesderma-samay-creme-anti-envelhecimento"
-  ],
-  "reason": [
-   "Samay Creme Anti-Envelhecimento para Pele Sensivel  ⇄ Sesderma Samay Creme Antienvelhecimento 50 ml (0.75)"
   ]
  },
  "8429979457981": {
@@ -7013,14 +6995,6 @@
   ],
   "reason": [
    "Sesderma C-Vit 5 Liposomal Sérum Luminosidade 30ml ⇄ C-Vit Liposomal Serum (0.75)"
-  ]
- },
- "8429979479457": {
-  "aliases": [
-   "sweetcare-sesderma-retisil-contorno-olhos-labios-p"
-  ],
-  "reason": [
-   "Retisil Creme para olhos e lábios ⇄ Sesderma Retisil Contorno de Olhos e Lábios 30 ml (0.75)"
   ]
  },
  "8429979480477": {
@@ -7271,6 +7245,14 @@
   ],
   "reason": [
    "Máscara Purificante Salicylic Purifying Mask ⇄ Salicylic Purifying Mask (1.00)"
+  ]
+ },
+ "8436616952259": {
+  "aliases": [
+   "wells-8908134"
+  ],
+  "reason": [
+   "Bloom Orchid Face Cream ⇄ Freshly Bloom Orchid Creme Facial 50ml (1.00)"
   ]
  },
  "8436616952327": {
@@ -7941,12 +7923,28 @@
    "Medicube PDRN Pink Collagen Capsule Creme Refirmante e Uniformizador 55g ⇄ medicube PDRN Pink Collagen Capsule Cream (0.71)"
   ]
  },
+ "8800289461842": {
+  "aliases": [
+   "farmaciagaiajardim-1265934"
+  ],
+  "reason": [
+   "Medicube Zero Pore Clearing Capsule Cleansing Foam 120 g – Espuma de Limpeza para Poros ⇄ medicube Zero Pore Clearing Capsule Cleansing Foam (0.71)"
+  ]
+ },
  "8800289461927": {
   "aliases": [
    "sweetcare-medicube-pdrn-pink-tone-up-creme-solar-s"
   ],
   "reason": [
    "PDRN PInk Tone Up Creme Solar ⇄ medicube PDRN Pink Tone Up Sun Cream (1.00)"
+  ]
+ },
+ "8800289474897": {
+  "aliases": [
+   "farmaciagaiajardim-1266023"
+  ],
+  "reason": [
+   "Medicube PDRN Pink Cica Soothing Toner 250 ml – Tónico Calmante e Hidratante ⇄ Medicube PDRN Pink Cica Soothing Toner Tónico Calmante e Iluminador 250ml (0.71)"
   ]
  },
  "8800289474996": {
@@ -8151,10 +8149,12 @@
  },
  "8809447255620": {
   "aliases": [
-   "sweetcare-dr-althea-pore-refresh-grinding-balsamo-"
+   "sweetcare-dr-althea-pore-refresh-grinding-balsamo-",
+   "farmaciagaiajardim-1265512"
   ],
   "reason": [
-   "Pore Refresh Grinding Bálsamo de Limpeza ⇄ Dr. Althea Pore Refresh Grinding Cleansing Balm Bálsamo de Limpeza Purificante 50ml (0.71)"
+   "Pore Refresh Grinding Bálsamo de Limpeza ⇄ Dr. Althea Pore Refresh Grinding Cleansing Balm Bálsamo de Limpeza Purificante 50ml (0.71)",
+   "Dr. Althea Pore Refresh Grinding Cleansing Balm 50 ml – Bálsamo de Limpeza para Poros ⇄ Dr. Althea Pore Refresh Grinding Cleansing Balm Bálsamo de Limpeza Purificante 50ml (0.75)"
   ]
  },
  "8809448638408": {
@@ -8325,6 +8325,14 @@
    "Blue Oasis Aloé Sérum Hidratante ⇄ Por Wishtrend Blue Oasis Aloe Hydrating Serum 30 ml (0.83)"
   ]
  },
+ "8809576261486": {
+  "aliases": [
+   "farmaciagaiajardim-1265843"
+  ],
+  "reason": [
+   "SKIN1004 Madagascar Centella Hyalu-Cica First Ampoule 100 ml – Sérum Hidratante de Primeiro Passo ⇄ SKIN1004 Madagascar Centella Hyalu-Cica First Ampola Hidratante 100ml (0.70)"
+  ]
+ },
  "8809576261660": {
   "aliases": [
    "sweetcare-skin1004-madagascar-centella-tea-trica-t"
@@ -8435,6 +8443,22 @@
   ],
   "reason": [
    "Serum PDRN Hyaluronic Acid ⇄ Anua - PDRN Hyaluronic Acid Capsule 100 Serum, 30ml (0.80)"
+  ]
+ },
+ "8809640737190": {
+  "aliases": [
+   "farmaciagaiajardim-1265694"
+  ],
+  "reason": [
+   "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum 30 ml – Sérum Calmante para Pele com Vermelhidão ⇄ Anua Azelaic Acid 10 Hyaluron Sérum Calmante para Vermelhidão 30 ml (0.86)"
+  ]
+ },
+ "8809640738999": {
+  "aliases": [
+   "farmaciagaiajardim-1265702"
+  ],
+  "reason": [
+   "Anua Rice 70 Intensive Moisturizing Milk 150 ml – Leite Hidratante para Pele Seca ⇄ Anua Rice 70% Leite Hidratante Intensivo 150ml (0.80)"
   ]
  },
  "8809643523479": {
@@ -8725,12 +8749,28 @@
    "Collagen EGF Peptide Protetor Solar Facial ⇄ Collagen EGF Peptide Sunscreen · APLB (0.80)"
   ]
  },
+ "8809913830085": {
+  "aliases": [
+   "farmaciagaiajardim-1265926"
+  ],
+  "reason": [
+   "SKIN1004 Madagascar Centella Poremizing Quick Clay Stick Mask 27 g – Máscara de Argila em Stick para Poros ⇄ SKIN1004 Madagascar Centella Poremizing Quick Clay Stick Mask (0.78)"
+  ]
+ },
  "8809913830337": {
   "aliases": [
    "sweetcare-skin1004-madagascar-centella-tea-trica-c"
   ],
   "reason": [
    "Madagascar Centella Tea-Trica Creme Borbulhas ⇄ SKIN1004 Madagascar Centella Tea-Trica Spot Cream (0.71)"
+  ]
+ },
+ "8809913834076": {
+  "aliases": [
+   "farmaciagaiajardim-1265868"
+  ],
+  "reason": [
+   "SKIN1004 Madagascar Centella Hyalu-Cica Moisture Cream 75 ml – Creme Gel Hidratante ⇄ Madagascar Centella Hyalu-Cica Creme Hidratante (0.86)"
   ]
  },
  "8809928134321": {
@@ -8763,6 +8803,14 @@
   ],
   "reason": [
    "Glow Replenishing Rice Milk Tónico ⇄ Glow Replenishing Rice Milk (0.80)"
+  ]
+ },
+ "8809968130918": {
+  "aliases": [
+   "farmaciagaiajardim-1265793"
+  ],
+  "reason": [
+   "Beauty of Joseon Calming Serum Green Tea + Panthenol 30 ml – Sérum Calmante para Pele Sensível ⇄ Beauty of Joseon Calming Serum Green Tea + Panthenol (0.83)"
   ]
  },
  "8809971482318": {
