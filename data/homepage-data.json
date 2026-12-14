@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:45:21.882Z",
-  "seed_total_products": 106847,
+  "generated_at": "2026-12-14T22:16:41.397Z",
+  "seed_total_products": 106859,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -111,10 +111,10 @@
       "name": "Neutrogena Pack Creme Mãos Concentrado + Stick Labial",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/9/6932178.jpg",
-      "best_price": 4.35,
-      "best_store": "MegaFarma",
-      "best_store_slug": "megafarma",
-      "best_url": "https://megafarma.pt/pt-pt/product/neutrogena-creme-concentrado-para-maos-stick-labial"
+      "best_price": 4.63,
+      "best_store": "Unifarma",
+      "best_store_slug": "unifarma",
+      "best_url": "https://www.unifarma.pt/products/neutrogena-formula-norueguesa-creme-de-maos-concentrado-hidratacao-intensa-50ml"
     },
     {
       "ean": "3574661874951",
@@ -217,17 +217,18 @@
       "verified_live": true
     },
     {
-      "ean": "3600542453165",
-      "name": "Vitamina C Sérum Anti-Manchas",
-      "brand": "Garnier",
-      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1459513.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 10.39,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/garnier-skin-active-vitamina-c-serum-iluminador-17740.html",
-      "previous_price": 13.95,
-      "discount_pct": 26,
-      "dropped_day": 20792,
+      "ean": "3661434009907",
+      "name": "Uriage Hyséac 3-Regul+ + Gel de Limpeza",
+      "brand": "Uriage",
+      "image_url": "https://assets.atida.com/transform/25965aff-c68b-4e92-8499-f7aeaf42496a/Uriage-Hyseac-3-Regul-40-ml-Gel-Limpiador-50-ml",
+      "best_price": 12.47,
+      "best_store": "Farmácia da Liga",
+      "best_store_slug": "farmaciadaliga",
+      "best_url": "https://www.farmaciadaliga.pt/uriage-hyseac-3-regul-40-ml-oferta-gel-limpeza-50-ml.html",
+      "volume_ml": 50,
+      "previous_price": 17.6,
+      "discount_pct": 28,
+      "dropped_day": 20791,
       "verified_live": true
     }
   ],
@@ -250,11 +251,11 @@
     },
     {
       "name": "Avène",
-      "products": 834
+      "products": 836
     },
     {
       "name": "Isdin",
-      "products": 824
+      "products": 825
     },
     {
       "name": "Nivea",
