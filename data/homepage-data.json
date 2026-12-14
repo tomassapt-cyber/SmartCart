@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13T19:51:27.262Z",
-  "seed_total_products": 106853,
+  "generated_at": "2026-12-14T18:45:21.882Z",
+  "seed_total_products": 106847,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
       "name": "ISDIN Fotoprotector Pediatrics Fusion Water Magic SPF50 - Protetor solar facial ultraligeiro, para crianças",
       "brand": "Isdin",
       "image_url": "https://assets.farmacia365.pt/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cbackground%3Dwhite%2Cfit%3Dpad,format=webp/https://assets.farmacia365.pt/images/originals/6388660.webp",
-      "best_price": 18.1,
-      "best_store": "My Cosmetics",
-      "best_store_slug": "mycosmetics",
-      "best_url": "https://www.mycosmetics.pt/products/isdin-fotoprot-ped-f-water-spf50-50ml"
+      "best_price": 20.14,
+      "best_store": "Farmácia Cuida",
+      "best_store_slug": "farmaciacuida",
+      "best_url": "https://farmaciacuida.com/products/isdin-fotoprotector-pediatrics-fusion-water-magic-spf50-50ml"
     },
     {
       "ean": "3606000560833",
@@ -159,21 +159,6 @@
   ],
   "em_alta": [
     {
-      "ean": "717334250444",
-      "name": "Plantscription Multi-Powered Youth Serum",
-      "brand": "Origins",
-      "image_url": "https://www.druni.pt/media/catalog/product/6/1/6109.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 52.5,
-      "best_store": "Wells",
-      "best_store_slug": "wells",
-      "best_url": "https://wells.pt/plantscription-multi-powered-youth-serum-7993964.html",
-      "volume_ml": 48,
-      "previous_price": 94.5,
-      "discount_pct": 44,
-      "dropped_day": 20800,
-      "verified_live": true
-    },
-    {
       "ean": "3600523959860",
       "name": "L'Oréal Paris Superliner Perfect Slim 02 Grey Delineador de Olhos com Ponta de Feltro",
       "brand": "L'Oréal Paris",
@@ -185,6 +170,20 @@
       "previous_price": 9.75,
       "discount_pct": 35,
       "dropped_day": 20798,
+      "verified_live": true
+    },
+    {
+      "ean": "3616301783848",
+      "name": "Desodorizante CK-BE Stick",
+      "brand": "Calvin Klein",
+      "image_url": "https://powerbeauty.pt/96059-home_default/ck-be-deo-stick-75-gr.jpg",
+      "best_price": 6.79,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/calvin-klein-desodorizante-ck-be-stick-86313.html",
+      "previous_price": 9.95,
+      "discount_pct": 32,
+      "dropped_day": 20801,
       "verified_live": true
     },
     {
@@ -203,21 +202,6 @@
       "verified_live": true
     },
     {
-      "ean": "3662361005000",
-      "name": "Set Retinol Ampoule A + Regalo",
-      "brand": "LABORATOIRES SVR",
-      "image_url": "https://www.druni.pt/media/catalog/product/5/8/5810149.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 27.68,
-      "best_store": "Farmácia Gaia Jardim",
-      "best_store_slug": "farmaciagaiajardim",
-      "best_url": "https://www.farmaciagaiajardim.com/products/promo-ampoule-a-30ml-oft-blur-15ml",
-      "volume_ml": 15,
-      "previous_price": 39.6,
-      "discount_pct": 30,
-      "dropped_day": 20790,
-      "verified_live": true
-    },
-    {
       "ean": "7897042012473",
       "name": "Crespo Divino",
       "brand": "Skala",
@@ -231,12 +215,26 @@
       "discount_pct": 30,
       "dropped_day": 20793,
       "verified_live": true
+    },
+    {
+      "ean": "3600542453165",
+      "name": "Vitamina C Sérum Anti-Manchas",
+      "brand": "Garnier",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1459513.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "best_price": 10.39,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/garnier-skin-active-vitamina-c-serum-iluminador-17740.html",
+      "previous_price": 13.95,
+      "discount_pct": 26,
+      "dropped_day": 20792,
+      "verified_live": true
     }
   ],
   "top_brands": [
     {
       "name": "Clarins",
-      "products": 910
+      "products": 911
     },
     {
       "name": "Essence",
@@ -252,11 +250,11 @@
     },
     {
       "name": "Avène",
-      "products": 836
+      "products": 834
     },
     {
       "name": "Isdin",
-      "products": 825
+      "products": 824
     },
     {
       "name": "Nivea",
@@ -264,7 +262,7 @@
     },
     {
       "name": "La Roche-Posay",
-      "products": 791
+      "products": 792
     }
   ],
   "telegram_alerts": [
@@ -298,7 +296,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 69830,
+    "products": 69630,
     "avg_savings_pct": 29
   },
   "shard_version": "",
