@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-16T05:05:03.878078+00:00",
-  "completed_at": "2026-12-16T07:00:01.308284+00:00",
+  "scraped_at": "2026-12-16T20:20:57.251698+00:00",
+  "completed_at": "2026-12-16T21:54:08.812995+00:00",
   "source": "https://presencadeluxo.pt/1_pt_0_sitemap.xml",
   "scope": "existing-products-only",
   "in_progress": false,
@@ -3227,19 +3227,6 @@
       "url": "https://presencadeluxo.pt/gel-polish-andreia/8547-verniz-gel-andreia-255-5600462989841.html",
       "status": "ok",
       "image_url": "https://presencadeluxo.pt/108495-thickbox_default/verniz-gel-andreia-255.jpg",
-      "source": "explicit-visible-price-with-VAT-and-product-schema",
-      "additional_shipping_cost": 0.0
-    },
-    {
-      "ean": "5600462990564",
-      "name": "Verniz Gel Andreia 257",
-      "price": 4.9,
-      "net_price": 3.98,
-      "tax_included": true,
-      "in_stock": true,
-      "url": "https://presencadeluxo.pt/gel-polish-andreia/8549-verniz-gel-andreia-257-5600462990564.html",
-      "status": "ok",
-      "image_url": "https://presencadeluxo.pt/108491-thickbox_default/verniz-gel-andreia-257.jpg",
       "source": "explicit-visible-price-with-VAT-and-product-schema",
       "additional_shipping_cost": 0.0
     },
@@ -22698,6 +22685,14 @@
       "existing_name": "AndreiaProfissional Verniz de Gel 256 - 10.5ml",
       "method": "GTIN",
       "reason": "stock/order contradiction"
+    },
+    {
+      "url": "https://presencadeluxo.pt/gel-polish-andreia/8549-verniz-gel-andreia-257-5600462990564.html",
+      "ean": "5600462990564",
+      "canonical": "5600462990564",
+      "existing_name": "AndreiaProfissional Verniz de Gel 257 - 10.5ml",
+      "method": "GTIN",
+      "reason": "ambiguous/missing Product schema"
     },
     {
       "url": "https://presencadeluxo.pt/afro-vida-sem-sal/9662-condicionador-reconstrutor-xxl-1000ml-afro-vida-7897706203759.html",
