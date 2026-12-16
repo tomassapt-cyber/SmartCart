@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T22:50:10.256Z",
-  "seed_total_products": 106893,
+  "generated_at": "2026-12-16T01:01:46.077Z",
+  "seed_total_products": 106903,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -159,21 +159,6 @@
   ],
   "em_alta": [
     {
-      "ean": "717334250444",
-      "name": "Plantscription Multi-Powered Youth Serum",
-      "brand": "Origins",
-      "image_url": "https://www.druni.pt/media/catalog/product/6/1/6109.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 52.5,
-      "best_store": "Wells",
-      "best_store_slug": "wells",
-      "best_url": "https://wells.pt/plantscription-multi-powered-youth-serum-7993964.html",
-      "volume_ml": 48,
-      "previous_price": 94.5,
-      "discount_pct": 44,
-      "dropped_day": 20800,
-      "verified_live": true
-    },
-    {
       "ean": "3600523959860",
       "name": "L'Oréal Paris Superliner Perfect Slim 02 Grey Delineador de Olhos com Ponta de Feltro",
       "brand": "L'Oréal Paris",
@@ -185,21 +170,6 @@
       "previous_price": 9.75,
       "discount_pct": 35,
       "dropped_day": 20798,
-      "verified_live": true
-    },
-    {
-      "ean": "3401572288297",
-      "name": "Bioderma Sébium H2O Solução Micelar Limpeza Purificante",
-      "brand": "Bioderma",
-      "image_url": "https://cdn1.costatic.com/img/product/400/6994715ce8b1e/bioderma-sebium-h2o-p1653.jpg",
-      "best_price": 5.06,
-      "best_store": "Pharma24",
-      "best_store_slug": "pharma24",
-      "best_url": "https://www.pharma24.pt/sebium-bioderma-sol-micelar-h2o-250ml.html",
-      "volume_ml": 250,
-      "previous_price": 7.3,
-      "discount_pct": 31,
-      "dropped_day": 20800,
       "verified_live": true
     },
     {
@@ -230,6 +200,34 @@
       "discount_pct": 29,
       "dropped_day": 20802,
       "verified_live": true
+    },
+    {
+      "ean": "4064665202571",
+      "name": "OPI Cuidados com as unhas Nail Envy Double Nude-y /",
+      "brand": "OPI",
+      "image_url": "https://www.lojashampoo.pt/image/cache/catalog/products/opi/4064665202571-800x800.jpg",
+      "best_price": 12.89,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/opi-fortalecedor-de-unhas-nail-envy-verniz-e-fortalecedor-de-unhas-110537.html#variant-0MM17521",
+      "previous_price": 17.75,
+      "discount_pct": 27,
+      "dropped_day": 20802,
+      "verified_live": true
+    },
+    {
+      "ean": "3600522109280",
+      "name": "L'Oréal Paris Sunrise In Paradise La Terra Pó de Sol Rosto &amp; Corpo",
+      "brand": "L'Oréal Paris",
+      "image_url": "https://cdn1.costatic.com/img/product/400/67c9683479f8d/l-oreal-paris-p99456.jpg",
+      "best_price": 10.44,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/l-oreal-paris-glam-bronze-terra-pos-bronzeadores-109196.html#variant-0MR16320",
+      "previous_price": 13.98,
+      "discount_pct": 25,
+      "dropped_day": 20801,
+      "verified_live": true
     }
   ],
   "top_brands": [
@@ -251,11 +249,11 @@
     },
     {
       "name": "Avène",
-      "products": 834
+      "products": 836
     },
     {
       "name": "Isdin",
-      "products": 825
+      "products": 826
     },
     {
       "name": "Nivea",
