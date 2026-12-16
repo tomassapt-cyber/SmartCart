@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T01:01:46.077Z",
-  "seed_total_products": 106903,
+  "generated_at": "2026-12-16T14:05:38.873Z",
+  "seed_total_products": 106947,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
       "name": "ISDIN Fotoprotector Pediatrics Fusion Water Magic SPF50 - Protetor solar facial ultraligeiro, para crianças",
       "brand": "Isdin",
       "image_url": "https://assets.farmacia365.pt/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cbackground%3Dwhite%2Cfit%3Dpad,format=webp/https://assets.farmacia365.pt/images/originals/6388660.webp",
-      "best_price": 20.14,
-      "best_store": "Farmácia Cuida",
-      "best_store_slug": "farmaciacuida",
-      "best_url": "https://farmaciacuida.com/products/isdin-fotoprotector-pediatrics-fusion-water-magic-spf50-50ml"
+      "best_price": 18.1,
+      "best_store": "My Cosmetics",
+      "best_store_slug": "mycosmetics",
+      "best_url": "https://www.mycosmetics.pt/products/isdin-fotoprot-ped-f-water-spf50-50ml"
     },
     {
       "ean": "3606000560833",
@@ -121,10 +121,10 @@
       "name": "Neutrogena Collagen Bank Coffret Creme SPF + Oferta Creme de Olhos",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/8/68ec01e3918c0_Neutrogenacollagenbankcoffretcremeofertaolhos_1.png",
-      "best_price": 16.24,
-      "best_store": "Love My Pharma",
-      "best_store_slug": "lovemypharma",
-      "best_url": "https://lovemypharma.com/products/neutrogena-coffret-collagen-bank-creme-spf30-gel-creme-olhos"
+      "best_price": 16.84,
+      "best_store": "Sofarma",
+      "best_store_slug": "sofarma",
+      "best_url": "https://www.sofarma.com/pt/beleza/neutrogena-collagen-bank-creme-+-collagen-bank-olhos-coffret_p85891.html"
     },
     {
       "ean": "8431567752002",
@@ -159,6 +159,20 @@
   ],
   "em_alta": [
     {
+      "ean": "8721317739378",
+      "name": "Sérum Corporal Overnight Radiance",
+      "brand": "Vaseline",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/5/1560673.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "best_price": 5.14,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/vaseline-gluta-hya-serum-corporal-overnight-radiance-129643.html",
+      "previous_price": 7.95,
+      "discount_pct": 35,
+      "dropped_day": 20803,
+      "verified_live": true
+    },
+    {
       "ean": "3600523959860",
       "name": "L'Oréal Paris Superliner Perfect Slim 02 Grey Delineador de Olhos com Ponta de Feltro",
       "brand": "L'Oréal Paris",
@@ -170,6 +184,20 @@
       "previous_price": 9.75,
       "discount_pct": 35,
       "dropped_day": 20798,
+      "verified_live": true
+    },
+    {
+      "ean": "3386460153874",
+      "name": "Rochas Audace Eau de Parfum Spray",
+      "brand": "Eau de Rochas",
+      "image_url": "https://www.lojashampoo.pt/image/cache/catalog/products/eau_de_rocha/3386460153874_0-800x800.jpg",
+      "best_price": 32.71,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/rochas-audace-eau-de-parfum-130641.html#variant-4AF08892",
+      "previous_price": 49.95,
+      "discount_pct": 35,
+      "dropped_day": 20803,
       "verified_live": true
     },
     {
@@ -188,45 +216,17 @@
       "verified_live": true
     },
     {
-      "ean": "4250587735543",
-      "name": "ALL ABOUT MATT! polvos compactos fijadores",
-      "brand": "Essence",
-      "image_url": "https://powerbeauty.pt/31465-home_default/all-about-matt-polvos-compactos-fijadores-8-gr.jpg",
-      "best_price": 2.42,
+      "ean": "4064666843988",
+      "name": "Nioxin Sistema 3 para Cabelo com Coloração com Perda de Densidade Ligeira Pack",
+      "brand": "Nioxin",
+      "image_url": "https://www.lojashampoo.pt/image/cache/catalog/products/nioxin/4064666843988_main-800x800.jpg",
+      "best_price": 20.49,
       "best_store": "Primor",
       "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/essence-pos-compactos-fixadores-de-maquilhagem-all-about-matt-154028.html#variant-0MO08148",
-      "previous_price": 3.39,
+      "best_url": "https://pt.primor.eu/pt_pt/nioxin-kit-sistema-3-tratamento-cabelo-pintado-com-enfraquecimento-ligeiro-122692.html#variant-2CA06482",
+      "previous_price": 28.95,
       "discount_pct": 29,
-      "dropped_day": 20802,
-      "verified_live": true
-    },
-    {
-      "ean": "4064665202571",
-      "name": "OPI Cuidados com as unhas Nail Envy Double Nude-y /",
-      "brand": "OPI",
-      "image_url": "https://www.lojashampoo.pt/image/cache/catalog/products/opi/4064665202571-800x800.jpg",
-      "best_price": 12.89,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/opi-fortalecedor-de-unhas-nail-envy-verniz-e-fortalecedor-de-unhas-110537.html#variant-0MM17521",
-      "previous_price": 17.75,
-      "discount_pct": 27,
-      "dropped_day": 20802,
-      "verified_live": true
-    },
-    {
-      "ean": "3600522109280",
-      "name": "L'Oréal Paris Sunrise In Paradise La Terra Pó de Sol Rosto &amp; Corpo",
-      "brand": "L'Oréal Paris",
-      "image_url": "https://cdn1.costatic.com/img/product/400/67c9683479f8d/l-oreal-paris-p99456.jpg",
-      "best_price": 10.44,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/l-oreal-paris-glam-bronze-terra-pos-bronzeadores-109196.html#variant-0MR16320",
-      "previous_price": 13.98,
-      "discount_pct": 25,
-      "dropped_day": 20801,
+      "dropped_day": 20803,
       "verified_live": true
     }
   ],
@@ -249,11 +249,11 @@
     },
     {
       "name": "Avène",
-      "products": 836
+      "products": 834
     },
     {
       "name": "Isdin",
-      "products": 826
+      "products": 825
     },
     {
       "name": "Nivea",
@@ -295,7 +295,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 69600,
+    "products": 69659,
     "avg_savings_pct": 29
   },
   "shard_version": "",
