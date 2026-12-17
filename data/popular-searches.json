@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:10:30.317Z",
+  "generated_at": "2026-12-17T11:51:59.099Z",
   "source": "google-suggest-pt",
   "products": [
     {
@@ -7,10 +7,10 @@
       "name": "ISDIN Fotoprotector Pediatrics Fusion Water Magic SPF50 - Protetor solar facial ultraligeiro, para crianças",
       "brand": "Isdin",
       "image_url": "https://assets.farmacia365.pt/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cbackground%3Dwhite%2Cfit%3Dpad,format=webp/https://assets.farmacia365.pt/images/originals/6388660.webp",
-      "best_price": 20.14,
-      "best_store": "Farmácia Cuida",
-      "best_store_slug": "farmaciacuida",
-      "best_url": "https://farmaciacuida.com/products/isdin-fotoprotector-pediatrics-fusion-water-magic-spf50-50ml",
+      "best_price": 18.1,
+      "best_store": "My Cosmetics",
+      "best_store_slug": "mycosmetics",
+      "best_url": "https://www.mycosmetics.pt/products/isdin-fotoprot-ped-f-water-spf50-50ml",
       "search_term": "isdin protetor solar",
       "pop_score": 58
     },
@@ -19,10 +19,10 @@
       "name": "Sérum Con Ácido Hialurónico",
       "brand": "CeraVe",
       "image_url": "https://www.druni.pt/media/catalog/product/5/8/5801651.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 13.88,
-      "best_store": "Love My Pharma",
-      "best_store_slug": "lovemypharma",
-      "best_url": "https://lovemypharma.com/products/serum-acido-hialuronico",
+      "best_price": 14.1,
+      "best_store": "WOWFARMA",
+      "best_store_slug": "wowfarma",
+      "best_url": "https://www.wowfarma.pt/cerave-serum-hidratante-acido-hialuronico-30ml.html",
       "search_term": "acido hialuronico gluteos",
       "pop_score": 42
     },
@@ -60,19 +60,7 @@
       "best_store_slug": "atida",
       "best_url": "https://www.atida.com/pt-pt/bioderma-atoderm-creme-de-maos-50ml",
       "search_term": "creme de maos loccitane",
-      "pop_score": 36
-    },
-    {
-      "ean": "020714002527",
-      "name": "Esfoliante Esfoliante facial",
-      "brand": "Clinique",
-      "image_url": "https://cdnpt2.primor.eu/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/0/T/0TF00097_1_eb5d.jpg",
-      "best_price": 21.74,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/clinique-esfoliante-esfoliante-facial-14204.html",
-      "search_term": "esfoliante facial caseiro",
-      "pop_score": 30
+      "pop_score": 37
     },
     {
       "ean": "3282770098938",
@@ -84,6 +72,18 @@
       "best_store_slug": "cocooncenter",
       "best_url": "https://www.cocooncenter.pt/avene-fluido-spf50-50-ml/78656.html",
       "search_term": "la roche posay protetor solar",
+      "pop_score": 31
+    },
+    {
+      "ean": "020714002527",
+      "name": "Esfoliante Esfoliante facial",
+      "brand": "Clinique",
+      "image_url": "https://cdnpt2.primor.eu/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/0/T/0TF00097_1_eb5d.jpg",
+      "best_price": 21.74,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/clinique-esfoliante-esfoliante-facial-14204.html",
+      "search_term": "esfoliante facial caseiro",
       "pop_score": 30
     },
     {
