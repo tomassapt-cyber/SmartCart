@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-17T10:03:49.625691+00:00",
-  "completed_at": "2026-12-17T11:52:46.427552+00:00",
+  "scraped_at": "2026-12-17T17:16:22.887672+00:00",
+  "completed_at": "2026-12-17T19:10:44.740689+00:00",
   "source": "https://presencadeluxo.pt/1_pt_0_sitemap.xml",
   "scope": "existing-products-only",
   "in_progress": false,
@@ -6546,6 +6546,19 @@
       "additional_shipping_cost": 0.0
     },
     {
+      "ean": "4045787198911",
+      "name": "Schwarzkopf Igora Royal 0.33 Neutralizante Anti-Vermelho 60ml",
+      "price": 13.21,
+      "net_price": 10.74,
+      "tax_included": true,
+      "in_stock": true,
+      "url": "https://presencadeluxo.pt/igora-royal/12489-igora-royal-033-neutralizante-anti-vermelho-60ml-schwarzkopf-4045787198911.html",
+      "status": "ok",
+      "image_url": "https://presencadeluxo.pt/131093-thickbox_default/igora-royal-033-neutralizante-anti-vermelho-60ml-schwarzkopf.jpg",
+      "source": "explicit-visible-price-with-VAT-and-product-schema",
+      "additional_shipping_cost": 0.0
+    },
+    {
       "ean": "4045787198935",
       "name": "Schwarzkopf Igora Royal 0.55 Concentrado de Ouro 60ml",
       "price": 13.21,
@@ -8951,6 +8964,19 @@
       "additional_shipping_cost": 0.0
     },
     {
+      "ean": "5603927867678",
+      "name": "Verniz Gel Power Base Cover Nude (Camuflagem) - Andreia",
+      "price": 6.34,
+      "net_price": 5.15,
+      "tax_included": true,
+      "in_stock": true,
+      "url": "https://presencadeluxo.pt/verniz-gel-andreia/14967-verniz-gel-power-base-cover-nude-camuflagem-andreia-5603927867678.html",
+      "status": "ok",
+      "image_url": "https://presencadeluxo.pt/108754-thickbox_default/verniz-gel-power-base-cover-nude-camuflagem-andreia.jpg",
+      "source": "explicit-visible-price-with-VAT-and-product-schema",
+      "additional_shipping_cost": 0.0
+    },
+    {
       "ean": "3474636974375",
       "name": "Shampoo Iluminador Blondifier Gloss 300 ml L'Oreal Serie Expert",
       "price": 14.06,
@@ -9770,6 +9796,19 @@
       "additional_shipping_cost": 0.0
     },
     {
+      "ean": "5603927870272",
+      "name": "The Gel Polish Andreia - Classics & Trends - G23",
+      "price": 5.23,
+      "net_price": 4.25,
+      "tax_included": true,
+      "in_stock": true,
+      "url": "https://presencadeluxo.pt/the-gel-polish-andreia/16591-the-gel-polish-andreia-classics-trends-g23-5603927870272.html",
+      "status": "ok",
+      "image_url": "https://presencadeluxo.pt/30693-thickbox_default/the-gel-polish-andreia-classics-trends-g23.jpg",
+      "source": "explicit-visible-price-with-VAT-and-product-schema",
+      "additional_shipping_cost": 0.0
+    },
+    {
       "ean": "5603927870289",
       "name": "The Gel Polish Andreia - Classics & Trends - G24",
       "price": 5.23,
@@ -10416,6 +10455,19 @@
       "url": "https://presencadeluxo.pt/kaypro-precious-style/44297-cera-cabelo-fibrosa-100ml-precious-style-kaypro-8028483251148.html",
       "status": "ok",
       "image_url": "https://presencadeluxo.pt/60502-thickbox_default/cera-cabelo-fibrosa-100ml-precious-style-kaypro.jpg",
+      "source": "explicit-visible-price-with-VAT-and-product-schema",
+      "additional_shipping_cost": 0.0
+    },
+    {
+      "ean": "8028483251155",
+      "name": "Cera Modeladora Opaca 100ml - Precious Style - KayPro",
+      "price": 10.05,
+      "net_price": 8.17,
+      "tax_included": true,
+      "in_stock": true,
+      "url": "https://presencadeluxo.pt/kaypro-precious-style/44298-cera-modeladora-opaca-100ml-precious-style-kaypro-8028483251155.html",
+      "status": "ok",
+      "image_url": "https://presencadeluxo.pt/60504-thickbox_default/cera-modeladora-opaca-100ml-precious-style-kaypro.jpg",
       "source": "explicit-visible-price-with-VAT-and-product-schema",
       "additional_shipping_cost": 0.0
     },
@@ -11629,6 +11681,19 @@
       "additional_shipping_cost": 0.0
     },
     {
+      "ean": "5603927872917",
+      "name": "Líquido Acrílico Secagem Lenta 100ml Andreia Builder",
+      "price": 9.66,
+      "net_price": 7.86,
+      "tax_included": true,
+      "in_stock": true,
+      "url": "https://presencadeluxo.pt/andreia-acrilico/67817-liquido-acrilico-secagem-lenta-100ml-andreia-builder-5603927872917.html",
+      "status": "ok",
+      "image_url": "https://presencadeluxo.pt/137524-thickbox_default/liquido-acrilico-secagem-lenta-100ml-andreia-builder.jpg",
+      "source": "explicit-visible-price-with-VAT-and-product-schema",
+      "additional_shipping_cost": 0.0
+    },
+    {
       "ean": "5603927872924",
       "name": "Líquido Acrílico Secagem Lenta 250ml Andreia Builder",
       "price": 16.24,
@@ -11794,6 +11859,19 @@
       "url": "https://presencadeluxo.pt/depilacao-a-laser/72089-gel-hidratante-pos-depilacao-aloe-vera-500ml-ricki-parodi-5600482303986.html",
       "status": "ok",
       "image_url": "https://presencadeluxo.pt/95738-thickbox_default/gel-hidratante-pos-depilacao-aloe-vera-500ml-ricki-parodi.jpg",
+      "source": "explicit-visible-price-with-VAT-and-product-schema",
+      "additional_shipping_cost": 0.0
+    },
+    {
+      "ean": "8028483250165",
+      "name": "Pó Descolorante Anti-Amarelos 50grs - KayPro",
+      "price": 2.03,
+      "net_price": 1.65,
+      "tax_included": true,
+      "in_stock": true,
+      "url": "https://presencadeluxo.pt/oxidantes-descolorantes-da-kay-line/72092-po-descolorante-anti-amarelos-50grs-kaypro-8028483250165.html",
+      "status": "ok",
+      "image_url": "https://presencadeluxo.pt/94645-thickbox_default/po-descolorante-anti-amarelos-50grs-kaypro.jpg",
       "source": "explicit-visible-price-with-VAT-and-product-schema",
       "additional_shipping_cost": 0.0
     },
@@ -12535,6 +12613,19 @@
       "url": "https://presencadeluxo.pt/gota-dourada/74930-shampoo-cabelos-com-escova-430ml-gota-dourada-7897158716562.html",
       "status": "ok",
       "image_url": "https://presencadeluxo.pt/100589-thickbox_default/shampoo-cabelos-com-escova-430ml-gota-dourada.jpg",
+      "source": "explicit-visible-price-with-VAT-and-product-schema",
+      "additional_shipping_cost": 0.0
+    },
+    {
+      "ean": "7897158716579",
+      "name": "Condicionador Cabelos com Escova 430ml - Gota Dourada",
+      "price": 7.67,
+      "net_price": 6.23,
+      "tax_included": true,
+      "in_stock": true,
+      "url": "https://presencadeluxo.pt/gota-dourada/74931-condicionador-cabelos-com-escova-430ml-gota-dourada-7897158716579.html",
+      "status": "ok",
+      "image_url": "https://presencadeluxo.pt/100590-thickbox_default/condicionador-cabelos-com-escova-430ml-gota-dourada.jpg",
       "source": "explicit-visible-price-with-VAT-and-product-schema",
       "additional_shipping_cost": 0.0
     },
@@ -22549,6 +22640,58 @@
       "additional_shipping_cost": 0.0
     },
     {
+      "ean": "5603927902799",
+      "name": "Andreia Gel Polish Celebration Edit CE1 – Nude Perolado 10,5 ml",
+      "price": 4.9,
+      "net_price": 3.98,
+      "tax_included": true,
+      "in_stock": true,
+      "url": "https://presencadeluxo.pt/gel-polish-andreia/92759-andreia-gel-polish-celebration-edit-ce1-nude-perolado-105-ml-5603927902799.html",
+      "status": "ok",
+      "image_url": "https://presencadeluxo.pt/161149-thickbox_default/andreia-gel-polish-celebration-edit-ce1-nude-perolado-105-ml.jpg",
+      "source": "explicit-visible-price-with-VAT-and-product-schema",
+      "additional_shipping_cost": 0.0
+    },
+    {
+      "ean": "5603927902805",
+      "name": "Andreia Gel Polish Celebration Edit CE2 – Rosa com Glitter Dourado 10,5 ml",
+      "price": 4.9,
+      "net_price": 3.98,
+      "tax_included": true,
+      "in_stock": true,
+      "url": "https://presencadeluxo.pt/gel-polish-andreia/92760-andreia-gel-polish-celebration-edit-ce2-rosa-com-glitter-dourado-105-ml-5603927902805.html",
+      "status": "ok",
+      "image_url": "https://presencadeluxo.pt/161150-thickbox_default/andreia-gel-polish-celebration-edit-ce2-rosa-com-glitter-dourado-105-ml.jpg",
+      "source": "explicit-visible-price-with-VAT-and-product-schema",
+      "additional_shipping_cost": 0.0
+    },
+    {
+      "ean": "5603927902812",
+      "name": "Andreia Gel Polish Celebration Edit CE3 – Vermelho Rubi Cintilante 10,5 ml",
+      "price": 4.9,
+      "net_price": 3.98,
+      "tax_included": true,
+      "in_stock": true,
+      "url": "https://presencadeluxo.pt/gel-polish-andreia/92761-andreia-gel-polish-celebration-edit-ce3-vermelho-rubi-cintilante-105-ml-5603927902812.html",
+      "status": "ok",
+      "image_url": "https://presencadeluxo.pt/161152-thickbox_default/andreia-gel-polish-celebration-edit-ce3-vermelho-rubi-cintilante-105-ml.jpg",
+      "source": "explicit-visible-price-with-VAT-and-product-schema",
+      "additional_shipping_cost": 0.0
+    },
+    {
+      "ean": "5603927902843",
+      "name": "Andreia Gel Polish Celebration Edit CE6 – Cereja Negro Cintilante 10,5 ml",
+      "price": 4.9,
+      "net_price": 3.98,
+      "tax_included": true,
+      "in_stock": true,
+      "url": "https://presencadeluxo.pt/gel-polish-andreia/92764-andreia-gel-polish-celebration-edit-ce6-cereja-negro-cintilante-105-ml-5603927902843.html",
+      "status": "ok",
+      "image_url": "https://presencadeluxo.pt/161155-thickbox_default/andreia-gel-polish-celebration-edit-ce6-cereja-negro-cintilante-105-ml.jpg",
+      "source": "explicit-visible-price-with-VAT-and-product-schema",
+      "additional_shipping_cost": 0.0
+    },
+    {
       "ean": "5600482302897",
       "name": "Corta-Unhas RickiParodi Níquel Grande",
       "price": 2.25,
@@ -22649,42 +22792,10 @@
       "reason": "ambiguous/missing Product schema"
     },
     {
-      "url": "https://presencadeluxo.pt/igora-royal/12489-igora-royal-033-neutralizante-anti-vermelho-60ml-schwarzkopf-4045787198911.html",
-      "ean": "4045787198911",
-      "canonical": "4045787198911",
-      "existing_name": "Schwarzkopf Professional Igora Royal Creme de coloração permanente Reforços 0-33 Anti Rot Konzentrat / 60 ml",
-      "method": "GTIN",
-      "reason": "ambiguous/missing Product schema"
-    },
-    {
-      "url": "https://presencadeluxo.pt/verniz-gel-andreia/14967-verniz-gel-power-base-cover-nude-camuflagem-andreia-5603927867678.html",
-      "ean": "5603927867678",
-      "canonical": "5603927867678",
-      "existing_name": "Andreia Verniz Gel Power Base Cover Nude",
-      "method": "GTIN",
-      "reason": "ambiguous/missing Product schema"
-    },
-    {
-      "url": "https://presencadeluxo.pt/the-gel-polish-andreia/16591-the-gel-polish-andreia-classics-trends-g23-5603927870272.html",
-      "ean": "5603927870272",
-      "canonical": "5603927870272",
-      "existing_name": "Andreia The Gel Polish Verniz Gel Vegan LED UV 10,5ml - G23 Rosa Bordeaux",
-      "method": "GTIN",
-      "reason": "ambiguous/missing Product schema"
-    },
-    {
       "url": "https://presencadeluxo.pt/inocos-acessorios/38712-empurra-cuticulas-inocos-5600355740269.html",
       "ean": "5600355740269",
       "canonical": "5600355740269",
       "existing_name": "INOCOS EMPURRA CUTÍCULAS MULTIUSOS UNIVERSAL",
-      "method": "GTIN",
-      "reason": "ambiguous/missing Product schema"
-    },
-    {
-      "url": "https://presencadeluxo.pt/kaypro-precious-style/44298-cera-modeladora-opaca-100ml-precious-style-kaypro-8028483251155.html",
-      "ean": "8028483251155",
-      "canonical": "8028483251155",
-      "existing_name": "Kaypro Precious Style Cera Mate 100ml",
       "method": "GTIN",
       "reason": "ambiguous/missing Product schema"
     },
@@ -22713,22 +22824,6 @@
       "reason": "ambiguous/missing Product schema"
     },
     {
-      "url": "https://presencadeluxo.pt/andreia-acrilico/67817-liquido-acrilico-secagem-lenta-100ml-andreia-builder-5603927872917.html",
-      "ean": "5603927872917",
-      "canonical": "5603927872917",
-      "existing_name": "Andreia Acrylic Liquid Líquido Acrílico de Construção - Secagem Lenta / 100 ml",
-      "method": "GTIN",
-      "reason": "ambiguous/missing Product schema"
-    },
-    {
-      "url": "https://presencadeluxo.pt/oxidantes-descolorantes-da-kay-line/72092-po-descolorante-anti-amarelos-50grs-kaypro-8028483250165.html",
-      "ean": "8028483250165",
-      "canonical": "8028483250165",
-      "existing_name": "Pó Descolorante Ultra Bleach Anti-Amarelos 50g",
-      "method": "GTIN",
-      "reason": "ambiguous/missing Product schema"
-    },
-    {
       "url": "https://presencadeluxo.pt/salon-line-sos-cachos/72366-mascara-sos-cachos-ricino-e-queratina-500gr-salon-line-7898009430163.html",
       "ean": "7898009430163",
       "canonical": "7898009430163",
@@ -22749,14 +22844,6 @@
       "ean": "7897158710058",
       "canonical": "7897158710058",
       "existing_name": "Gota Dourada Fortalecimento Recarga De Queratina Condicionador 430ml",
-      "method": "GTIN",
-      "reason": "ambiguous/missing Product schema"
-    },
-    {
-      "url": "https://presencadeluxo.pt/gota-dourada/74931-condicionador-cabelos-com-escova-430ml-gota-dourada-7897158716579.html",
-      "ean": "7897158716579",
-      "canonical": "7897158716579",
-      "existing_name": "Gota Dourada Fortalecimento Cabelos Com Escova Condicionador 430ml",
       "method": "GTIN",
       "reason": "ambiguous/missing Product schema"
     },
@@ -23545,30 +23632,6 @@
       "reason": "ambiguous/missing Product schema"
     },
     {
-      "url": "https://presencadeluxo.pt/gel-polish-andreia/92759-andreia-gel-polish-celebration-edit-ce1-nude-perolado-105-ml-5603927902799.html",
-      "ean": "5603927902799",
-      "canonical": "5603927902799",
-      "existing_name": "Verniz Gel Andreia Gel Polish CE1 – Nude perolado translúcido com microbrilho",
-      "method": "GTIN",
-      "reason": "ambiguous/missing Product schema"
-    },
-    {
-      "url": "https://presencadeluxo.pt/gel-polish-andreia/92760-andreia-gel-polish-celebration-edit-ce2-rosa-com-glitter-dourado-105-ml-5603927902805.html",
-      "ean": "5603927902805",
-      "canonical": "5603927902805",
-      "existing_name": "Verniz Gel Andreia Gel Polish CE2 – Rosa cintilante com glitter dourado multidimensional",
-      "method": "GTIN",
-      "reason": "ambiguous/missing Product schema"
-    },
-    {
-      "url": "https://presencadeluxo.pt/gel-polish-andreia/92761-andreia-gel-polish-celebration-edit-ce3-vermelho-rubi-cintilante-105-ml-5603927902812.html",
-      "ean": "5603927902812",
-      "canonical": "5603927902812",
-      "existing_name": "Verniz Gel Andreia Gel Polish CE3 – Vermelho rubi iluminado por finas micropartículas cintilantes",
-      "method": "GTIN",
-      "reason": "ambiguous/missing Product schema"
-    },
-    {
       "url": "https://presencadeluxo.pt/gel-polish-andreia/92762-andreia-gel-polish-celebration-edit-ce4-vermelho-vibrante-cintilante-105-ml-5603927902829.html",
       "ean": "5603927902829",
       "canonical": "5603927902829",
@@ -23581,14 +23644,6 @@
       "ean": "5603927902836",
       "canonical": "5603927902836",
       "existing_name": "Verniz Gel Andreia Gel Polish CE5 – Bordeaux intenso com reflexos avermelhados e brilho multidimensional",
-      "method": "GTIN",
-      "reason": "ambiguous/missing Product schema"
-    },
-    {
-      "url": "https://presencadeluxo.pt/gel-polish-andreia/92764-andreia-gel-polish-celebration-edit-ce6-cereja-negro-cintilante-105-ml-5603927902843.html",
-      "ean": "5603927902843",
-      "canonical": "5603927902843",
-      "existing_name": "Verniz Gel Andreia Gel Polish CE6 – Tom cereja negra intenso iluminado por reflexos vermelhos cintilantes",
       "method": "GTIN",
       "reason": "ambiguous/missing Product schema"
     },
