@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T15:55:36.550Z",
-  "seed_total_products": 106954,
+  "generated_at": "2026-12-17T09:27:09.274Z",
+  "seed_total_products": 106986,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -159,17 +159,59 @@
   ],
   "em_alta": [
     {
-      "ean": "8721317739378",
-      "name": "Sérum Corporal Overnight Radiance",
-      "brand": "Vaseline",
-      "image_url": "https://www.druni.pt/media/catalog/product/1/5/1560673.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 5.14,
+      "ean": "3600531679699",
+      "name": "Maybelline Tattoo Gel Liner Lápis de Olhos de Longa Duração Tealtini Metalic",
+      "brand": "Maybelline",
+      "image_url": "https://aveirofarma.pt/image/cache/catalog/products/maybelline/3600531679699_0-800x800.jpg",
+      "best_price": 3.79,
       "best_store": "Primor",
       "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/vaseline-gluta-hya-serum-corporal-overnight-radiance-129643.html",
-      "previous_price": 7.95,
-      "discount_pct": 35,
-      "dropped_day": 20803,
+      "best_url": "https://pt.primor.eu/pt_pt/maybelline-new-york-eyeliner-tattoo-liner-111062.html#variant-0MO26396",
+      "previous_price": 6.75,
+      "discount_pct": 44,
+      "dropped_day": 20804,
+      "verified_live": true
+    },
+    {
+      "ean": "3600531687175",
+      "name": "Maybelline Tattoo Gel Liner Lápis de Olhos de Longa Duração Ultra Pink",
+      "brand": "Maybelline",
+      "image_url": "https://aveirofarma.pt/image/cache/catalog/products/maybelline/3600531687175_0-800x800.jpg",
+      "best_price": 3.79,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/maybelline-new-york-eyeliner-tattoo-liner-111062.html#variant-0MO26217",
+      "previous_price": 6.75,
+      "discount_pct": 44,
+      "dropped_day": 20804,
+      "verified_live": true
+    },
+    {
+      "ean": "8437021807080",
+      "name": "Olistic Women Solução Bebível",
+      "brand": "Olistic",
+      "image_url": "https://cdn.shopify.com/s/files/1/1019/9872/3421/files/21860-0-olistic-for-women-solucao-bebivel-25ml-0703202503401680279.png?v=1780413460",
+      "best_price": 25.45,
+      "best_store": "Farmácia BemEstar",
+      "best_store_slug": "farmaciabemestar",
+      "best_url": "https://farmaciabemestar.pt/pt-pt/product/olistic-for-men-sol-bebivel-25ml-abobora-cucurbita-pepo",
+      "previous_price": 42.42,
+      "discount_pct": 40,
+      "dropped_day": 20804,
+      "verified_live": true
+    },
+    {
+      "ean": "3282770389333",
+      "name": "Biology Serum",
+      "brand": "ADERMA",
+      "image_url": "https://www.druni.pt/media/catalog/product/5/7/5799778.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "best_price": 11.23,
+      "best_store": "Farmácia BemEstar",
+      "best_store_slug": "farmaciabemestar",
+      "best_url": "https://farmaciabemestar.pt/pt-pt/product/a-derma-biology-hyalu-serum-3-em-1-30ml",
+      "previous_price": 18.71,
+      "discount_pct": 40,
+      "dropped_day": 20804,
       "verified_live": true
     },
     {
@@ -184,49 +226,6 @@
       "previous_price": 9.75,
       "discount_pct": 35,
       "dropped_day": 20798,
-      "verified_live": true
-    },
-    {
-      "ean": "3386460153874",
-      "name": "Rochas Audace Eau de Parfum Spray",
-      "brand": "Eau de Rochas",
-      "image_url": "https://www.lojashampoo.pt/image/cache/catalog/products/eau_de_rocha/3386460153874_0-800x800.jpg",
-      "best_price": 32.71,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/rochas-audace-eau-de-parfum-130641.html#variant-4AF08892",
-      "previous_price": 49.95,
-      "discount_pct": 35,
-      "dropped_day": 20803,
-      "verified_live": true
-    },
-    {
-      "ean": "7897042012473",
-      "name": "Crespo Divino",
-      "brand": "Skala",
-      "image_url": "https://www.druni.pt/media/catalog/product/1/3/1308735.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 4.19,
-      "best_store": "Ilha dos Cosméticos",
-      "best_store_slug": "ilhadoscosmeticos",
-      "best_url": "https://ilhadoscosmeticos.pt/products/skala-expert-divino-potao-creme-2-em-1-e-co-wash-1kg",
-      "volume_ml": 1,
-      "previous_price": 5.95,
-      "discount_pct": 30,
-      "dropped_day": 20793,
-      "verified_live": true
-    },
-    {
-      "ean": "4064666843988",
-      "name": "Nioxin Sistema 3 para Cabelo com Coloração com Perda de Densidade Ligeira Pack",
-      "brand": "Nioxin",
-      "image_url": "https://www.lojashampoo.pt/image/cache/catalog/products/nioxin/4064666843988_main-800x800.jpg",
-      "best_price": 20.49,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/nioxin-kit-sistema-3-tratamento-cabelo-pintado-com-enfraquecimento-ligeiro-122692.html#variant-2CA06482",
-      "previous_price": 28.95,
-      "discount_pct": 29,
-      "dropped_day": 20803,
       "verified_live": true
     }
   ],
@@ -249,11 +248,11 @@
     },
     {
       "name": "Avène",
-      "products": 836
+      "products": 834
     },
     {
       "name": "Isdin",
-      "products": 826
+      "products": 827
     },
     {
       "name": "Nivea",
@@ -295,7 +294,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 69659,
+    "products": 69707,
     "avg_savings_pct": 29
   },
   "shard_version": "",
