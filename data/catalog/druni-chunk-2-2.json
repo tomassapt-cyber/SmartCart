@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-17T00:14:28.707Z",
+  "scraped_at": "2026-12-17T02:17:05.230Z",
   "source": "/home/runner/work/SmartCart/SmartCart/data/catalog/druni-urls.json",
   "in_progress": false,
   "stats": {
-    "total": 5465,
-    "ok": 5401,
+    "total": 5464,
+    "ok": 5421,
     "blocked": 0,
-    "no_jsonld": 64,
+    "no_jsonld": 43,
     "error": 0
   },
   "products": [
@@ -10239,15 +10239,6 @@
       "latency_ms": 2718
     },
     {
-      "url": "https://www.druni.pt/lif-derma-filler-serum-babor-serum-dermico",
-      "lastmod": "2026-12-15T04:18:41+00:00",
-      "priority": 1,
-      "slug": "lif-derma-filler-serum-babor-serum-dermico",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2540
-    },
-    {
       "url": "https://www.druni.pt/life-is-a-journey-mandarina-duck-eau-de-toilette-para-mulher",
       "lastmod": "2026-12-15T04:17:35+00:00",
       "priority": 1,
@@ -10639,15 +10630,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2148
-    },
-    {
-      "url": "https://www.druni.pt/lift-express-babor-ampolas-intensivas-lifting",
-      "lastmod": "2026-12-15T04:18:40+00:00",
-      "priority": 1,
-      "slug": "lift-express-babor-ampolas-intensivas-lifting",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2464
     },
     {
       "url": "https://www.druni.pt/lift-hd-collistar-ampolas-efeito-lifting",
@@ -11154,15 +11136,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2200
-    },
-    {
-      "url": "https://www.druni.pt/lifting-anti-wrinkle-serum-babor-serum-antirrugas",
-      "lastmod": "2026-12-15T04:18:41+00:00",
-      "priority": 1,
-      "slug": "lifting-anti-wrinkle-serum-babor-serum-antirrugas",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2381
     },
     {
       "url": "https://www.druni.pt/lifting-serum-clinic-way-serum-efeito-lifting-ativo",
@@ -18543,330 +18516,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2478
-    },
-    {
-      "url": "https://www.druni.pt/marcas/acqua-di-parma/colonia",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/acqua-di-parma/colonia",
-      "category": "fragrance",
-      "status": "no_jsonld",
-      "latency_ms": 2909
-    },
-    {
-      "url": "https://www.druni.pt/marcas/acqua-di-parma/colonia-club",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/acqua-di-parma/colonia-club",
-      "category": "fragrance",
-      "status": "no_jsonld",
-      "latency_ms": 2703
-    },
-    {
-      "url": "https://www.druni.pt/marcas/acqua-di-parma/colonia-essenza",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/acqua-di-parma/colonia-essenza",
-      "category": "fragrance",
-      "status": "no_jsonld",
-      "latency_ms": 2896
-    },
-    {
-      "url": "https://www.druni.pt/marcas/acqua-di-parma/colonia-futura",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/acqua-di-parma/colonia-futura",
-      "category": "fragrance",
-      "status": "no_jsonld",
-      "latency_ms": 3009
-    },
-    {
-      "url": "https://www.druni.pt/marcas/acqua-di-parma/colonia-intensa",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/acqua-di-parma/colonia-intensa",
-      "category": "fragrance",
-      "status": "no_jsonld",
-      "latency_ms": 2860
-    },
-    {
-      "url": "https://www.druni.pt/marcas/acqua-di-parma/colonia-pura",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/acqua-di-parma/colonia-pura",
-      "category": "fragrance",
-      "status": "no_jsonld",
-      "latency_ms": 2860
-    },
-    {
-      "url": "https://www.druni.pt/marcas/beauty-of-joseon/solares",
-      "lastmod": "2026-11-30T13:19:36+00:00",
-      "priority": 1,
-      "slug": "marcas/beauty-of-joseon/solares",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2784
-    },
-    {
-      "url": "https://www.druni.pt/marcas/bella-aurora/b7-antimanchas",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/bella-aurora/b7-antimanchas",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2942
-    },
-    {
-      "url": "https://www.druni.pt/marcas/bella-aurora/proteccion-solar",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/bella-aurora/proteccion-solar",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2852
-    },
-    {
-      "url": "https://www.druni.pt/marcas/la-roche-posay/anthelios",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/la-roche-posay/anthelios",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 3306
-    },
-    {
-      "url": "https://www.druni.pt/marcas/la-roche-posay/cicaplast",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/la-roche-posay/cicaplast",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 3038
-    },
-    {
-      "url": "https://www.druni.pt/marcas/la-roche-posay/effaclar",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/la-roche-posay/effaclar",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2883
-    },
-    {
-      "url": "https://www.druni.pt/marcas/la-roche-posay/vitamina-c",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/la-roche-posay/vitamina-c",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2909
-    },
-    {
-      "url": "https://www.druni.pt/marcas/la-roche-posay/hyalu-b5",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/la-roche-posay/hyalu-b5",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 3208
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/absolut-repair",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/absolut-repair",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2842
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/aminexil-advanced",
-      "lastmod": "2026-06-19T12:15:12+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/aminexil-advanced",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2821
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/absolut-repair-molecular",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/absolut-repair-molecular",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2903
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/chroma-creme",
-      "lastmod": "2026-11-18T10:42:19+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/chroma-creme",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3044
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/curl-expression",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/curl-expression",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2915
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/keratin-alpha-sleek",
-      "lastmod": "2026-11-18T10:42:19+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/keratin-alpha-sleek",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3108
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/liss-unlimited",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/liss-unlimited",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2815
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/metal-detox",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/metal-detox",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3041
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/pro-longer",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/pro-longer",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3181
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/scalp-advanced",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/scalp-advanced",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2781
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/serioxyl-x",
-      "lastmod": "2026-11-30T13:19:36+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/serioxyl-x",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2790
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/tecni-art",
-      "lastmod": "2026-11-30T13:19:36+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/tecni-art",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2634
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/vitamino-color",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/vitamino-color",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2826
-    },
-    {
-      "url": "https://www.druni.pt/marcas/loreal-professionnel/vitamino-color-spectrum",
-      "lastmod": "2026-11-30T13:19:36+00:00",
-      "priority": 1,
-      "slug": "marcas/loreal-professionnel/vitamino-color-spectrum",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2753
-    },
-    {
-      "url": "https://www.druni.pt/marcas/redken/acidic-bonding-concentrate",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/redken/acidic-bonding-concentrate",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3105
-    },
-    {
-      "url": "https://www.druni.pt/marcas/redken/acidic-color-gloss",
-      "lastmod": "2025-07-18T10:05:16+00:00",
-      "priority": 1,
-      "slug": "marcas/redken/acidic-color-gloss",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3031
-    },
-    {
-      "url": "https://www.druni.pt/marcas/redken/all-soft-mega-curls",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/redken/all-soft-mega-curls",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2857
-    },
-    {
-      "url": "https://www.druni.pt/marcas/redken/blondage-high-bright",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/redken/blondage-high-bright",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2973
-    },
-    {
-      "url": "https://www.druni.pt/marcas/redken/color-extend-magnetics",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/redken/color-extend-magnetics",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2839
-    },
-    {
-      "url": "https://www.druni.pt/marcas/redken/color-extend-blondage",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/redken/color-extend-blondage",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3875
-    },
-    {
-      "url": "https://www.druni.pt/marcas/revolution-skincare/vitamina-c",
-      "lastmod": "2026-11-30T13:19:37+00:00",
-      "priority": 1,
-      "slug": "marcas/revolution-skincare/vitamina-c",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 3154
-    },
-    {
-      "url": "https://www.druni.pt/marcas/ziaja/vitamina-c-b3-niacinamida",
-      "lastmod": "2026-11-30T13:19:36+00:00",
-      "priority": 1,
-      "slug": "marcas/ziaja/vitamina-c-b3-niacinamida",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2879
     },
     {
       "url": "https://www.druni.pt/maria-callas-edp-the-merchant-of-venice-floral-amadeirada",
@@ -43655,15 +43304,6 @@
       "latency_ms": 2583
     },
     {
-      "url": "https://www.druni.pt/parafarmacia/protetor-solar/after-sun",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "parafarmacia/protetor-solar/after-sun",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2891
-    },
-    {
       "url": "https://www.druni.pt/paranoia-flor-de-mayo-eau-de-parfum-para-mulher",
       "lastmod": "2026-12-15T04:15:43+00:00",
       "priority": 1,
@@ -45734,15 +45374,6 @@
         }
       ],
       "latency_ms": 2953
-    },
-    {
-      "url": "https://www.druni.pt/perfect-glow-babor-ampolas-intensivas-luminosidade",
-      "lastmod": "2026-12-15T04:18:40+00:00",
-      "priority": 1,
-      "slug": "perfect-glow-babor-ampolas-intensivas-luminosidade",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2481
     },
     {
       "url": "https://www.druni.pt/perfect-glow-lacabine-ampolas-uso-topico",
@@ -62841,15 +62472,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2958
-    },
-    {
-      "url": "https://www.druni.pt/resurface-renewal-cream-babor-creme-facial-iluminador",
-      "lastmod": "2026-12-15T04:18:41+00:00",
-      "priority": 1,
-      "slug": "resurface-renewal-cream-babor-creme-facial-iluminador",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2603
     },
     {
       "url": "https://www.druni.pt/resveraderm-antiox-anti-aging-repair-concentrate-sesderma-serum-antioxidante-lipossomado",
@@ -90023,60 +89645,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2684
-    },
-    {
-      "url": "https://www.druni.pt/solares/protetor-solar/com-cor",
-      "lastmod": "2024-05-30T12:53:36+00:00",
-      "priority": 1,
-      "slug": "solares/protetor-solar/com-cor",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2876
-    },
-    {
-      "url": "https://www.druni.pt/solares/protetor-solar/fator-spf-20-a-25",
-      "lastmod": "2026-03-10T13:53:32+00:00",
-      "priority": 1,
-      "slug": "solares/protetor-solar/fator-spf-20-a-25",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2545
-    },
-    {
-      "url": "https://www.druni.pt/solares/protetor-solar/fator-spf-30-a-45",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "solares/protetor-solar/fator-spf-30-a-45",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2585
-    },
-    {
-      "url": "https://www.druni.pt/solares/protetor-solar/fator-spf-4-a-15",
-      "lastmod": "2024-11-05T16:39:10+00:00",
-      "priority": 1,
-      "slug": "solares/protetor-solar/fator-spf-4-a-15",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2959
-    },
-    {
-      "url": "https://www.druni.pt/solares/protetor-solar/fator-spf-50-a-100",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "solares/protetor-solar/fator-spf-50-a-100",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2070
-    },
-    {
-      "url": "https://www.druni.pt/solares/protetor-solar/pele-oleosa",
-      "lastmod": "2024-11-05T16:38:34+00:00",
-      "priority": 1,
-      "slug": "solares/protetor-solar/pele-oleosa",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2774
     },
     {
       "url": "https://www.druni.pt/soleil-bronzer-face-sun-bb-cream-spf-50-lancome-protetor-solar-com-cor",
@@ -123749,24 +123317,6 @@
       "latency_ms": 2864
     },
     {
-      "url": "https://www.druni.pt/young-skin-aqua-code-water-esence-lirene-serum-hidratante-facial",
-      "lastmod": "2026-12-15T04:19:13+00:00",
-      "priority": 1,
-      "slug": "young-skin-aqua-code-water-esence-lirene-serum-hidratante-facial",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 1703
-    },
-    {
-      "url": "https://www.druni.pt/young-skin-biomimetic-protective-lirene-creme-protetora-spf-20",
-      "lastmod": "2026-12-15T04:19:06+00:00",
-      "priority": 1,
-      "slug": "young-skin-biomimetic-protective-lirene-creme-protetora-spf-20",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 1715
-    },
-    {
       "url": "https://www.druni.pt/young-skin-moist-sooth-water-based-lirene-creme-hidratante",
       "lastmod": "2026-12-15T04:19:06+00:00",
       "priority": 1,
@@ -123787,15 +123337,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2079
-    },
-    {
-      "url": "https://www.druni.pt/your-adventure-elite-eau-de-parfum-para-homem",
-      "lastmod": "2026-12-15T04:16:20+00:00",
-      "priority": 1,
-      "slug": "your-adventure-elite-eau-de-parfum-para-homem",
-      "category": "fragrance",
-      "status": "no_jsonld",
-      "latency_ms": 1714
     },
     {
       "url": "https://www.druni.pt/your-beauty-sleep-essentials-it-cosmetics-tratamento-anti-idade-noturno",
@@ -124169,15 +123710,6 @@
       "latency_ms": 2032
     },
     {
-      "url": "https://www.druni.pt/youth-series-retinol-skinchemists-serum-contorno-olhos",
-      "lastmod": "2026-12-15T04:08:02+00:00",
-      "priority": 1,
-      "slug": "youth-series-retinol-skinchemists-serum-contorno-olhos",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2895
-    },
-    {
       "url": "https://www.druni.pt/youth-series-retinol-skinchemists-serum-facial",
       "lastmod": "2026-12-15T04:08:02+00:00",
       "priority": 1,
@@ -124198,24 +123730,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2055
-    },
-    {
-      "url": "https://www.druni.pt/youth-series-sangre-dragon-skinchemists-serum-pele-sensivel",
-      "lastmod": "2026-12-15T04:08:02+00:00",
-      "priority": 1,
-      "slug": "youth-series-sangre-dragon-skinchemists-serum-pele-sensivel",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 1911
-    },
-    {
-      "url": "https://www.druni.pt/youth-series-skinchemists-pacote-acido-hialuronico",
-      "lastmod": "2026-12-15T04:12:24+00:00",
-      "priority": 1,
-      "slug": "youth-series-skinchemists-pacote-acido-hialuronico",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 1701
     },
     {
       "url": "https://www.druni.pt/youth-series-skinchemists-pacote-retinol-dia-e-noite",
@@ -124262,15 +123776,6 @@
       "latency_ms": 2173
     },
     {
-      "url": "https://www.druni.pt/youthful-radiance-edelweiss-pomegranate-sheet-mask-himalaya-mascara-facial-anti-rugas",
-      "lastmod": "2026-12-15T04:09:10+00:00",
-      "priority": 1,
-      "slug": "youthful-radiance-edelweiss-pomegranate-sheet-mask-himalaya-mascara-facial-anti-rugas",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 1900
-    },
-    {
       "url": "https://www.druni.pt/youthtopia-refining-apple-origins-esfoliante-facial",
       "lastmod": "2026-12-15T04:14:58+00:00",
       "priority": 1,
@@ -124291,15 +123796,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 1909
-    },
-    {
-      "url": "https://www.druni.pt/ysatis-givenchy-eau-de-toilette-para-mulher",
-      "lastmod": "2026-12-15T04:17:20+00:00",
-      "priority": 1,
-      "slug": "ysatis-givenchy-eau-de-toilette-para-mulher",
-      "category": "fragrance",
-      "status": "no_jsonld",
-      "latency_ms": 1715
     },
     {
       "url": "https://www.druni.pt/yuja-niacin-some-by-mi-serum",
@@ -124346,24 +123842,6 @@
       "latency_ms": 3123
     },
     {
-      "url": "https://www.druni.pt/yum-me-coco-escada-bruma-para-corpo-cabelo",
-      "lastmod": "2026-12-15T04:18:52+00:00",
-      "priority": 1,
-      "slug": "yum-me-coco-escada-bruma-para-corpo-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 1709
-    },
-    {
-      "url": "https://www.druni.pt/yum-me-sunny-escada-eau-de-parfum-para-mulher",
-      "lastmod": "2026-12-15T04:17:17+00:00",
-      "priority": 1,
-      "slug": "yum-me-sunny-escada-eau-de-parfum-para-mulher",
-      "category": "fragrance",
-      "status": "no_jsonld",
-      "latency_ms": 1706
-    },
-    {
       "url": "https://www.druni.pt/yum-me-sunny-escada-nevoa-para-corpo-e-cabelo",
       "lastmod": "2026-12-15T04:18:52+00:00",
       "priority": 1,
@@ -124384,24 +123862,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2062
-    },
-    {
-      "url": "https://www.druni.pt/yum-yum-armaf-eau-de-parfum-para-mulher",
-      "lastmod": "2026-12-15T04:16:07+00:00",
-      "priority": 1,
-      "slug": "yum-yum-armaf-eau-de-parfum-para-mulher",
-      "category": "fragrance",
-      "status": "no_jsonld",
-      "latency_ms": 1706
-    },
-    {
-      "url": "https://www.druni.pt/yummy-martinelia-mascara-hidratante-infantil",
-      "lastmod": "2026-12-15T04:12:22+00:00",
-      "priority": 1,
-      "slug": "yummy-martinelia-mascara-hidratante-infantil",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 1691
     },
     {
       "url": "https://www.druni.pt/zadig-intense-zadig-voltaire-eau-de-parfum-intense-para-mulher",
@@ -124533,24 +123993,6 @@
       "latency_ms": 2278
     },
     {
-      "url": "https://www.druni.pt/zen-routine-face-primer-astra-makeup-base-alisadora-com-acido-hialuronico",
-      "lastmod": "2026-12-15T04:16:12+00:00",
-      "priority": 1,
-      "slug": "zen-routine-face-primer-astra-makeup-base-alisadora-com-acido-hialuronico",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 1695
-    },
-    {
-      "url": "https://www.druni.pt/zinc-mineral-bondi-sands-locao-corporal-spf-50",
-      "lastmod": "2026-12-15T04:15:47+00:00",
-      "priority": 1,
-      "slug": "zinc-mineral-bondi-sands-locao-corporal-spf-50",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 1699
-    },
-    {
       "url": "https://www.druni.pt/zinc-h4u-fortalece-cabelo-unhas-e-pele",
       "lastmod": "2026-12-15T04:09:11+00:00",
       "priority": 1,
@@ -124571,15 +124013,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2636
-    },
-    {
-      "url": "https://www.druni.pt/zincation-champu-anticaspa-isdin-champo-anticaspa-uso-frequente",
-      "lastmod": "2026-12-15T04:09:11+00:00",
-      "priority": 1,
-      "slug": "zincation-champu-anticaspa-isdin-champo-anticaspa-uso-frequente",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 1729
     },
     {
       "url": "https://www.druni.pt/zitcare-aha-bha-pha-revox-serum-facial",
@@ -124736,13 +124169,850 @@
       "latency_ms": 2379
     },
     {
+      "url": "https://www.druni.pt/jabon-de-manos-leche-y-melon-dicora-dispenser-hidratante",
+      "lastmod": "2026-12-15T13:39:21+00:00",
+      "priority": 1,
+      "slug": "jabon-de-manos-leche-y-melon-dicora-dispenser-hidratante",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:15:57.810Z",
+      "name": "Jabón De Manos Leche Y Melón",
+      "brand": "DICORA",
+      "ean": "8410262902257",
+      "description": "Descubra o Sabonete para mãos Dicora Urban Fit com Vitamina A, ideal para o cuidado diário da sua pele. Enriquecido com os benefícios da vitamina A, este sabonete limpa e nutre profundamente, proporcionando suavidade e proteção para suas mãos. Sua fórmula combina extratos naturais de melão e leite, ",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/3/1376618.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 1.99,
+      "previous_price": null,
+      "_price_source": "dom",
+      "_jsonld_price": 1.99,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2454
+    },
+    {
+      "url": "https://www.druni.pt/jabon-de-manos-aguacate-y-mango-dicora-dosificador-hidratante",
+      "lastmod": "2026-12-15T13:39:21+00:00",
+      "priority": 1,
+      "slug": "jabon-de-manos-aguacate-y-mango-dicora-dosificador-hidratante",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:15:58.548Z",
+      "name": "Jabón De Manos Aguacate Y Mango",
+      "brand": "DICORA",
+      "ean": "8410262902288",
+      "description": "Hidrate e proteja suas mãos com o Sabonete para mãos Dicora Urban Fit com Vitamina E, ideal para uma limpeza suave e nutritiva. Enriquecido com vitamina E, este sabonete oferece uma potente ação antioxidante que combate os sinais de envelhecimento, deixando a pele macia e flexível. Os extratos natur",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/3/1376621.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 1.99,
+      "previous_price": null,
+      "_price_source": "dom",
+      "_jsonld_price": 1.99,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 3179
+    },
+    {
+      "url": "https://www.druni.pt/jabon-de-manos-almendras-dicora-dosador-hidratante",
+      "lastmod": "2026-12-15T13:39:21+00:00",
+      "priority": 1,
+      "slug": "jabon-de-manos-almendras-dicora-dosador-hidratante",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:15:58.711Z",
+      "name": "Jabón De Manos Almendras",
+      "brand": "DICORA",
+      "ean": "8410262902264",
+      "description": "Cuide e revitaliza suas mãos com o Sabonete para mãos Dicora Urban Fit com Vitamina B, projetado para uma limpeza profunda e nutritiva. Graças à sua fórmula enriquecida com vitamina B, este sabonete hidrata e suaviza a pele, protegendo-a dos danos diários. Os extratos naturais de amêndoas e nozes of",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/3/1376619.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 1.99,
+      "previous_price": null,
+      "_price_source": "dom",
+      "_jsonld_price": 1.99,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 3349
+    },
+    {
+      "url": "https://www.druni.pt/jabon-de-manos-melocoton-dicora-dosificador-citrico-hidratante",
+      "lastmod": "2026-12-15T13:39:21+00:00",
+      "priority": 1,
+      "slug": "jabon-de-manos-melocoton-dicora-dosificador-citrico-hidratante",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:02.113Z",
+      "name": "Jabón De Manos Melocotón",
+      "brand": "DICORA",
+      "ean": "8410262902271",
+      "description": "Revitalize e refresque suas mãos com o Sabonete para mãos Dicora Urban Fit com Vitamina C, perfeito para uma limpeza energizante. Sua fórmula rica em vitamina C oferece uma ação antioxidante que ajuda a proteger e regenerar a pele, deixando-a suave e luminosa. Além disso, é enriquecido com extratos ",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/3/1376620.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 1.99,
+      "previous_price": null,
+      "_price_source": "dom",
+      "_jsonld_price": 1.99,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2837
+    },
+    {
+      "url": "https://www.druni.pt/marcas/acqua-di-parma/colonia",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/acqua-di-parma/colonia",
+      "category": "fragrance",
+      "status": "no_jsonld",
+      "latency_ms": 2993
+    },
+    {
+      "url": "https://www.druni.pt/marcas/acqua-di-parma/colonia-club",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/acqua-di-parma/colonia-club",
+      "category": "fragrance",
+      "status": "no_jsonld",
+      "latency_ms": 2804
+    },
+    {
+      "url": "https://www.druni.pt/marcas/acqua-di-parma/colonia-essenza",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/acqua-di-parma/colonia-essenza",
+      "category": "fragrance",
+      "status": "no_jsonld",
+      "latency_ms": 2557
+    },
+    {
+      "url": "https://www.druni.pt/marcas/acqua-di-parma/colonia-futura",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/acqua-di-parma/colonia-futura",
+      "category": "fragrance",
+      "status": "no_jsonld",
+      "latency_ms": 2699
+    },
+    {
+      "url": "https://www.druni.pt/marcas/acqua-di-parma/colonia-intensa",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/acqua-di-parma/colonia-intensa",
+      "category": "fragrance",
+      "status": "no_jsonld",
+      "latency_ms": 2743
+    },
+    {
+      "url": "https://www.druni.pt/marcas/acqua-di-parma/colonia-pura",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/acqua-di-parma/colonia-pura",
+      "category": "fragrance",
+      "status": "no_jsonld",
+      "latency_ms": 2613
+    },
+    {
+      "url": "https://www.druni.pt/marcas/beauty-of-joseon/solares",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/beauty-of-joseon/solares",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2217
+    },
+    {
+      "url": "https://www.druni.pt/marcas/bella-aurora/b7-antimanchas",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/bella-aurora/b7-antimanchas",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2200
+    },
+    {
+      "url": "https://www.druni.pt/marcas/bella-aurora/proteccion-solar",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/bella-aurora/proteccion-solar",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2866
+    },
+    {
+      "url": "https://www.druni.pt/marcas/la-roche-posay/cicaplast",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/la-roche-posay/cicaplast",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2397
+    },
+    {
+      "url": "https://www.druni.pt/marcas/la-roche-posay/anthelios",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/la-roche-posay/anthelios",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 3695
+    },
+    {
+      "url": "https://www.druni.pt/marcas/la-roche-posay/effaclar",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/la-roche-posay/effaclar",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2553
+    },
+    {
+      "url": "https://www.druni.pt/marcas/la-roche-posay/hyalu-b5",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/la-roche-posay/hyalu-b5",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2351
+    },
+    {
+      "url": "https://www.druni.pt/marcas/la-roche-posay/vitamina-c",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/la-roche-posay/vitamina-c",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2405
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/absolut-repair-molecular",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/absolut-repair-molecular",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2097
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/absolut-repair",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/absolut-repair",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2939
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/aminexil-advanced",
+      "lastmod": "2026-06-19T12:15:12+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/aminexil-advanced",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2841
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/chroma-creme",
+      "lastmod": "2026-11-18T10:42:19+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/chroma-creme",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2844
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/curl-expression",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/curl-expression",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3483
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/keratin-alpha-sleek",
+      "lastmod": "2026-11-18T10:42:19+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/keratin-alpha-sleek",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2787
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/liss-unlimited",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/liss-unlimited",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2830
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/metal-detox",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/metal-detox",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2778
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/pro-longer",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/pro-longer",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3399
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/scalp-advanced",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/scalp-advanced",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2805
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/serioxyl-x",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/serioxyl-x",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2651
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/tecni-art",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/tecni-art",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2552
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/vitamino-color",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/vitamino-color",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2741
+    },
+    {
+      "url": "https://www.druni.pt/marcas/loreal-professionnel/vitamino-color-spectrum",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/loreal-professionnel/vitamino-color-spectrum",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2831
+    },
+    {
+      "url": "https://www.druni.pt/marcas/redken/acidic-bonding-concentrate",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/redken/acidic-bonding-concentrate",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3010
+    },
+    {
+      "url": "https://www.druni.pt/marcas/redken/acidic-color-gloss",
+      "lastmod": "2025-07-18T10:05:16+00:00",
+      "priority": 1,
+      "slug": "marcas/redken/acidic-color-gloss",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2778
+    },
+    {
+      "url": "https://www.druni.pt/marcas/redken/all-soft-mega-curls",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/redken/all-soft-mega-curls",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2721
+    },
+    {
+      "url": "https://www.druni.pt/marcas/redken/blondage-high-bright",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/redken/blondage-high-bright",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2766
+    },
+    {
+      "url": "https://www.druni.pt/marcas/redken/color-extend-blondage",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/redken/color-extend-blondage",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3227
+    },
+    {
+      "url": "https://www.druni.pt/marcas/redken/color-extend-magnetics",
+      "lastmod": "2026-12-15T13:21:04+00:00",
+      "priority": 1,
+      "slug": "marcas/redken/color-extend-magnetics",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3109
+    },
+    {
+      "url": "https://www.druni.pt/marcas/revolution-skincare/vitamina-c",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/revolution-skincare/vitamina-c",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2898
+    },
+    {
+      "url": "https://www.druni.pt/parafarmacia/protetor-solar/after-sun",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "parafarmacia/protetor-solar/after-sun",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2087
+    },
+    {
+      "url": "https://www.druni.pt/marcas/ziaja/vitamina-c-b3-niacinamida",
+      "lastmod": "2026-12-15T13:21:03+00:00",
+      "priority": 1,
+      "slug": "marcas/ziaja/vitamina-c-b3-niacinamida",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2939
+    },
+    {
+      "url": "https://www.druni.pt/solares/protetor-solar/com-cor",
+      "lastmod": "2024-05-30T12:53:36+00:00",
+      "priority": 1,
+      "slug": "solares/protetor-solar/com-cor",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 3510
+    },
+    {
+      "url": "https://www.druni.pt/solares/protetor-solar/fator-spf-20-a-25",
+      "lastmod": "2026-03-10T13:53:32+00:00",
+      "priority": 1,
+      "slug": "solares/protetor-solar/fator-spf-20-a-25",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2847
+    },
+    {
+      "url": "https://www.druni.pt/solares/protetor-solar/fator-spf-30-a-45",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "solares/protetor-solar/fator-spf-30-a-45",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2843
+    },
+    {
+      "url": "https://www.druni.pt/solares/protetor-solar/fator-spf-4-a-15",
+      "lastmod": "2024-11-05T16:39:10+00:00",
+      "priority": 1,
+      "slug": "solares/protetor-solar/fator-spf-4-a-15",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2269
+    },
+    {
+      "url": "https://www.druni.pt/solares/protetor-solar/fator-spf-50-a-100",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "solares/protetor-solar/fator-spf-50-a-100",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2647
+    },
+    {
+      "url": "https://www.druni.pt/solares/protetor-solar/pele-oleosa",
+      "lastmod": "2024-11-05T16:38:34+00:00",
+      "priority": 1,
+      "slug": "solares/protetor-solar/pele-oleosa",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 3097
+    },
+    {
+      "url": "https://www.druni.pt/young-skin-aqua-code-water-esence-lirene-serum-hidratante-facial",
+      "lastmod": "2026-12-15T04:19:13+00:00",
+      "priority": 1,
+      "slug": "young-skin-aqua-code-water-esence-lirene-serum-hidratante-facial",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:43.171Z",
+      "name": "Young Skin Aqua Code Water Esence",
+      "brand": "LIRENE",
+      "ean": "5900717102613",
+      "description": "Essência aquosa intensamente hidratante. Sua fórmula leve é absorvida instantaneamente e hidrata intensamente, reduzindo as rugas.",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1480214.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 7.99,
+      "previous_price": null,
+      "_price_source": "dom",
+      "_jsonld_price": 7.99,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2362
+    },
+    {
+      "url": "https://www.druni.pt/young-skin-biomimetic-protective-lirene-creme-protetora-spf-20",
+      "lastmod": "2026-12-15T04:19:06+00:00",
+      "priority": 1,
+      "slug": "young-skin-biomimetic-protective-lirene-creme-protetora-spf-20",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:44.172Z",
+      "name": "Young Skin Biomimetic Protective",
+      "brand": "LIRENE",
+      "ean": "5900717102019",
+      "description": "Creme protetora biomimética SPF 20 criada para pele jovem que precisa de hidratação, regulação da produção de sebo e suporte da barreira protetora. A fórmula ultraleve e não comedogênica é absorvida rapidamente, tornando-a uma excelente base para maquiagem.",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1480211.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 7.99,
+      "previous_price": null,
+      "_price_source": "dom",
+      "_jsonld_price": 7.99,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2158
+    },
+    {
+      "url": "https://www.druni.pt/your-adventure-elite-eau-de-parfum-para-homem",
+      "lastmod": "2026-12-15T04:16:20+00:00",
+      "priority": 1,
+      "slug": "your-adventure-elite-eau-de-parfum-para-homem",
+      "category": "fragrance",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:44.810Z",
+      "name": "Your Adventure",
+      "brand": "ELITE",
+      "ean": "8424730039222",
+      "description": "Your Adventure é uma fragrância da família frutal que se destaca por sua frescura e vitalidade. Sua composição começa com uma saída cítrica de limão, seguida por um coração suave e relaxante de lavanda, e culmina com um fundo quente e amadeirado de cedro.",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1448769.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 12.95,
+      "previous_price": null,
+      "_price_source": "dom",
+      "_jsonld_price": 12.95,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2153
+    },
+    {
+      "url": "https://www.druni.pt/youth-series-retinol-skinchemists-serum-contorno-olhos",
+      "lastmod": "2026-12-15T04:08:02+00:00",
+      "priority": 1,
+      "slug": "youth-series-retinol-skinchemists-serum-contorno-olhos",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:47.452Z",
+      "name": "Youth Series Retinol",
+      "brand": "SKINCHEMISTS",
+      "ean": "5060881920434",
+      "description": "Especialmente formulado para a delicada pele ao redor da área dos olhos, nosso soro de olhos com retinol tem como objetivo combater o inchaço, as linhas finas e as rugas, assim como construir uma barreira protetora contra os agressores da pele. A formulação de ativos chave à base de plantas, incluin",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1461972.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 9.95,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 9.95,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2891
+    },
+    {
+      "url": "https://www.druni.pt/youth-series-sangre-dragon-skinchemists-serum-pele-sensivel",
+      "lastmod": "2026-12-15T04:08:02+00:00",
+      "priority": 1,
+      "slug": "youth-series-sangre-dragon-skinchemists-serum-pele-sensivel",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:48.299Z",
+      "name": "Youth Series Sangre De Dragón",
+      "brand": "SKINCHEMISTS",
+      "ean": "5060881926054",
+      "description": "Nosso Serum Peles Sensíveis com Óleo de Sangue de Dragão a 5%, Centella Asiática a 3% e Óleo de Prímula a 1%, é um poderoso coquetel de ingredientes. Seu objetivo é proporcionar uma esfoliação suave, uniformizar a tez da pele e acalmar a pele sensível.",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1461980.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 9.95,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 9.95,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2667
+    },
+    {
+      "url": "https://www.druni.pt/youth-series-skinchemists-pacote-acido-hialuronico",
+      "lastmod": "2026-12-15T04:12:24+00:00",
+      "priority": 1,
+      "slug": "youth-series-skinchemists-pacote-acido-hialuronico",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:49.461Z",
+      "name": "Youth Series",
+      "brand": "SKINCHEMISTS",
+      "ean": "5060881927112",
+      "description": "Irradie juventude adicionando nossa Máscara de Ácido Hialurônico à sua rotina semanal. O Ácido Hialurônico é um ingrediente mundialmente conhecido que ajuda a combater a deshidratação, a reter a umidade, a desinflamar e a preencher a pele. É higroscópico, o que significa que extrai a umidade do seu ",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1465633.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 17.99,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 17.99,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2852
+    },
+    {
+      "url": "https://www.druni.pt/youthful-radiance-edelweiss-pomegranate-sheet-mask-himalaya-mascara-facial-anti-rugas",
+      "lastmod": "2026-12-15T04:09:10+00:00",
+      "priority": 1,
+      "slug": "youthful-radiance-edelweiss-pomegranate-sheet-mask-himalaya-mascara-facial-anti-rugas",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:50.979Z",
+      "name": "Youthful Radiance Edelweiss & Pomegranate Sheet Mask",
+      "brand": "HIMALAYA",
+      "ean": "4895175201217",
+      "description": "Feita 100% de algodão, a Sheet Mask Juventude Resplandecente de Edelweiss & Romã do Himalaia é ultra suave e cobre perfeitamente seu rosto como uma segunda pele 1 máscara = 1 semana de soro hidratante 100% Algodão Enriquecida com ácido hialurônico natural. Redução visível de linhas de expressão e ru",
+      "image_url": "https://www.druni.pt/media/catalog/product/5/0/5033322.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 1.99,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 1.99,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2175
+    },
+    {
+      "url": "https://www.druni.pt/ysatis-givenchy-eau-de-toilette-para-mulher",
+      "lastmod": "2026-12-15T04:17:20+00:00",
+      "priority": 1,
+      "slug": "ysatis-givenchy-eau-de-toilette-para-mulher",
+      "category": "fragrance",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:52.703Z",
+      "name": "Ysatis",
+      "brand": "GIVENCHY",
+      "ean": "3274872432918",
+      "description": "Ysatis Eau de Toilette é um tributo divino à feminilidade. Combinando os nomes de Yseult e Isis, Ysatis é metade mulher, metade deusa. Este misterioso Eau de Toilette abre-se com as notas radiantes da Essência de Mandarina da Sicília, seguido de um Bouquet Floral Branco. As notas de fundo acariciam ",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/7/1709459.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 79.95,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 79.95,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2923
+    },
+    {
+      "url": "https://www.druni.pt/yum-me-coco-escada-bruma-para-corpo-cabelo",
+      "lastmod": "2026-12-15T04:18:52+00:00",
+      "priority": 1,
+      "slug": "yum-me-coco-escada-bruma-para-corpo-cabelo",
+      "category": "haircare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:53.893Z",
+      "name": "Yum Me Coco",
+      "brand": "ESCADA",
+      "ean": "3616307113243",
+      "description": "A bruma capilar e corporal Escada Yum Me! Coco explora os prazeres do universo Yum Me! através de uma fragrância gourmand fresca. O coco tropical abre o perfume com uma suavidade e uma doçura realmente apetecíveis, enquanto o almíscar fresco adiciona profundidade e sensualidade, criando uma trilha s",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/7/1709725.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 21.95,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 21.95,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2857
+    },
+    {
+      "url": "https://www.druni.pt/yum-me-sunny-escada-eau-de-parfum-para-mulher",
+      "lastmod": "2026-12-15T04:17:17+00:00",
+      "priority": 1,
+      "slug": "yum-me-sunny-escada-eau-de-parfum-para-mulher",
+      "category": "fragrance",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:54.607Z",
+      "name": "Yum Me Sunny",
+      "brand": "ESCADA",
+      "ean": null,
+      "description": "Apresentamos o novo Yum Me Sunny Eau de Parfum de Escada, que celebra a feminilidade extrovertida e te convida a viver com ousadia e a desfrutar sem remorsos. Esta fragrância gourmand é deliciosamente radiante e captura a alegria de viver a todo color. Abre-se com uma suculenta fruta da paixão, edif",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/0/10566.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 29.95,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 29.95,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [
+        {
+          "volume_ml": 30,
+          "unit": "ml",
+          "price": 29.95,
+          "url": null
+        },
+        {
+          "volume_ml": 50,
+          "unit": "ml",
+          "price": 38.95,
+          "url": null
+        },
+        {
+          "volume_ml": 100,
+          "unit": "ml",
+          "price": 49.95,
+          "url": null
+        }
+      ],
+      "latency_ms": 2292
+    },
+    {
+      "url": "https://www.druni.pt/yum-yum-armaf-eau-de-parfum-para-mulher",
+      "lastmod": "2026-12-15T04:16:07+00:00",
+      "priority": 1,
+      "slug": "yum-yum-armaf-eau-de-parfum-para-mulher",
+      "category": "fragrance",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:57.339Z",
+      "name": "Yum Yum",
+      "brand": "ARMAF",
+      "ean": "6295199800959",
+      "description": "Yum Yum de Armaf é uma encantadora Eau de Parfum criada exclusivamente para mulheres. Combina perfeitamente notas frutais vibrantes com flores delicadas, oferecendo uma experiência olfativa doce e sofisticada. Pertencente à família olfativa Floral Frutal, Yum Yum abre com uma explosão de bergamota, ",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/7/1709165.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 34.95,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 34.95,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 3380
+    },
+    {
+      "url": "https://www.druni.pt/zen-routine-face-primer-astra-makeup-base-alisadora-com-acido-hialuronico",
+      "lastmod": "2026-12-15T04:16:12+00:00",
+      "priority": 1,
+      "slug": "zen-routine-face-primer-astra-makeup-base-alisadora-com-acido-hialuronico",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:57.991Z",
+      "name": "Zen Routine Face Primer",
+      "brand": "ASTRA MAKEUP",
+      "ean": "8055510087449",
+      "description": "Zen Routine Face Primer Smoothing Effect é uma base de maquiagem aperfeiçoadora e alisadora. Uma preciosa camada transparente com um delicado aroma a aloe vera que, como um tratamento de beleza, realça a tez alisando a pele do rosto, atenuando a visibilidade de poros dilatados, rugas e linhas de exp",
+      "image_url": "https://www.druni.pt/media/catalog/product/2/6/2618289.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 5.5,
+      "previous_price": null,
+      "_price_source": "dom",
+      "_jsonld_price": 5.5,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2281
+    },
+    {
+      "url": "https://www.druni.pt/yummy-martinelia-mascara-hidratante-infantil",
+      "lastmod": "2026-12-15T04:12:22+00:00",
+      "priority": 1,
+      "slug": "yummy-martinelia-mascara-hidratante-infantil",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:16:58.388Z",
+      "name": "Yummy",
+      "brand": "MARTINELIA",
+      "ean": "8436591920410",
+      "description": "Máscara hidratante infantil com cara de gato. Indicada para crianças de 8 a 12 anos. Monodose.",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1465540.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 1.5,
+      "previous_price": null,
+      "_price_source": "dom",
+      "_jsonld_price": 1.5,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2974
+    },
+    {
+      "url": "https://www.druni.pt/zinc-mineral-bondi-sands-locao-corporal-spf-50",
+      "lastmod": "2026-12-15T04:15:47+00:00",
+      "priority": 1,
+      "slug": "zinc-mineral-bondi-sands-locao-corporal-spf-50",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:17:01.911Z",
+      "name": "Zinc Mineral",
+      "brand": "BONDI SANDS",
+      "ean": "0810020173420",
+      "description": "Desfrute de um dia ensolarado ao estilo Bondi Sands com nossa loção corporal Zinc Mineral SPF 50+. Esta loção corporal leve e pouco irritante, que proporciona proteção contra os raios UVA e UVB, foi formulada com zinco para atuar como uma barreira física contra o sol e, ao mesmo tempo, oferece um ac",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1468130.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 19.99,
+      "previous_price": null,
+      "_price_source": "dom",
+      "_jsonld_price": 19.99,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2750
+    },
+    {
+      "url": "https://www.druni.pt/zincation-champu-anticaspa-isdin-champo-anticaspa-uso-frequente",
+      "lastmod": "2026-12-15T04:09:11+00:00",
+      "priority": 1,
+      "slug": "zincation-champu-anticaspa-isdin-champo-anticaspa-uso-frequente",
+      "category": "haircare",
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:17:02.518Z",
+      "name": "Zincation Champú Anticaspa",
+      "brand": "ISDIN",
+      "ean": "8470001983251",
+      "description": "Isdin Zincation champô anticaspa é um champô de uso frequente que ajuda a eliminar a caspa visível. Formulado com piritiona de zinco que é um antifúngico com uma eficácia demonstrada em numerosos estudos clínicos para ajudar no tratamento da caspa. Com ingredientes suavizantes, protetores e condicio",
+      "image_url": "https://www.druni.pt/media/catalog/product/5/7/5794678.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 16.95,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 16.95,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 3244
+    },
+    {
       "url": "https://www.druni.pt/zone-instant-beauty-boosting-essence-dr-irena-eris-essencia-hidratante",
       "lastmod": "2026-12-15T04:08:44+00:00",
       "priority": 1,
       "slug": "zone-instant-beauty-boosting-essence-dr-irena-eris-essencia-hidratante",
       "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 1694
+      "status": "ok",
+      "scraped_at": "2026-12-17T02:17:03.261Z",
+      "name": "Zone Instant Beauty Boosting Essence",
+      "brand": "DR IRENA ERIS",
+      "ean": "5900717590519",
+      "description": "Zone Instant Beauty Boosting Essence de Dr. Irena Eris Esta Essência Suavizante e Hidratante é o primeiro passo no cuidado para a melhoria imediata da aparência e do estado da pele. Uma essência ultraleve que hidrata e suaviza a pele instantaneamente, uniformiza o tom e recupera a energia e o brilho",
+      "image_url": "https://www.druni.pt/media/catalog/product/3/0/3000099.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 35,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 35,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 3125
     }
   ]
 }
