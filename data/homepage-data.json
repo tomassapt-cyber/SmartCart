@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T09:19:11.382Z",
-  "seed_total_products": 107121,
+  "generated_at": "2026-12-18T11:07:06.229Z",
+  "seed_total_products": 107137,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -48,9 +48,9 @@
       "brand": "Bioderma",
       "image_url": "https://assets.atida.com/transform/915a1e61-d5e3-4d09-86a9-7b438830bb19/Bioderma-Atoderm-Crema-de-Manos-50-ml",
       "best_price": 3.79,
-      "best_store": "Atida | Mifarma PT",
-      "best_store_slug": "atida",
-      "best_url": "https://www.atida.com/pt-pt/bioderma-atoderm-creme-de-maos-50ml"
+      "best_store": "Farmaciasdirect",
+      "best_store_slug": "farmaciasdirect",
+      "best_url": "https://www.farmaciasdirect.pt/products/creme-de-maos-bioderma-atoderm-50-ml"
     }
   ],
   "bestsellers": [
@@ -248,11 +248,11 @@
     },
     {
       "name": "Avène",
-      "products": 833
+      "products": 835
     },
     {
       "name": "Isdin",
-      "products": 827
+      "products": 828
     },
     {
       "name": "Nivea",
