@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-18T14:21:41.202Z",
+  "scraped_at": "2026-12-18T18:42:08.095Z",
   "source": "/home/runner/work/SmartCart/SmartCart/data/catalog/druni-urls.json",
   "in_progress": false,
   "stats": {
@@ -38168,123 +38168,6 @@
       "latency_ms": 2232
     },
     {
-      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/alisadores-cabelo",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/cabeleireiro-profissional/alisadores-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2211
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/modeladores-cabelo",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/cabeleireiro-profissional/modeladores-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2197
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/utensilios-electricos",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/cabeleireiro-profissional/utensilios-electricos",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2277
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/secadores-cabelo",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/cabeleireiro-profissional/secadores-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2531
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/condicionadores/sem-sulfatos-ou-silicones",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/condicionadores/sem-sulfatos-ou-silicones",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2736
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/mascaras/cabelo-fino-volume",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/mascaras/cabelo-fino-volume",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2673
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/shampoos/cabelo-fino-volume",
-      "lastmod": "2026-03-10T13:53:33+00:00",
-      "priority": 1,
-      "slug": "cabelo/shampoos/cabelo-fino-volume",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3071
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-cacheado",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-cacheado",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2752
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-danificado",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-danificado",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2894
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-fino-volume",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-fino-volume",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2909
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-seco",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-seco",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3058
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-tingido",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-tingido",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2253
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/pelo-normal",
-      "lastmod": "2026-03-10T13:53:33+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/pelo-normal",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2848
-    },
-    {
       "url": "https://www.druni.pt/cacao-sense-elifexir-gel-esfoliante-redutor",
       "lastmod": "2026-12-16T04:12:57+00:00",
       "priority": 1,
@@ -40822,15 +40705,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2707
-    },
-    {
-      "url": "https://www.druni.pt/carolina-herrera-collector-good-girl-edp-80-ml-carolina-herrera-eau-de-parfum",
-      "lastmod": "2026-12-16T04:23:01+00:00",
-      "priority": 1,
-      "slug": "carolina-herrera-collector-good-girl-edp-80-ml-carolina-herrera-eau-de-parfum",
-      "category": "fragrance",
-      "status": "no_jsonld",
-      "latency_ms": 2132
     },
     {
       "url": "https://www.druni.pt/casablanca-swiss-arabian-eau-de-parfum-unissex",
@@ -51512,24 +51386,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2941
-    },
-    {
-      "url": "https://www.druni.pt/clean-it-zero-hidratacion-discos-tonico-banila-tratamento-pele-seca",
-      "lastmod": "2026-12-16T04:22:23+00:00",
-      "priority": 1,
-      "slug": "clean-it-zero-hidratacion-discos-tonico-banila-tratamento-pele-seca",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2168
-    },
-    {
-      "url": "https://www.druni.pt/clean-it-zero-peeling-discos-tonico-banila-esfoliante-suave-facial",
-      "lastmod": "2026-12-16T04:22:23+00:00",
-      "priority": 1,
-      "slug": "clean-it-zero-peeling-discos-tonico-banila-esfoliante-suave-facial",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2655
     },
     {
       "url": "https://www.druni.pt/clean-up-energizing-citric-scrub-anne-moller-esfoliante-citrico-energizante",
@@ -82701,15 +82557,6 @@
       "latency_ms": 2840
     },
     {
-      "url": "https://www.druni.pt/ecologico/cabelo-natural/pentes-y-escovas",
-      "lastmod": "2026-07-15T14:21:29+00:00",
-      "priority": 1,
-      "slug": "ecologico/cabelo-natural/pentes-y-escovas",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2319
-    },
-    {
       "url": "https://www.druni.pt/eco-line-guante-exfoliacion-bcs-body-care-luva-esfoliante-banho-e-chuveiro",
       "lastmod": "2026-12-16T04:12:50+00:00",
       "priority": 1,
@@ -82730,15 +82577,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 3585
-    },
-    {
-      "url": "https://www.druni.pt/ecologico/protetor-solar/after-sun",
-      "lastmod": "2026-03-10T13:53:32+00:00",
-      "priority": 1,
-      "slug": "ecologico/protetor-solar/after-sun",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2725
     },
     {
       "url": "https://www.druni.pt/ecran-aftersun-leche-hidratante-reparadora-ecran-leite-hidratante-reparador",
@@ -100087,15 +99925,6 @@
       "latency_ms": 2600
     },
     {
-      "url": "https://www.druni.pt/formato-viagem/mini-cabelo",
-      "lastmod": "2026-03-10T13:53:32+00:00",
-      "priority": 1,
-      "slug": "formato-viagem/mini-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2861
-    },
-    {
       "url": "https://www.druni.pt/fortalecedor-raices-pantene-tratamento-capilar",
       "lastmod": "2026-12-16T04:16:28+00:00",
       "priority": 1,
@@ -113377,24 +113206,6 @@
       "latency_ms": 2964
     },
     {
-      "url": "https://www.druni.pt/hello-sunny-aqua-esencia-solar-spf50-banila-protetor-solar-facial",
-      "lastmod": "2026-12-16T04:22:23+00:00",
-      "priority": 1,
-      "slug": "hello-sunny-aqua-esencia-solar-spf50-banila-protetor-solar-facial",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2712
-    },
-    {
-      "url": "https://www.druni.pt/hello-sunny-stick-solar-spf50-banila-protetor-solar-facial",
-      "lastmod": "2026-12-16T04:22:23+00:00",
-      "priority": 1,
-      "slug": "hello-sunny-stick-solar-spf50-banila-protetor-solar-facial",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 3144
-    },
-    {
       "url": "https://www.druni.pt/her-confession-lattafa-eau-de-parfum-para-mulher",
       "lastmod": "2026-12-16T04:20:50+00:00",
       "priority": 1,
@@ -114819,15 +114630,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2661
-    },
-    {
-      "url": "https://www.druni.pt/homen/cosmetica/cosmetica-hidratante-old",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "homen/cosmetica/cosmetica-hidratante-old",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2191
     },
     {
       "url": "https://www.druni.pt/homme-24h-hydrating-face-cream-refill-rituals-recarga-gel-creme-hidratante",
@@ -125215,6 +125017,204 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2799
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/modeladores-cabelo",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/cabeleireiro-profissional/modeladores-cabelo",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3560
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/secadores-cabelo",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/cabeleireiro-profissional/secadores-cabelo",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3652
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/alisadores-cabelo",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/cabeleireiro-profissional/alisadores-cabelo",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3683
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/utensilios-electricos",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/cabeleireiro-profissional/utensilios-electricos",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3069
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/condicionadores/sem-sulfatos-ou-silicones",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/condicionadores/sem-sulfatos-ou-silicones",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2975
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/mascaras/cabelo-fino-volume",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/mascaras/cabelo-fino-volume",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3242
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-cacheado",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-cacheado",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3027
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/shampoos/cabelo-fino-volume",
+      "lastmod": "2026-03-10T13:53:33+00:00",
+      "priority": 1,
+      "slug": "cabelo/shampoos/cabelo-fino-volume",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3241
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-danificado",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-danificado",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3326
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-fino-volume",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-fino-volume",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2749
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-seco",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-seco",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2933
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-tingido",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-tingido",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3054
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/pelo-normal",
+      "lastmod": "2026-03-10T13:53:33+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/pelo-normal",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2773
+    },
+    {
+      "url": "https://www.druni.pt/carolina-herrera-collector-good-girl-edp-80-ml-carolina-herrera-eau-de-parfum",
+      "lastmod": "2026-12-16T04:23:01+00:00",
+      "priority": 1,
+      "slug": "carolina-herrera-collector-good-girl-edp-80-ml-carolina-herrera-eau-de-parfum",
+      "category": "fragrance",
+      "status": "no_jsonld",
+      "latency_ms": 3134
+    },
+    {
+      "url": "https://www.druni.pt/clean-it-zero-hidratacion-discos-tonico-banila-tratamento-pele-seca",
+      "lastmod": "2026-12-16T04:22:23+00:00",
+      "priority": 1,
+      "slug": "clean-it-zero-hidratacion-discos-tonico-banila-tratamento-pele-seca",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 3151
+    },
+    {
+      "url": "https://www.druni.pt/clean-it-zero-peeling-discos-tonico-banila-esfoliante-suave-facial",
+      "lastmod": "2026-12-16T04:22:23+00:00",
+      "priority": 1,
+      "slug": "clean-it-zero-peeling-discos-tonico-banila-esfoliante-suave-facial",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2158
+    },
+    {
+      "url": "https://www.druni.pt/ecologico/cabelo-natural/pentes-y-escovas",
+      "lastmod": "2026-07-15T14:21:29+00:00",
+      "priority": 1,
+      "slug": "ecologico/cabelo-natural/pentes-y-escovas",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3057
+    },
+    {
+      "url": "https://www.druni.pt/ecologico/protetor-solar/after-sun",
+      "lastmod": "2026-03-10T13:53:32+00:00",
+      "priority": 1,
+      "slug": "ecologico/protetor-solar/after-sun",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 3435
+    },
+    {
+      "url": "https://www.druni.pt/formato-viagem/mini-cabelo",
+      "lastmod": "2026-03-10T13:53:32+00:00",
+      "priority": 1,
+      "slug": "formato-viagem/mini-cabelo",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3477
+    },
+    {
+      "url": "https://www.druni.pt/hello-sunny-aqua-esencia-solar-spf50-banila-protetor-solar-facial",
+      "lastmod": "2026-12-16T04:22:23+00:00",
+      "priority": 1,
+      "slug": "hello-sunny-aqua-esencia-solar-spf50-banila-protetor-solar-facial",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2752
+    },
+    {
+      "url": "https://www.druni.pt/hello-sunny-stick-solar-spf50-banila-protetor-solar-facial",
+      "lastmod": "2026-12-16T04:22:23+00:00",
+      "priority": 1,
+      "slug": "hello-sunny-stick-solar-spf50-banila-protetor-solar-facial",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2695
+    },
+    {
+      "url": "https://www.druni.pt/homen/cosmetica/cosmetica-hidratante-old",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "homen/cosmetica/cosmetica-hidratante-old",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2722
     }
   ]
 }
