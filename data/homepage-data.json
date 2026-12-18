@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T11:34:47.416Z",
-  "seed_total_products": 106998,
+  "generated_at": "2026-12-18T09:19:11.382Z",
+  "seed_total_products": 107121,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -121,10 +121,10 @@
       "name": "Neutrogena Collagen Bank Coffret Creme SPF + Oferta Creme de Olhos",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/8/68ec01e3918c0_Neutrogenacollagenbankcoffretcremeofertaolhos_1.png",
-      "best_price": 16.84,
-      "best_store": "Sofarma",
-      "best_store_slug": "sofarma",
-      "best_url": "https://www.sofarma.com/pt/beleza/neutrogena-collagen-bank-creme-+-collagen-bank-olhos-coffret_p85891.html"
+      "best_price": 16.36,
+      "best_store": "WOWFARMA",
+      "best_store_slug": "wowfarma",
+      "best_url": "https://www.wowfarma.pt/neutrogena-collagenbankcrspf30-gelcrolh"
     },
     {
       "ean": "8431567752002",
@@ -159,34 +159,6 @@
   ],
   "em_alta": [
     {
-      "ean": "3600531679699",
-      "name": "Maybelline Tattoo Gel Liner Lápis de Olhos de Longa Duração Tealtini Metalic",
-      "brand": "Maybelline",
-      "image_url": "https://aveirofarma.pt/image/cache/catalog/products/maybelline/3600531679699_0-800x800.jpg",
-      "best_price": 3.79,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/maybelline-new-york-eyeliner-tattoo-liner-111062.html#variant-0MO26396",
-      "previous_price": 6.75,
-      "discount_pct": 44,
-      "dropped_day": 20804,
-      "verified_live": true
-    },
-    {
-      "ean": "3600531687175",
-      "name": "Maybelline Tattoo Gel Liner Lápis de Olhos de Longa Duração Ultra Pink",
-      "brand": "Maybelline",
-      "image_url": "https://aveirofarma.pt/image/cache/catalog/products/maybelline/3600531687175_0-800x800.jpg",
-      "best_price": 3.79,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/maybelline-new-york-eyeliner-tattoo-liner-111062.html#variant-0MO26217",
-      "previous_price": 6.75,
-      "discount_pct": 44,
-      "dropped_day": 20804,
-      "verified_live": true
-    },
-    {
       "ean": "8437021807080",
       "name": "Olistic Women Solução Bebível",
       "brand": "Olistic",
@@ -215,6 +187,20 @@
       "verified_live": true
     },
     {
+      "ean": "8721317739378",
+      "name": "Sérum Corporal Overnight Radiance",
+      "brand": "Vaseline",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/5/1560673.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "best_price": 5.14,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/vaseline-gluta-hya-serum-corporal-overnight-radiance-129643.html",
+      "previous_price": 7.95,
+      "discount_pct": 35,
+      "dropped_day": 20805,
+      "verified_live": true
+    },
+    {
       "ean": "3600523959860",
       "name": "L'Oréal Paris Superliner Perfect Slim 02 Grey Delineador de Olhos com Ponta de Feltro",
       "brand": "L'Oréal Paris",
@@ -227,6 +213,20 @@
       "discount_pct": 35,
       "dropped_day": 20798,
       "verified_live": true
+    },
+    {
+      "ean": "8437000435204",
+      "name": "MartiDerm Body Care Esfoliante Corporal",
+      "brand": "Martiderm",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/9/6944181-martiderm_body_scrub_200ml__2.jpg",
+      "best_price": 13.25,
+      "best_store": "Farmácia Camelo",
+      "best_store_slug": "camelo",
+      "best_url": "https://www.farmaciacamelo.pt/pt/inicio/prod/martiderm-body-care-exfoliante-corporal-200ml",
+      "previous_price": 17.67,
+      "discount_pct": 25,
+      "dropped_day": 20802,
+      "verified_live": true
     }
   ],
   "top_brands": [
@@ -236,7 +236,7 @@
     },
     {
       "name": "Essence",
-      "products": 907
+      "products": 908
     },
     {
       "name": "L'Oréal Paris",
@@ -248,11 +248,11 @@
     },
     {
       "name": "Avène",
-      "products": 836
+      "products": 833
     },
     {
       "name": "Isdin",
-      "products": 828
+      "products": 827
     },
     {
       "name": "Nivea",
@@ -294,7 +294,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 69707,
+    "products": 69808,
     "avg_savings_pct": 29
   },
   "shard_version": "",
