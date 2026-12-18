@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-18T09:50:08.963656+00:00",
-  "completed_at": "2026-12-18T11:20:24.689175+00:00",
+  "scraped_at": "2026-12-18T16:50:20.324209+00:00",
+  "completed_at": "2026-12-18T18:39:29.498112+00:00",
   "source": "https://presencadeluxo.pt/1_pt_0_sitemap.xml",
   "scope": "existing-products-only",
   "in_progress": false,
@@ -4631,19 +4631,6 @@
       "url": "https://presencadeluxo.pt/kay-sleek-alisamento-manutencao-e-anti-frizz/10904-shampoo-preparacao-1000ml-tecni-sleek-kaypro-8028483233540.html",
       "status": "ok",
       "image_url": "https://presencadeluxo.pt/94769-thickbox_default/shampoo-preparacao-1000ml-tecni-sleek-kaypro.jpg",
-      "source": "explicit-visible-price-with-VAT-and-product-schema",
-      "additional_shipping_cost": 0.0
-    },
-    {
-      "ean": "8028483233557",
-      "name": "Creme Alisamento 1000ml - Tecni Sleek - KayPro",
-      "price": 64.58,
-      "net_price": 52.5,
-      "tax_included": true,
-      "in_stock": true,
-      "url": "https://presencadeluxo.pt/kay-sleek-alisamento-manutencao-e-anti-frizz/10905-creme-alisamento-1000ml-tecni-sleek-kaypro-8028483233557.html",
-      "status": "ok",
-      "image_url": "https://presencadeluxo.pt/94770-thickbox_default/creme-alisamento-1000ml-tecni-sleek-kaypro.jpg",
       "source": "explicit-visible-price-with-VAT-and-product-schema",
       "additional_shipping_cost": 0.0
     },
@@ -10403,19 +10390,6 @@
       "url": "https://presencadeluxo.pt/kaypro-precious-style/44290-espuma-de-cabelo-extra-forte-250ml-precious-style-kaypro-8028483251094.html",
       "status": "ok",
       "image_url": "https://presencadeluxo.pt/60490-thickbox_default/espuma-de-cabelo-extra-forte-250ml-precious-style-kaypro.jpg",
-      "source": "explicit-visible-price-with-VAT-and-product-schema",
-      "additional_shipping_cost": 0.0
-    },
-    {
-      "ean": "8028483251100",
-      "name": "Espuma para cabelo No Rinse 250ml - Precious Style - KayPro",
-      "price": 8.58,
-      "net_price": 6.97,
-      "tax_included": true,
-      "in_stock": true,
-      "url": "https://presencadeluxo.pt/kaypro-precious-style/44292-espuma-para-cabelo-no-rinse-250ml-precious-style-kaypro-8028483251100.html",
-      "status": "ok",
-      "image_url": "https://presencadeluxo.pt/60492-thickbox_default/espuma-para-cabelo-no-rinse-250ml-precious-style-kaypro.jpg",
       "source": "explicit-visible-price-with-VAT-and-product-schema",
       "additional_shipping_cost": 0.0
     },
@@ -22776,6 +22750,14 @@
       "reason": "stock/order contradiction"
     },
     {
+      "url": "https://presencadeluxo.pt/kay-sleek-alisamento-manutencao-e-anti-frizz/10905-creme-alisamento-1000ml-tecni-sleek-kaypro-8028483233557.html",
+      "ean": "8028483233557",
+      "canonical": "8028483233557",
+      "existing_name": "Kaypro Liss System Tecni-Sleek Fase 2 Creme de Alisamento 1000ml",
+      "method": "GTIN",
+      "reason": "ambiguous/missing Product schema"
+    },
+    {
       "url": "https://presencadeluxo.pt/verniz-andreia-hybrid-gel/10952-andreia-hybrid-gel-h26-5600462997266.html",
       "ean": "5600462997266",
       "canonical": "5600462997266",
@@ -22796,6 +22778,14 @@
       "ean": "5600355740269",
       "canonical": "5600355740269",
       "existing_name": "INOCOS EMPURRA CUTÍCULAS MULTIUSOS UNIVERSAL",
+      "method": "GTIN",
+      "reason": "ambiguous/missing Product schema"
+    },
+    {
+      "url": "https://presencadeluxo.pt/kaypro-precious-style/44292-espuma-para-cabelo-no-rinse-250ml-precious-style-kaypro-8028483251100.html",
+      "ean": "8028483251100",
+      "canonical": "8028483251100",
+      "existing_name": "Kaypro Precious Style Espuma Sem Enxaguar 250ml",
       "method": "GTIN",
       "reason": "ambiguous/missing Product schema"
     },
