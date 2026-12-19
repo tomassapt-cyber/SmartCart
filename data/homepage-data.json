@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T11:07:06.229Z",
-  "seed_total_products": 107137,
+  "generated_at": "2026-12-19T09:03:09.310Z",
+  "seed_total_products": 107154,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -17,10 +17,10 @@
       "name": "Sérum Con Ácido Hialurónico",
       "brand": "CeraVe",
       "image_url": "https://www.druni.pt/media/catalog/product/5/8/5801651.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 14.1,
-      "best_store": "WOWFARMA",
-      "best_store_slug": "wowfarma",
-      "best_url": "https://www.wowfarma.pt/cerave-serum-hidratante-acido-hialuronico-30ml.html"
+      "best_price": 13.88,
+      "best_store": "Love My Pharma",
+      "best_store_slug": "lovemypharma",
+      "best_url": "https://lovemypharma.com/products/serum-acido-hialuronico"
     },
     {
       "ean": "7427244506335",
@@ -215,17 +215,17 @@
       "verified_live": true
     },
     {
-      "ean": "8437000435204",
-      "name": "MartiDerm Body Care Esfoliante Corporal",
-      "brand": "Martiderm",
-      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/9/6944181-martiderm_body_scrub_200ml__2.jpg",
-      "best_price": 13.25,
-      "best_store": "Farmácia Camelo",
-      "best_store_slug": "camelo",
-      "best_url": "https://www.farmaciacamelo.pt/pt/inicio/prod/martiderm-body-care-exfoliante-corporal-200ml",
-      "previous_price": 17.67,
-      "discount_pct": 25,
-      "dropped_day": 20802,
+      "ean": "3600531529000",
+      "name": "Maybelline New York City Bronzer Pó Bronzeador Matte 250 Warm Medium Medium -",
+      "brand": "Maybelline",
+      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dw002d79cc/images/hi-res/002987964.jpg?sw=250&amp;sh=250&amp;sm=fit&amp;bgcolor=FFFFFF",
+      "best_price": 6.24,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/maybelline-new-york-city-bronzer-powder-po-bronzeador-111012.html#variant-0MR15800",
+      "previous_price": 8.5,
+      "discount_pct": 27,
+      "dropped_day": 20805,
       "verified_live": true
     }
   ],
@@ -248,11 +248,11 @@
     },
     {
       "name": "Avène",
-      "products": 835
+      "products": 833
     },
     {
       "name": "Isdin",
-      "products": 828
+      "products": 827
     },
     {
       "name": "Nivea",
@@ -260,7 +260,7 @@
     },
     {
       "name": "La Roche-Posay",
-      "products": 792
+      "products": 791
     }
   ],
   "telegram_alerts": [
@@ -294,7 +294,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 69808,
+    "products": 70054,
     "avg_savings_pct": 29
   },
   "shard_version": "",
