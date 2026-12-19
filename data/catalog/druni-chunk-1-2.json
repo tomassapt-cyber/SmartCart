@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-19T13:56:23.981Z",
+  "scraped_at": "2026-12-19T18:10:24.116Z",
   "source": "/home/runner/work/SmartCart/SmartCart/data/catalog/druni-urls.json",
   "in_progress": false,
   "stats": {
     "total": 5481,
-    "ok": 5461,
+    "ok": 5464,
     "blocked": 0,
-    "no_jsonld": 20,
+    "no_jsonld": 17,
     "error": 0
   },
   "products": [
@@ -38168,114 +38168,6 @@
       "latency_ms": 2798
     },
     {
-      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/alisadores-cabelo",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/cabeleireiro-profissional/alisadores-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2894
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/modeladores-cabelo",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/cabeleireiro-profissional/modeladores-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3023
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/secadores-cabelo",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/cabeleireiro-profissional/secadores-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3155
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/utensilios-electricos",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/cabeleireiro-profissional/utensilios-electricos",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3376
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/condicionadores/sem-sulfatos-ou-silicones",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/condicionadores/sem-sulfatos-ou-silicones",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3389
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/mascaras/cabelo-fino-volume",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/mascaras/cabelo-fino-volume",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2789
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/shampoos/cabelo-fino-volume",
-      "lastmod": "2026-03-10T13:53:33+00:00",
-      "priority": 1,
-      "slug": "cabelo/shampoos/cabelo-fino-volume",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 4051
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-cacheado",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-cacheado",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3461
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-danificado",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-danificado",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 2950
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-fino-volume",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-fino-volume",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3006
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-seco",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-seco",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3007
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-tingido",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/cabelo-tingido",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3328
-    },
-    {
       "url": "https://www.druni.pt/cacao-sense-elifexir-gel-esfoliante-redutor",
       "lastmod": "2026-12-18T04:14:37+00:00",
       "priority": 1,
@@ -38296,15 +38188,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 3067
-    },
-    {
-      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/pelo-normal",
-      "lastmod": "2026-03-10T13:53:33+00:00",
-      "priority": 1,
-      "slug": "cabelo/tratamentos-especificos/pelo-normal",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3429
     },
     {
       "url": "https://www.druni.pt/cactox-pore-relief-dual-capsule-cream-dr-melaxin-creme-facial",
@@ -42179,15 +42062,6 @@
       "latency_ms": 3005
     },
     {
-      "url": "https://www.druni.pt/cellular-serum-advanced-vital-colline-soro-oxigenante-efeito-lifting-imediato",
-      "lastmod": "2026-12-18T04:13:49+00:00",
-      "priority": 1,
-      "slug": "cellular-serum-advanced-vital-colline-soro-oxigenante-efeito-lifting-imediato",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 1719
-    },
-    {
       "url": "https://www.druni.pt/cellular-reparadora-antiarrugas-atashi-creme-reparador-anti-rugas",
       "lastmod": "2026-12-18T04:14:50+00:00",
       "priority": 1,
@@ -42230,15 +42104,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2314
-    },
-    {
-      "url": "https://www.druni.pt/cellular-swiss-uv-sun-protection-veil-spf-50-la-prairie-protetor-solar-hidratante",
-      "lastmod": "2026-12-18T04:18:51+00:00",
-      "priority": 1,
-      "slug": "cellular-swiss-uv-sun-protection-veil-spf-50-la-prairie-protetor-solar-hidratante",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 1696
     },
     {
       "url": "https://www.druni.pt/cellular-vital-eye-cream-colline-contorno-olhos-antienvelhecimento-hidratante",
@@ -43101,15 +42966,6 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2559
-    },
-    {
-      "url": "https://www.druni.pt/cepillo-cabello-turquesa-vento-nuggela-sule-escova-cabelo",
-      "lastmod": "2026-12-18T04:14:40+00:00",
-      "priority": 1,
-      "slug": "cepillo-cabello-turquesa-vento-nuggela-sule-escova-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 1693
     },
     {
       "url": "https://www.druni.pt/cepillo-cabello-rosa-stella-nuggela-sule-escova-cabelo",
@@ -82701,24 +82557,6 @@
       "latency_ms": 2989
     },
     {
-      "url": "https://www.druni.pt/ecologico/cabelo-natural/pentes-y-escovas",
-      "lastmod": "2026-07-15T14:21:29+00:00",
-      "priority": 1,
-      "slug": "ecologico/cabelo-natural/pentes-y-escovas",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3025
-    },
-    {
-      "url": "https://www.druni.pt/ecologico/protetor-solar/after-sun",
-      "lastmod": "2026-03-10T13:53:32+00:00",
-      "priority": 1,
-      "slug": "ecologico/protetor-solar/after-sun",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2746
-    },
-    {
       "url": "https://www.druni.pt/ecran-aftersun-leche-hidratante-reparadora-ecran-leite-hidratante-reparador",
       "lastmod": "2026-12-18T04:16:52+00:00",
       "priority": 1,
@@ -100065,15 +99903,6 @@
       "latency_ms": 2873
     },
     {
-      "url": "https://www.druni.pt/formato-viagem/mini-cabelo",
-      "lastmod": "2026-03-10T13:53:32+00:00",
-      "priority": 1,
-      "slug": "formato-viagem/mini-cabelo",
-      "category": "haircare",
-      "status": "no_jsonld",
-      "latency_ms": 3172
-    },
-    {
       "url": "https://www.druni.pt/fortalecedor-raices-pantene-tratamento-capilar",
       "lastmod": "2026-12-18T04:18:05+00:00",
       "priority": 1,
@@ -114825,15 +114654,6 @@
       "latency_ms": 2723
     },
     {
-      "url": "https://www.druni.pt/homen/cosmetica/cosmetica-hidratante-old",
-      "lastmod": "2026-11-18T10:41:18+00:00",
-      "priority": 1,
-      "slug": "homen/cosmetica/cosmetica-hidratante-old",
-      "category": "skincare",
-      "status": "no_jsonld",
-      "latency_ms": 2989
-    },
-    {
       "url": "https://www.druni.pt/holiday-ski-catrice-serum-bronzeador",
       "lastmod": "2026-12-18T04:24:26+00:00",
       "priority": 1,
@@ -125285,6 +125105,225 @@
       "in_stock": true,
       "variants": [],
       "latency_ms": 2887
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/alisadores-cabelo",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/cabeleireiro-profissional/alisadores-cabelo",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3180
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/secadores-cabelo",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/cabeleireiro-profissional/secadores-cabelo",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3439
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/modeladores-cabelo",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/cabeleireiro-profissional/modeladores-cabelo",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3659
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/cabeleireiro-profissional/utensilios-electricos",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/cabeleireiro-profissional/utensilios-electricos",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2953
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/condicionadores/sem-sulfatos-ou-silicones",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/condicionadores/sem-sulfatos-ou-silicones",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3556
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/mascaras/cabelo-fino-volume",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/mascaras/cabelo-fino-volume",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3539
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-cacheado",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-cacheado",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2908
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-danificado",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-danificado",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3031
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/shampoos/cabelo-fino-volume",
+      "lastmod": "2026-03-10T13:53:33+00:00",
+      "priority": 1,
+      "slug": "cabelo/shampoos/cabelo-fino-volume",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 4092
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-seco",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-seco",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2860
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-fino-volume",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-fino-volume",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3578
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/cabelo-tingido",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/cabelo-tingido",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3245
+    },
+    {
+      "url": "https://www.druni.pt/cabelo/tratamentos-especificos/pelo-normal",
+      "lastmod": "2026-03-10T13:53:33+00:00",
+      "priority": 1,
+      "slug": "cabelo/tratamentos-especificos/pelo-normal",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3284
+    },
+    {
+      "url": "https://www.druni.pt/cellular-swiss-uv-sun-protection-veil-spf-50-la-prairie-protetor-solar-hidratante",
+      "lastmod": "2026-12-18T04:18:51+00:00",
+      "priority": 1,
+      "slug": "cellular-swiss-uv-sun-protection-veil-spf-50-la-prairie-protetor-solar-hidratante",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-19T18:10:16.852Z",
+      "name": "Cellular Swiss Uv Sun Protection Veil Spf 50",
+      "brand": "LA PRAIRIE",
+      "ean": "7611773063340",
+      "description": "Proteja a pele dos nocivos raios UV e das agressões ambientais com Cellular Swiss UV Protection Veil de La Prairie, um creme hidratante de dia da linha de produtos para cuidados com a pele da prestigiosa marca suíça. Desenhado para todos os tipos de pele, este sedoso tratamento é potencializado com ",
+      "image_url": "https://www.druni.pt/media/catalog/product/5/0/5021669.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 191.25,
+      "previous_price": null,
+      "_price_source": "dom",
+      "_jsonld_price": 191.25,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 2927
+    },
+    {
+      "url": "https://www.druni.pt/cellular-serum-advanced-vital-colline-soro-oxigenante-efeito-lifting-imediato",
+      "lastmod": "2026-12-18T04:13:49+00:00",
+      "priority": 1,
+      "slug": "cellular-serum-advanced-vital-colline-soro-oxigenante-efeito-lifting-imediato",
+      "category": "skincare",
+      "status": "ok",
+      "scraped_at": "2026-12-19T18:10:16.953Z",
+      "name": "Cellular Serum Advanced Vital",
+      "brand": "LA COLLINE",
+      "ean": "7612491180357",
+      "description": "Soro oxigenador com efeito lifting tensor imediato. Complexo de CMAGE, ajuda a reativar a regeneração dos tecidos e também estimula a respiração celular. Textura fluida de rápida absorção para todos os tipos de pele, seja pele oleosa, pele mista ou pele seca. Para um uso correto, aconselha-se combin",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/7/1760096.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 200,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 200,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 3104
+    },
+    {
+      "url": "https://www.druni.pt/cepillo-cabello-turquesa-vento-nuggela-sule-escova-cabelo",
+      "lastmod": "2026-12-18T04:14:40+00:00",
+      "priority": 1,
+      "slug": "cepillo-cabello-turquesa-vento-nuggela-sule-escova-cabelo",
+      "category": "haircare",
+      "status": "ok",
+      "scraped_at": "2026-12-19T18:10:19.830Z",
+      "name": "Cepillo Cabello - Turquesa Vento",
+      "brand": "NUGGELA & SULÉ",
+      "ean": "8437014761931",
+      "description": "Tangle Tamer Brush, o “domador de nós” da Nuggela & Sulé, é a escova que ajuda a sanar o cabelo eliminando os micronós mais profundos. NOVIDADE: Agora conta com uma borracha elástica de sujeição para percorrer o cabelo com maior precisão sem que a escova caia da mão. - Tangle Tamer, escova “domadora",
+      "image_url": "https://www.druni.pt/media/catalog/product/5/7/5797062.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "price": 8.99,
+      "previous_price": null,
+      "_price_source": "jsonld",
+      "_jsonld_price": 8.99,
+      "currency": "EUR",
+      "in_stock": true,
+      "variants": [],
+      "latency_ms": 3063
+    },
+    {
+      "url": "https://www.druni.pt/ecologico/cabelo-natural/pentes-y-escovas",
+      "lastmod": "2026-07-15T14:21:29+00:00",
+      "priority": 1,
+      "slug": "ecologico/cabelo-natural/pentes-y-escovas",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 2556
+    },
+    {
+      "url": "https://www.druni.pt/ecologico/protetor-solar/after-sun",
+      "lastmod": "2026-03-10T13:53:32+00:00",
+      "priority": 1,
+      "slug": "ecologico/protetor-solar/after-sun",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2800
+    },
+    {
+      "url": "https://www.druni.pt/homen/cosmetica/cosmetica-hidratante-old",
+      "lastmod": "2026-11-18T10:41:18+00:00",
+      "priority": 1,
+      "slug": "homen/cosmetica/cosmetica-hidratante-old",
+      "category": "skincare",
+      "status": "no_jsonld",
+      "latency_ms": 2422
+    },
+    {
+      "url": "https://www.druni.pt/formato-viagem/mini-cabelo",
+      "lastmod": "2026-03-10T13:53:32+00:00",
+      "priority": 1,
+      "slug": "formato-viagem/mini-cabelo",
+      "category": "haircare",
+      "status": "no_jsonld",
+      "latency_ms": 3390
     }
   ]
 }
