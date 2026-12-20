@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T10:38:19.312Z",
-  "seed_total_products": 107168,
+  "generated_at": "2026-12-20T09:12:08.300Z",
+  "seed_total_products": 107166,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -17,10 +17,10 @@
       "name": "Sérum Con Ácido Hialurónico",
       "brand": "CeraVe",
       "image_url": "https://www.druni.pt/media/catalog/product/5/8/5801651.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 13.88,
-      "best_store": "Love My Pharma",
-      "best_store_slug": "lovemypharma",
-      "best_url": "https://lovemypharma.com/products/serum-acido-hialuronico"
+      "best_price": 14.1,
+      "best_store": "WOWFARMA",
+      "best_store_slug": "wowfarma",
+      "best_url": "https://www.wowfarma.pt/cerave-serum-hidratante-acido-hialuronico-30ml.html"
     },
     {
       "ean": "7427244506335",
@@ -187,20 +187,6 @@
       "verified_live": true
     },
     {
-      "ean": "8721317739378",
-      "name": "Sérum Corporal Overnight Radiance",
-      "brand": "Vaseline",
-      "image_url": "https://www.druni.pt/media/catalog/product/1/5/1560673.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 5.14,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/vaseline-gluta-hya-serum-corporal-overnight-radiance-129643.html",
-      "previous_price": 7.95,
-      "discount_pct": 35,
-      "dropped_day": 20805,
-      "verified_live": true
-    },
-    {
       "ean": "3600523959860",
       "name": "L'Oréal Paris Superliner Perfect Slim 02 Grey Delineador de Olhos com Ponta de Feltro",
       "brand": "L'Oréal Paris",
@@ -215,24 +201,38 @@
       "verified_live": true
     },
     {
-      "ean": "3600531529000",
-      "name": "Maybelline New York City Bronzer Pó Bronzeador Matte 250 Warm Medium Medium -",
-      "brand": "Maybelline",
-      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dw002d79cc/images/hi-res/002987964.jpg?sw=250&amp;sh=250&amp;sm=fit&amp;bgcolor=FFFFFF",
-      "best_price": 6.24,
+      "ean": "4006000013640",
+      "name": "Luminous 630 Antimanchas",
+      "brand": "Nivea",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1464392.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "best_price": 9.99,
+      "best_store": "Auchan",
+      "best_store_slug": "auchan",
+      "best_url": "https://www.auchan.pt/pt/beleza-e-higiene/cremes-de-corpo-e-rosto/cremes-de-rosto/anti-rugas/serum-pos-acne-nivea-cellular-luminous-3em1-30ml/3648857.html",
+      "previous_price": 15,
+      "discount_pct": 33,
+      "dropped_day": 20807,
+      "verified_live": true
+    },
+    {
+      "ean": "3600523959877",
+      "name": "L'Oréal Paris Super Liner Perfect Slim Eyeliner Waterproof Caneta",
+      "brand": "L'Oréal Paris",
+      "image_url": "https://www.caretobeauty.com/cdn-cgi/image/f=auto/media/catalog/product//l/-/l-oreal-paris-superliner-perfect-slim-01-intense-black-felt-tip-eyeliner.jpg",
+      "best_price": 6.34,
       "best_store": "Primor",
       "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/maybelline-new-york-city-bronzer-powder-po-bronzeador-111012.html#variant-0MR15800",
-      "previous_price": 8.5,
-      "discount_pct": 27,
-      "dropped_day": 20805,
+      "best_url": "https://pt.primor.eu/pt_pt/l-oreal-paris-perfect-slim-liquid-eyeliner-111070.html#variant-0MO21353",
+      "previous_price": 8.49,
+      "discount_pct": 25,
+      "dropped_day": 20806,
       "verified_live": true
     }
   ],
   "top_brands": [
     {
       "name": "Clarins",
-      "products": 911
+      "products": 912
     },
     {
       "name": "Essence",
@@ -248,11 +248,11 @@
     },
     {
       "name": "Avène",
-      "products": 835
+      "products": 834
     },
     {
       "name": "Isdin",
-      "products": 828
+      "products": 827
     },
     {
       "name": "Nivea",
@@ -294,7 +294,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 70054,
+    "products": 69985,
     "avg_savings_pct": 29
   },
   "shard_version": "",
