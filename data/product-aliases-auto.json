@@ -8,7 +8,7 @@
   ]
  },
  "_comment": "Gerado por scripts/aliases-sinteticos.js — fichas sem EAN (código de loja) que são o mesmo produto que uma ficha com EAN. Aplicado na publicação por scripts/dedup-ean-variants.js, depois dos aliases manuais (data/product-aliases.json), que mandam. Não editar à mão: corrigir as regras ou acrescentar um par manual.",
- "_gerado": "2026-12-13",
+ "_gerado": "2026-12-20",
  "0020714382742": {
   "aliases": [
    "sweetcare-clinique-men-age-defense-contorno-olhos-"
@@ -841,14 +841,6 @@
    "Klorane Capilar Menta Aquática Shampoo Protetor Antipoluição 200ml ⇄ Klorane Capilar Champô Protetor Antipoluição Menta Aquática - 200 m... (1.00)"
   ]
  },
- "3282770203455": {
-  "aliases": [
-   "byfarma-ducray-ictyane-creme-maos-50ml"
-  ],
-  "reason": [
-   "DUCRAY ICTYANE CREME MAOS 50ML ⇄ Ducray Ictyane Creme para Mãos Secas 50 ml (0.75)"
-  ]
- },
  "3282770206418": {
   "aliases": [
    "skin-klorane-bebe-shampoo-suave-200ml"
@@ -1103,14 +1095,6 @@
   ],
   "reason": [
    "Galanga Anti-Dandruff Shampoo ⇄ Klorane Champô Anticaspa Galanga 400 ml (1.00)"
-  ]
- },
- "3282779450836": {
-  "aliases": [
-   "dermis-avene-cleanan-comed-peel-gel-limp-400ml"
-  ],
-  "reason": [
-   "Avène Cleanance Comedomed Gel de Limpeza Esfoliante 400ml ⇄ Avene Cleanance Comedomed Peeling Gel limpeza - 400ml (Preço Especial) (1.00)"
   ]
  },
  "3283950924634": {
@@ -2133,9 +2117,11 @@
  },
  "3504105033897": {
   "aliases": [
+   "sweetcare-mustela-maternidade-creme-prevencao-estr",
    "wells-7038674"
   ],
   "reason": [
+   "Maternidade Creme Prevenção de Estrias sem Perfume  ⇄ Mustela Maternidade Creme Estrias Sem Perfume - 150ml (0.83)",
    "Creme Anti-Estrias Sem Perfume ⇄ Mustela Maternidade Creme Estrias Sem Perfume - 150ml (0.80)"
   ]
  },
@@ -7539,6 +7525,14 @@
    "Ureadin Desodorizante Hidratante em Roll-On  ⇄ Ureadin Deo Roll On - 50ml (0.80)",
    "Isdin Deo Ureadin Comfort Roll-on 50ml ⇄ Ureadin Deo Roll On - 50ml (0.80)",
    "Desodorizante Roll-On Hidratante Ureadin Deo ⇄ Ureadin Deo Roll On - 50ml (0.80)"
+  ]
+ },
+ "8470002140660": {
+  "aliases": [
+   "sweetcare-endocare-tensage-creme-tensor-rosto-reaf"
+  ],
+  "reason": [
+   "Tensage Creme Nutritivo Refirmante ⇄ Endocare Tensage Creme Nutritivo, 50Ml (0.75)"
   ]
  },
  "8470002141452": {

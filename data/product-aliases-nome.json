@@ -1,14 +1,6 @@
 {
  "_comment": "Gerado por scripts/aliases-nome.js — fichas pequenas (1–3 lojas) que são o mesmo produto que uma ficha com mais lojas, pela marca, tamanho e nome (sem CNP). Aplicado na publicação por scripts/dedup-ean-variants.js, depois dos aliases manuais, dos sintéticos e dos do CNP, que mandam. Não editar à mão: corrigir as regras ou acrescentar um par manual.",
- "_gerado": "2026-12-13",
- "0018084844601": {
-  "aliases": [
-   "018084051979"
-  ],
-  "reason": [
-   "Aveda Champô Champô Be Curly Advanced™ 250 ml (1) ⇄ Aveda Shampoo Be Curly 250 ml (2) · 0.75"
-  ]
- },
+ "_gerado": "2026-12-20",
  "0020714174231": {
   "aliases": [
    "020714174231"
@@ -31,6 +23,14 @@
   ],
   "reason": [
    "Australian Gold Rapid Tanning Intensifier (3) ⇄ RAPID TANNING INTENSIFIER lotion 250 ml (4) · 0.75"
+  ]
+ },
+ "0071164343265": {
+  "aliases": [
+   "071164343265"
+  ],
+  "reason": [
+   "Hask Argan Oil Repairing Condicionador 355mL – Hidratação & Brilho (2) ⇄ Condicionador Óleo de Argão Reparador (3) · 0.67"
   ]
  },
  "0083078511142": {
@@ -210,7 +210,7 @@
    "850045076061"
   ],
   "reason": [
-   "Olaplex Nº4P Blonde Enhancer Shampoo Tonalizante 1000ml (3) ⇄ Shampoo Tonalizante Olaplex No. 4P Blonde Enhancer 1000 ml (5) · 0.83"
+   "Olaplex Nº4P Blonde Enhancer Shampoo Tonalizante 1000ml (2) ⇄ Shampoo Tonalizante Olaplex No. 4P Blonde Enhancer 1000 ml (5) · 0.83"
   ]
  },
  "085805190903": {
@@ -1276,7 +1276,7 @@
    "farmaciapt-lierac-premium-protetor-uv-longevidade-spf50-30ml"
   ],
   "reason": [
-   "Lierac Premium Protetor UV Longevidade SPF50+ 30ml (1) ⇄ Lierac Premium UV Longevity Fluid SPF50+ - 30ml (19) · 0.80"
+   "Lierac Premium Protetor UV Longevidade SPF50+ 30ml (1) ⇄ Lierac Premium UV Longevity Fluid SPF50+ - 30ml (20) · 0.80"
   ]
  },
  "3701436941321": {
@@ -1404,7 +1404,7 @@
    "4005800382956"
   ],
   "reason": [
-   "Eucerin DermoPure Clinical Fluido Matificante 40 ml (2) ⇄ Dermopure Clinical Mat Fluid (22) · 1.00"
+   "Eucerin DermoPure Clinical Fluido Matificante 40 ml (3) ⇄ Dermopure Clinical Mat Fluid (22) · 1.00"
   ]
  },
  "4005808380886": {
@@ -2515,12 +2515,10 @@
  },
  "8429420262690": {
   "aliases": [
-   "8429420262683",
    "8429420094376"
   ],
   "reason": [
-   "Isdin Eryfotona AK-NMSC Fluido Solar FPS 100+ 50 ml (2) ⇄ ERYFOTONA AK-NMSC FLUID SPF100+ 50 ML (39) · 0.80",
-   "Isdin Eryfotona AK Fluid SPF100+ 50 ml (2) ⇄ ERYFOTONA AK-NMSC FLUID SPF100+ 50 ML (39) · 0.75"
+   "Isdin Eryfotona AK Fluid SPF100+ 50 ml (2) ⇄ ERYFOTONA AK-NMSC FLUID SPF100+ 50 ML (41) · 0.75"
   ]
  },
  "8429420332669": {
@@ -2619,6 +2617,14 @@
    "Pilexil Triplo Champô Anti-Queda 900 ml (1) ⇄ Pilexil Champô Antiqueda 900 ml (4) · 0.67"
   ]
  },
+ "8470001915429": {
+  "aliases": [
+   "8470001588241"
+  ],
+  "reason": [
+   "Farline Bals Lab Spf15 5g (3) ⇄ Farline Bálsamo Labial SPF15 5g (6) · 1.00"
+  ]
+ },
  "8470002166783": {
   "aliases": [
    "8430340065797"
@@ -2672,7 +2678,7 @@
    "0850018802817"
   ],
   "reason": [
-   "Olaplex 4-In-1 Moisture Mask Máscara Hidratante e Reparadora, 370 ml (1) ⇄ Olaplex Moisture Mask 4 in 1 370ml (10) · 0.75"
+   "Olaplex 4-In-1 Moisture Mask Máscara Hidratante e Reparadora, 370 ml (1) ⇄ Olaplex Moisture Mask 4 in 1 370ml (9) · 0.75"
   ]
  },
  "850045076740": {
@@ -2680,7 +2686,7 @@
    "0850045076740"
   ],
   "reason": [
-   "Olaplex Nº4 D Clean Volume Detox Champô Seco, 50 ml (3) ⇄ Olaplex Nº4D Clean Volume Detox Shampoo Seco 50ml (6) · 0.83"
+   "Olaplex Nº4 D Clean Volume Detox Champô Seco, 50 ml (3) ⇄ Olaplex Nº4D Clean Volume Detox Shampoo Seco 50ml (5) · 0.83"
   ]
  },
  "850049716215": {
@@ -2696,7 +2702,7 @@
    "0850056933889"
   ],
   "reason": [
-   "Olaplex Weightless Nourishing Mask Máscara nutritiva leve, 200 ml (2) ⇄ Weightless Nourishing Mask (10) · 0.75"
+   "Olaplex Weightless Nourishing Mask Máscara nutritiva leve, 200 ml (2) ⇄ Weightless Nourishing Mask (9) · 0.75"
   ]
  },
  "850426007004": {
@@ -2874,7 +2880,7 @@
    "8809525936274"
   ],
   "reason": [
-   "Rice Toner 150ml (2) ⇄ Tónico Rice Toner · I'm from (5) · 1.00"
+   "Rice Toner 150ml (3) ⇄ Tónico Rice Toner · I'm from (4) · 1.00"
   ]
  },
  "8809598453043": {
@@ -2963,14 +2969,6 @@
   ],
   "reason": [
    "MISSHA Complexidade Perfect Cover BB Cream SPF 42 Nr.27 Honey Beige / 50 ml (2) ⇄ Missha M Perfect Cover BB Creme SPF42 27 Honey Beige 50ml (5) · 0.78"
-  ]
- },
- "8809835060584": {
-  "aliases": [
-   "8809835061086"
-  ],
-  "reason": [
-   "Cica Calming Sérum (3) ⇄ Cica Sérum Calmante (8) · 1.00"
   ]
  },
  "8809835060911": {
@@ -3091,6 +3089,14 @@
   ],
   "reason": [
    "Darphin Eclat Sublime Creme , 50 ml (2) ⇄ Darphin Éclat Sublime Rejuvenating Creme Reparador 50ml (5) · 0.60"
+  ]
+ },
+ "884486456267": {
+  "aliases": [
+   "0884486456267"
+  ],
+  "reason": [
+   "Volume Injection Amaciador - 1000ML (1) ⇄ Redken - Volume Injection Condicionador Volumizador 1000 ml (3) · 0.75"
   ]
  },
  "9339341060000": {
