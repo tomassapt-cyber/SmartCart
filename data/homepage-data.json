@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T09:12:08.300Z",
-  "seed_total_products": 107166,
+  "generated_at": "2026-12-20T10:43:40.843Z",
+  "seed_total_products": 107186,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -248,11 +248,11 @@
     },
     {
       "name": "Avène",
-      "products": 834
+      "products": 836
     },
     {
       "name": "Isdin",
-      "products": 827
+      "products": 829
     },
     {
       "name": "Nivea",
