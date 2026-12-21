@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T10:43:40.843Z",
-  "seed_total_products": 107186,
+  "generated_at": "2026-12-21T10:16:47.127Z",
+  "seed_total_products": 107198,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -187,6 +187,20 @@
       "verified_live": true
     },
     {
+      "ean": "8721317739378",
+      "name": "Sérum Corporal Overnight Radiance",
+      "brand": "Vaseline",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/5/1560673.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "best_price": 5.14,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/vaseline-gluta-hya-serum-corporal-overnight-radiance-129643.html",
+      "previous_price": 7.95,
+      "discount_pct": 35,
+      "dropped_day": 20808,
+      "verified_live": true
+    },
+    {
       "ean": "3600523959860",
       "name": "L'Oréal Paris Superliner Perfect Slim 02 Grey Delineador de Olhos com Ponta de Feltro",
       "brand": "L'Oréal Paris",
@@ -213,20 +227,6 @@
       "discount_pct": 33,
       "dropped_day": 20807,
       "verified_live": true
-    },
-    {
-      "ean": "3600523959877",
-      "name": "L'Oréal Paris Super Liner Perfect Slim Eyeliner Waterproof Caneta",
-      "brand": "L'Oréal Paris",
-      "image_url": "https://www.caretobeauty.com/cdn-cgi/image/f=auto/media/catalog/product//l/-/l-oreal-paris-superliner-perfect-slim-01-intense-black-felt-tip-eyeliner.jpg",
-      "best_price": 6.34,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/l-oreal-paris-perfect-slim-liquid-eyeliner-111070.html#variant-0MO21353",
-      "previous_price": 8.49,
-      "discount_pct": 25,
-      "dropped_day": 20806,
-      "verified_live": true
     }
   ],
   "top_brands": [
@@ -248,11 +248,11 @@
     },
     {
       "name": "Avène",
-      "products": 836
+      "products": 835
     },
     {
       "name": "Isdin",
-      "products": 829
+      "products": 827
     },
     {
       "name": "Nivea",
@@ -294,7 +294,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 69985,
+    "products": 69883,
     "avg_savings_pct": 29
   },
   "shard_version": "",
