@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T12:51:41.461Z",
-  "seed_total_products": 107215,
+  "generated_at": "2026-12-22T09:58:23.900Z",
+  "seed_total_products": 107220,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -131,20 +131,20 @@
       "name": "La Roche-Posay Hyalu B5 Coffret Cuidado Anti-Rugas Hidratante Creme + Sérum + Protetor Solar",
       "brand": "La Roche-Posay",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a872f16564f8_la-roche-posay-hyalu-b5-coffret-1_1.jpg",
-      "best_price": 34.68,
-      "best_store": "byFarma",
-      "best_store_slug": "byfarma",
-      "best_url": "https://byfarma.pt/products/coffret-xmas-la-roche-posay-hyalu-b5-suractive-serum"
+      "best_price": 37.25,
+      "best_store": "Farmácia 365",
+      "best_store_slug": "farmacia365",
+      "best_url": "https://www.farmacia365.pt/la-roche-posay-hyalu-b5-suractivated-serum-coffret-natal-2026"
     },
     {
       "ean": "8431567752088",
       "name": "La Roche-Posay Retinol B3 Coffret Cuidado Anti-Idade Sérum + Creme + Protetor Solar",
       "brand": "La Roche-Posay",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a8747b3a879d_la-roche-posay-retinol-b3-coff-1_1.jpg",
-      "best_price": 35.02,
-      "best_store": "byFarma",
-      "best_store_slug": "byfarma",
-      "best_url": "https://byfarma.pt/products/coffret-xmas-la-roche-posay-retinol-b3-serum"
+      "best_price": 35.63,
+      "best_store": "Easyfarma",
+      "best_store_slug": "easyfarma",
+      "best_url": "https://easyfarma.pt/products/la-roche-posay-retinol-b3-serum-coffret-xmas26"
     },
     {
       "ean": "3574661540887",
@@ -187,34 +187,6 @@
       "verified_live": true
     },
     {
-      "ean": "8721317739378",
-      "name": "Sérum Corporal Overnight Radiance",
-      "brand": "Vaseline",
-      "image_url": "https://www.druni.pt/media/catalog/product/1/5/1560673.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 5.14,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/vaseline-gluta-hya-serum-corporal-overnight-radiance-129643.html",
-      "previous_price": 7.95,
-      "discount_pct": 35,
-      "dropped_day": 20808,
-      "verified_live": true
-    },
-    {
-      "ean": "3600523959860",
-      "name": "L'Oréal Paris Superliner Perfect Slim 02 Grey Delineador de Olhos com Ponta de Feltro",
-      "brand": "L'Oréal Paris",
-      "image_url": "https://aveirofarma.pt/image/cache/catalog/products/loreal_paris/21416_main-800x800.jpg",
-      "best_price": 6.34,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/l-oreal-paris-perfect-slim-liquid-eyeliner-111070.html#variant-0MO21354",
-      "previous_price": 9.75,
-      "discount_pct": 35,
-      "dropped_day": 20798,
-      "verified_live": true
-    },
-    {
       "ean": "4006000013640",
       "name": "Luminous 630 Antimanchas",
       "brand": "Nivea",
@@ -226,6 +198,34 @@
       "previous_price": 15,
       "discount_pct": 33,
       "dropped_day": 20807,
+      "verified_live": true
+    },
+    {
+      "ean": "8428749914105",
+      "name": "Gel Crema SPF 50+",
+      "brand": "Sensilis",
+      "image_url": "https://www.druni.pt/media/catalog/product/5/7/5799464.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "best_price": 8.35,
+      "best_store": "Farma2Go",
+      "best_store_slug": "farma2go",
+      "best_url": "https://farma2go.com/pt/products/sensilis-gel-creme-spf50-fotoprotetor-hidratante-e-refrescante-250ml",
+      "previous_price": 12.45,
+      "discount_pct": 33,
+      "dropped_day": 20808,
+      "verified_live": true
+    },
+    {
+      "ean": "4059729375759",
+      "name": "Catrice Iluminador De Olheiras 010 Light Rose",
+      "brand": "Catrice",
+      "image_url": "https://cdn.shopify.com/s/files/1/0605/1417/2981/files/4059729375759_03.jpg?v=1776696532",
+      "best_price": 2.89,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/catrice-under-eye-brightener-iluminador-de-olheiras-110405.html#variant-0MO24037",
+      "previous_price": 4.19,
+      "discount_pct": 31,
+      "dropped_day": 20809,
       "verified_live": true
     }
   ],
@@ -248,11 +248,11 @@
     },
     {
       "name": "Avène",
-      "products": 836
+      "products": 834
     },
     {
       "name": "Isdin",
-      "products": 828
+      "products": 827
     },
     {
       "name": "Nivea",
@@ -260,7 +260,7 @@
     },
     {
       "name": "La Roche-Posay",
-      "products": 791
+      "products": 792
     }
   ],
   "telegram_alerts": [
@@ -294,7 +294,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 69883,
+    "products": 69901,
     "avg_savings_pct": 29
   },
   "shard_version": "",

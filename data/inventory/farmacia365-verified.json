@@ -3,8 +3,8 @@
   "store_slug": "farmacia365",
   "store_name": "Farmácia 365",
   "store_url": "https://www.farmacia365.pt",
-  "verified_at": "2026-12-21T10:13:53.245Z",
-  "method": "playwright-headless (refresh 2026-12-21)",
+  "verified_at": "2026-12-22T09:55:35.577Z",
+  "method": "playwright-headless (refresh 2026-12-22)",
   "stats": {
     "total": 17,
     "verified": 6,
