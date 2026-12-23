@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T12:34:12.265Z",
-  "seed_total_products": 107238,
+  "generated_at": "2026-12-23T09:44:15.478Z",
+  "seed_total_products": 107232,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -137,16 +137,6 @@
       "best_url": "https://www.farmacia365.pt/la-roche-posay-hyalu-b5-suractivated-serum-coffret-natal-2026"
     },
     {
-      "ean": "8431567752088",
-      "name": "La Roche-Posay Retinol B3 Coffret Cuidado Anti-Idade Sérum + Creme + Protetor Solar",
-      "brand": "La Roche-Posay",
-      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a8747b3a879d_la-roche-posay-retinol-b3-coff-1_1.jpg",
-      "best_price": 35.63,
-      "best_store": "Easyfarma",
-      "best_store_slug": "easyfarma",
-      "best_url": "https://easyfarma.pt/products/la-roche-posay-retinol-b3-serum-coffret-xmas26"
-    },
-    {
       "ean": "3574661540887",
       "name": "Aveeno Dermexa Kit Creme + Gel de Banho",
       "brand": "Aveeno",
@@ -155,6 +145,16 @@
       "best_store": "MegaFarma",
       "best_store_slug": "megafarma",
       "best_url": "https://megafarma.pt/pt-pt/product/aveeno-dermexa-creme-emoliente-200ml-gel-banho-300ml"
+    },
+    {
+      "ean": "3574661879185",
+      "name": "Neutrogena Corpo Pack Loção Hidratante Profunda Hidratação Intensa +",
+      "brand": "Neutrogena",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a2f19e694f15_corpo15_1.jpg",
+      "best_price": 13,
+      "best_store": "WOWFARMA",
+      "best_store_slug": "wowfarma",
+      "best_url": "https://www.wowfarma.pt/neutrogena-corp-hidprof-loc750-400-25"
     }
   ],
   "em_alta": [
@@ -187,44 +187,45 @@
       "verified_live": true
     },
     {
-      "ean": "4006000013640",
-      "name": "Luminous 630 Antimanchas",
-      "brand": "Nivea",
-      "image_url": "https://www.druni.pt/media/catalog/product/1/4/1464392.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 9.99,
-      "best_store": "Auchan",
-      "best_store_slug": "auchan",
-      "best_url": "https://www.auchan.pt/pt/beleza-e-higiene/cremes-de-corpo-e-rosto/cremes-de-rosto/anti-rugas/serum-pos-acne-nivea-cellular-luminous-3em1-30ml/3648857.html",
-      "previous_price": 15,
-      "discount_pct": 33,
-      "dropped_day": 20807,
-      "verified_live": true
-    },
-    {
-      "ean": "8428749914105",
-      "name": "Gel Crema SPF 50+",
-      "brand": "Sensilis",
-      "image_url": "https://www.druni.pt/media/catalog/product/5/7/5799464.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 8.35,
-      "best_store": "Farma2Go",
-      "best_store_slug": "farma2go",
-      "best_url": "https://farma2go.com/pt/products/sensilis-gel-creme-spf50-fotoprotetor-hidratante-e-refrescante-250ml",
-      "previous_price": 12.45,
-      "discount_pct": 33,
-      "dropped_day": 20808,
-      "verified_live": true
-    },
-    {
-      "ean": "4059729375759",
-      "name": "Catrice Iluminador De Olheiras 010 Light Rose",
-      "brand": "Catrice",
-      "image_url": "https://cdn.shopify.com/s/files/1/0605/1417/2981/files/4059729375759_03.jpg?v=1776696532",
-      "best_price": 2.89,
+      "ean": "8721317739378",
+      "name": "Sérum Corporal Overnight Radiance",
+      "brand": "Vaseline",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/5/1560673.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "best_price": 5.14,
       "best_store": "Primor",
       "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/catrice-under-eye-brightener-iluminador-de-olheiras-110405.html#variant-0MO24037",
-      "previous_price": 4.19,
-      "discount_pct": 31,
+      "best_url": "https://pt.primor.eu/pt_pt/vaseline-gluta-hya-serum-corporal-overnight-radiance-129643.html",
+      "previous_price": 7.95,
+      "discount_pct": 35,
+      "dropped_day": 20810,
+      "verified_live": true
+    },
+    {
+      "ean": "4005900868619",
+      "name": "Nivea Body Milk Leite Corporal Nutritivo",
+      "brand": "Nivea",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/n/i/niveabodymilk1_1.jpg",
+      "best_price": 3.55,
+      "best_store": "Auchan",
+      "best_store_slug": "auchan",
+      "best_url": "https://www.auchan.pt/pt/beleza-e-higiene/cremes-de-corpo-e-rosto/cremes-e-oleos/leite-corporal-body-milk-nutritivo-nivea-250-ml/2137.html",
+      "volume_ml": 250,
+      "previous_price": 5.49,
+      "discount_pct": 35,
+      "dropped_day": 20810,
+      "verified_live": true
+    },
+    {
+      "ean": "8429979426109",
+      "name": "Sesderma Hidraloe Contorno de Olhos",
+      "brand": "Sesderma",
+      "image_url": "https://www.cosmeticfan.com/thumb/phpThumb.php?src=../uploads/7473645.png",
+      "best_price": 10.49,
+      "best_store": "Farmácia Gaia Jardim",
+      "best_store_slug": "farmaciagaiajardim",
+      "best_url": "https://www.farmaciagaiajardim.com/products/sesderma-hidraloe-creme-contorno-de-olhos-15ml",
+      "previous_price": 14.99,
+      "discount_pct": 30,
       "dropped_day": 20809,
       "verified_live": true
     }
@@ -232,7 +233,7 @@
   "top_brands": [
     {
       "name": "Clarins",
-      "products": 912
+      "products": 913
     },
     {
       "name": "Essence",
@@ -248,11 +249,11 @@
     },
     {
       "name": "Avène",
-      "products": 836
+      "products": 834
     },
     {
       "name": "Isdin",
-      "products": 828
+      "products": 826
     },
     {
       "name": "Nivea",
@@ -260,7 +261,7 @@
     },
     {
       "name": "La Roche-Posay",
-      "products": 790
+      "products": 791
     }
   ],
   "telegram_alerts": [
@@ -294,7 +295,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 69901,
+    "products": 69934,
     "avg_savings_pct": 29
   },
   "shard_version": "",
