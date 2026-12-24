@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T10:00:19.763Z",
-  "seed_total_products": 107274,
+  "generated_at": "2026-12-24T12:17:59.056Z",
+  "seed_total_products": 107288,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -173,20 +173,6 @@
       "verified_live": true
     },
     {
-      "ean": "3282770389333",
-      "name": "Biology Serum",
-      "brand": "ADERMA",
-      "image_url": "https://www.druni.pt/media/catalog/product/5/7/5799778.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 11.23,
-      "best_store": "Farmácia BemEstar",
-      "best_store_slug": "farmaciabemestar",
-      "best_url": "https://farmaciabemestar.pt/pt-pt/product/a-derma-biology-hyalu-serum-3-em-1-30ml",
-      "previous_price": 18.71,
-      "discount_pct": 40,
-      "dropped_day": 20804,
-      "verified_live": true
-    },
-    {
       "ean": "8721317739378",
       "name": "Sérum Corporal Overnight Radiance",
       "brand": "Vaseline",
@@ -229,6 +215,21 @@
       "discount_pct": 35,
       "dropped_day": 20811,
       "verified_live": true
+    },
+    {
+      "ean": "3600524084882",
+      "name": "Condicionador Elvive Dream Long",
+      "brand": "Elvive",
+      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dwc7a4fede/images/hi-res/003581153.jpg?sw=250&amp;sh=250&amp;sm=fit&amp;bgcolor=FFFFFF",
+      "best_price": 3.99,
+      "best_store": "Auchan",
+      "best_store_slug": "auchan",
+      "best_url": "https://www.auchan.pt/pt/beleza-e-higiene/amaciadores-e-mascaras-de-cabelo/condicionadores/condicionador-elvive-dream-long-300ml/3185234.html",
+      "volume_ml": 300,
+      "previous_price": 6.14,
+      "discount_pct": 35,
+      "dropped_day": 20811,
+      "verified_live": true
     }
   ],
   "top_brands": [
@@ -250,11 +251,11 @@
     },
     {
       "name": "Avène",
-      "products": 834
+      "products": 836
     },
     {
       "name": "Isdin",
-      "products": 826
+      "products": 827
     },
     {
       "name": "Nivea",
