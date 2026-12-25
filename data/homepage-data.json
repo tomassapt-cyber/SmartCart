@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:17:59.056Z",
-  "seed_total_products": 107288,
+  "generated_at": "2026-12-25T10:03:05.008Z",
+  "seed_total_products": 107294,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -13,16 +13,6 @@
       "best_url": "https://www.mycosmetics.pt/products/isdin-fotoprot-ped-f-water-spf50-50ml"
     },
     {
-      "ean": "3606000560833",
-      "name": "Sérum Con Ácido Hialurónico",
-      "brand": "CeraVe",
-      "image_url": "https://www.druni.pt/media/catalog/product/5/8/5801651.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 14.1,
-      "best_store": "WOWFARMA",
-      "best_store_slug": "wowfarma",
-      "best_url": "https://www.wowfarma.pt/cerave-serum-hidratante-acido-hialuronico-30ml.html"
-    },
-    {
       "ean": "7427244506335",
       "name": "Papillon Creme de Rosto Vitamina C",
       "brand": "Papillon",
@@ -33,14 +23,14 @@
       "best_url": "https://www.farmaciabarreiros.com/beleza/rosto/hidratacao-rosto/papillon-creme-de-rosto-vitamina-c-50-ml"
     },
     {
-      "ean": "3372290001805",
-      "name": "Clear Shampoo Anticaspa Couro Cabeludo Seco",
-      "brand": "Lazartigue",
-      "image_url": "https://static.sweetcare.pt/img/prd/max/v-639040894911242383/lazartigue-027113lz_01.jpg",
-      "best_price": 9.81,
-      "best_store": "Pharma24",
-      "best_store_slug": "pharma24",
-      "best_url": "https://www.pharma24.pt/lazartigue-clear-ch-caspa-seca-250ml"
+      "ean": "3606000560833",
+      "name": "Sérum Con Ácido Hialurónico",
+      "brand": "CeraVe",
+      "image_url": "https://www.druni.pt/media/catalog/product/5/8/5801651.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "best_price": 14.1,
+      "best_store": "WOWFARMA",
+      "best_store_slug": "wowfarma",
+      "best_url": "https://www.wowfarma.pt/cerave-serum-hidratante-acido-hialuronico-30ml.html"
     },
     {
       "ean": "3701129804193",
@@ -51,6 +41,16 @@
       "best_store": "Farmaciasdirect",
       "best_store_slug": "farmaciasdirect",
       "best_url": "https://www.farmaciasdirect.pt/products/creme-de-maos-bioderma-atoderm-50-ml"
+    },
+    {
+      "ean": "020714002527",
+      "name": "Esfoliante Esfoliante facial",
+      "brand": "Clinique",
+      "image_url": "https://cdnpt2.primor.eu/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/0/T/0TF00097_1_eb5d.jpg",
+      "best_price": 22.28,
+      "best_store": "Balvera",
+      "best_store_slug": "balvera",
+      "best_url": "https://balvera.pt/produtos/clinique-exfoliating-scrub-1"
     }
   ],
   "bestsellers": [
@@ -127,16 +127,6 @@
       "best_url": "https://www.wowfarma.pt/neutrogena-collagenbankcrspf30-gelcrolh"
     },
     {
-      "ean": "8431567752002",
-      "name": "La Roche-Posay Hyalu B5 Coffret Cuidado Anti-Rugas Hidratante Creme + Sérum + Protetor Solar",
-      "brand": "La Roche-Posay",
-      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a872f16564f8_la-roche-posay-hyalu-b5-coffret-1_1.jpg",
-      "best_price": 37.25,
-      "best_store": "Farmácia 365",
-      "best_store_slug": "farmacia365",
-      "best_url": "https://www.farmacia365.pt/la-roche-posay-hyalu-b5-suractivated-serum-coffret-natal-2026"
-    },
-    {
       "ean": "3574661540887",
       "name": "Aveeno Dermexa Kit Creme + Gel de Banho",
       "brand": "Aveeno",
@@ -145,6 +135,16 @@
       "best_store": "MegaFarma",
       "best_store_slug": "megafarma",
       "best_url": "https://megafarma.pt/pt-pt/product/aveeno-dermexa-creme-emoliente-200ml-gel-banho-300ml"
+    },
+    {
+      "ean": "8431567752002",
+      "name": "La Roche-Posay Hyalu B5 Coffret Cuidado Anti-Rugas Hidratante Creme + Sérum + Protetor Solar",
+      "brand": "La Roche-Posay",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a872f16564f8_la-roche-posay-hyalu-b5-coffret-1_1.jpg",
+      "best_price": 37.25,
+      "best_store": "Farmácia 365",
+      "best_store_slug": "farmacia365",
+      "best_url": "https://www.farmacia365.pt/la-roche-posay-hyalu-b5-suractivated-serum-coffret-natal-2026"
     },
     {
       "ean": "8431567752088",
@@ -170,20 +170,6 @@
       "previous_price": 42.42,
       "discount_pct": 40,
       "dropped_day": 20804,
-      "verified_live": true
-    },
-    {
-      "ean": "8721317739378",
-      "name": "Sérum Corporal Overnight Radiance",
-      "brand": "Vaseline",
-      "image_url": "https://www.druni.pt/media/catalog/product/1/5/1560673.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 5.14,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/vaseline-gluta-hya-serum-corporal-overnight-radiance-129643.html",
-      "previous_price": 7.95,
-      "discount_pct": 35,
-      "dropped_day": 20810,
       "verified_live": true
     },
     {
@@ -230,6 +216,21 @@
       "discount_pct": 35,
       "dropped_day": 20811,
       "verified_live": true
+    },
+    {
+      "ean": "3600523823680",
+      "name": "Champô Elvive Dream Long",
+      "brand": "Elvive",
+      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dwcbfe58a7/images/hi-res/002676529.jpg?sw=250&amp;sh=250&amp;sm=fit&amp;bgcolor=FFFFFF",
+      "best_price": 3.99,
+      "best_store": "Auchan",
+      "best_store_slug": "auchan",
+      "best_url": "https://www.auchan.pt/pt/beleza-e-higiene/champo-e-coloracao/champo-tratamento/champo-elvive-dream-long-400ml/2676524.html",
+      "volume_ml": 400,
+      "previous_price": 6.14,
+      "discount_pct": 35,
+      "dropped_day": 20811,
+      "verified_live": true
     }
   ],
   "top_brands": [
@@ -251,11 +252,11 @@
     },
     {
       "name": "Avène",
-      "products": 836
+      "products": 834
     },
     {
       "name": "Isdin",
-      "products": 827
+      "products": 825
     },
     {
       "name": "Nivea",
@@ -297,7 +298,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 69954,
+    "products": 69826,
     "avg_savings_pct": 28
   },
   "shard_version": "",
