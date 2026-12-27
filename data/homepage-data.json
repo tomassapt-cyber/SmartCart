@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T11:34:48.707Z",
-  "seed_total_products": 107338,
+  "generated_at": "2026-12-27T09:59:05.213Z",
+  "seed_total_products": 107324,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -251,11 +251,11 @@
     },
     {
       "name": "Avène",
-      "products": 836
+      "products": 833
     },
     {
       "name": "Isdin",
-      "products": 826
+      "products": 825
     },
     {
       "name": "Nivea",
@@ -297,7 +297,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 69774,
+    "products": 68251,
     "avg_savings_pct": 28
   },
   "shard_version": "",
