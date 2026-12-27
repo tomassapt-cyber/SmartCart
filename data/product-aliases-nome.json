@@ -1,6 +1,6 @@
 {
  "_comment": "Gerado por scripts/aliases-nome.js — fichas pequenas (1–3 lojas) que são o mesmo produto que uma ficha com mais lojas, pela marca, tamanho e nome (sem CNP). Aplicado na publicação por scripts/dedup-ean-variants.js, depois dos aliases manuais, dos sintéticos e dos do CNP, que mandam. Não editar à mão: corrigir as regras ou acrescentar um par manual.",
- "_gerado": "2026-12-20",
+ "_gerado": "2026-12-27",
  "0020714174231": {
   "aliases": [
    "020714174231"
@@ -110,7 +110,7 @@
    "5600903501540"
   ],
   "reason": [
-   "Oleoban Creme Lavante 450ml + OFERTA Créme Diário 80g (2) ⇄ Oleoban Creme Lavante 450Ml + Creme Diário 80G (7) · 0.75"
+   "Oleoban Creme Lavante 450ml + OFERTA Créme Diário 80g (2) ⇄ Oleoban Creme Lavante 450Ml + Creme Diário 80G (8) · 0.75"
   ]
  },
  "0615908429831": {
@@ -490,7 +490,7 @@
    "farmaciagarcia-rene-furterer-sublime-curl-creme-encaracolador-nut"
   ],
   "reason": [
-   "Rene Furterer Sublime Curl Creme Encaracolador Nutritivo 100ml (1) ⇄ René Furterer Sublime Curl Creme 100ml (27) · 0.60"
+   "Rene Furterer Sublime Curl Creme Encaracolador Nutritivo 100ml (1) ⇄ René Furterer Sublime Curl Creme 100ml (28) · 0.60"
   ]
  },
  "3282770202533": {
@@ -668,7 +668,7 @@
    "3337875903493"
   ],
   "reason": [
-   "CeraVe Skin Renewing Creme Peptídeos 48 g (3) ⇄ Crema Con Péptidos Skin Renewing (44) · 1.00"
+   "CeraVe Skin Renewing Creme Peptídeos 48 g (3) ⇄ Crema Con Péptidos Skin Renewing (45) · 1.00"
   ]
  },
  "3337875904322": {
@@ -676,15 +676,7 @@
    "sweetcare-cerave-locao-hidratante-intensiva-pele-m"
   ],
   "reason": [
-   "Loção Hidratante Intensiva para Pele Muito Seca (2) ⇄ Cerave Loção Hidratante Intensiva 473 mL (42) · 0.60"
-  ]
- },
- "3337875917919": {
-  "aliases": [
-   "3337875917119"
-  ],
-  "reason": [
-   "Skinceuticals A.G.E. Interrupter Ultra Serum, 30 ml (2) ⇄ Skinceuticals AGE Interrupter Ultra Serum 30 ml (21) · 0.75"
+   "Loção Hidratante Intensiva para Pele Muito Seca (2) ⇄ Cerave Loção Hidratante Intensiva 473 mL (43) · 0.60"
   ]
  },
  "3337875932349": {
@@ -740,7 +732,7 @@
    "3380811590103"
   ],
   "reason": [
-   "Clarins Baume Corps Super Hydratante 200ml (1) ⇄ Baume Corps Super Hydratant (12) · 1.00"
+   "Clarins Baume Corps Super Hydratante 200ml (1) ⇄ Baume Corps Super Hydratant (13) · 1.00"
   ]
  },
  "3390150585371": {
@@ -773,6 +765,14 @@
   ],
   "reason": [
    "Dolce &amp; Gabbana The One Men Eau de Toilette 100ml (3) ⇄ Dolce&Gabbana The One For Men Eau de Toilette Spray 100 ml (4) · 0.67"
+  ]
+ },
+ "3433422402461": {
+  "aliases": [
+   "lovemypharma-lipikar-leite"
+  ],
+  "reason": [
+   "Lipikar Leite Hidratante 400 ml (1) ⇄ LA ROCHE-POSAY LIPIKAR LEITE 400ml (16) · 0.67"
   ]
  },
  "3461020003568": {
@@ -852,7 +852,7 @@
    "3504105035679"
   ],
   "reason": [
-   "Mustela Love Welcome Baby Musti Eau de soin perfum�e 50 ml + Peluche (3) ⇄ Mustela Love Welcome Baby Musti Eau De Soin Perfumee 50ml + Peluche (9) · 1.00"
+   "Mustela Love Welcome Baby Musti Eau de soin perfum�e 50 ml + Peluche (3) ⇄ Mustela Love Welcome Baby Musti Eau De Soin Perfumee 50ml + Peluche (10) · 1.00"
   ]
  },
  "3520221619163": {
@@ -1013,6 +1013,14 @@
   ],
   "reason": [
    "Neostrata Skin Active Matrix Support SPF 30 50g (1) ⇄ Neostrata Repair Skin Active Matrix Support FPS 30 50 g (6) · 0.75"
+  ]
+ },
+ "3592619321609": {
+  "aliases": [
+   "3573994006343"
+  ],
+  "reason": [
+   "Dexeril Creme 500 ml (2) ⇄ Creme emoliente de dexeril, 500 ml (3) · 0.67"
   ]
  },
  "3596200056208": {
@@ -1252,7 +1260,7 @@
    "3701129812519"
   ],
   "reason": [
-   "Bioderma Sensibio H2O AR+ Bi-Sérum 30ml (1) ⇄ Bi-Sérum Sensibio AR+ (45) · 0.80"
+   "Bioderma Sensibio H2O AR+ Bi-Sérum 30ml (1) ⇄ Bi-Sérum Sensibio AR+ (46) · 0.80"
   ]
  },
  "3701436924102": {
@@ -1284,7 +1292,7 @@
    "dermis-phyto-7-elixir-cr-dia-universal-50ml"
   ],
   "reason": [
-   "Phyto 7 Elixir Creme de Dia Universal 50ml (1) ⇄ Phyto Paris 7 Elixir Creme de Dia Antifrizz Universal 50 ml (16) · 0.67"
+   "Phyto 7 Elixir Creme de Dia Universal 50ml (2) ⇄ Phyto Paris 7 Elixir Creme de Dia Antifrizz Universal 50 ml (16) · 0.67"
   ]
  },
  "4001638088039": {
@@ -1809,6 +1817,14 @@
    "Haan Refill Crem Mãos Carrot Kick 150ml (1) ⇄ Haan Creme de Mãos Carrot Kick Refill 150 Ml (1) · 1.00"
   ]
  },
+ "5065003990180": {
+  "aliases": [
+   "farmaciagaiajardim-1239061"
+  ],
+  "reason": [
+   "Wild Desodorizante Natural Mini Coco e Baunilha 16 g – Desodorizante de Viagem sem Alumínio (1) ⇄ WILD Desodorizante Natural Mini Coco e Baunilha - 16g (7) · 0.63"
+  ]
+ },
  "5201279073596": {
   "aliases": [
    "5201279016692"
@@ -1862,7 +1878,7 @@
    "5420008531453"
   ],
   "reason": [
-   "Pranarom Circularom Spray Corporal, 75ml. (2) ⇄ PRANAROM CIRCULAROM Spray corporal - pernas leves - 75 ml (4) · 0.60"
+   "Pranarom Circularom Spray Corporal, 75ml. (2) ⇄ PRANAROM CIRCULAROM Spray corporal - pernas leves - 75 ml (5) · 0.60"
   ]
  },
  "5420008538896": {
@@ -1871,14 +1887,6 @@
   ],
   "reason": [
    "Pranarom Aromaforce Bio Spray Purificador de Ar 150 ml (2) ⇄ Pranarom Aromaforce Spray Purificador 150mL (4) · 0.60"
-  ]
- },
- "5420008596346": {
-  "aliases": [
-   "5420008522994"
-  ],
-  "reason": [
-   "Pranarôm Óleo Vegetal Macadâmia Bio 50ml (2) ⇄ Pranarom Óleo Vegetal de Macadâmia Orgânico 50 ml (3) · 0.60"
   ]
  },
  "5425012534957": {
@@ -2087,22 +2095,6 @@
   ],
   "reason": [
    "ELEMIS Pro-Collagen Renewal Sérum Concentrado Anti-rugas 15ml (2) ⇄ Pro-Collagen Renewal Serum  (4) · 0.67"
-  ]
- },
- "7290116972466": {
-  "aliases": [
-   "7290014344921"
-  ],
-  "reason": [
-   "Moroccanoil Champô Controlo do Frizz, 250 ml (2) ⇄ Moroccanoil Frizz Control Shampoo (6) · 1.00"
-  ]
- },
- "7310613105621": {
-  "aliases": [
-   "7340213303189"
-  ],
-  "reason": [
-   "Blistex Protect Plus FPS 30 4,25 g (2) ⇄ Blistex Protect Plus SPF30 Cuidado dos lábios, 4,25 gr (3) · 0.75"
   ]
  },
  "732013251031": {
@@ -2455,6 +2447,14 @@
   ],
   "reason": [
    "Loção Corporal Reparadora Lactovit Lactourea 400ml (2) ⇄ Loção Corporal Lactovit Lactoureia 400 ml (5) · 0.75"
+  ]
+ },
+ "8420471001542": {
+  "aliases": [
+   "manuelaserra-oleo-corporal-rejuvenescedor-intensivo"
+  ],
+  "reason": [
+   "ALQVIMIA ÓLEO CORPORAL REJUVENECEDOR INTENSIVO 150 ml (1) ⇄ Alqvimia Óleo Corporal Rejuvenescedor Intensivo 150Ml. (1) · 1.00"
   ]
  },
  "8420471010827": {
@@ -2888,7 +2888,7 @@
    "sweetcare-cosrx-ac-collection-creme-tratamento-loc"
   ],
   "reason": [
-   "AC Collection Ultimate Spot Cream  (3) ⇄ Ultimate Spot Cream - Cosrx (7) · 0.60"
+   "AC Collection Ultimate Spot Cream  (3) ⇄ Ultimate Spot Cream - Cosrx (8) · 0.60"
   ]
  },
  "8809598453579": {

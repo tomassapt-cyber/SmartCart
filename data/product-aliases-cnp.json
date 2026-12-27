@@ -1,6 +1,6 @@
 {
  "_comment": "Gerado por scripts/aliases-cnp.js — fichas do mesmo produto com códigos de barras diferentes, ligadas pelo mesmo CNP nas farmácias e confirmadas pela marca, tamanho, nome e versão. Aplicado na publicação por scripts/dedup-ean-variants.js, depois dos aliases manuais e dos sintéticos, que mandam. Não editar à mão: corrigir as regras ou acrescentar um par manual.",
- "_gerado": "2026-12-20",
+ "_gerado": "2026-12-27",
  "0083078005726": {
   "aliases": [
    "083078005726"
@@ -79,6 +79,14 @@
   ],
   "reason": [
    "CNP 6946244 · Ducray Bálsamo Labial Keracnyl Repair, reparador dos lábios danificados por tratamentos antiacneicos orais 15 ml (10) ⇄ Ducray Keracnyl Repair Bálsamo Labial 15ml (17)"
+  ]
+ },
+ "3282770072747": {
+  "aliases": [
+   "3282770398267"
+  ],
+  "reason": [
+   "CNP 6966606 · A-Derma Protect Kids Spray Solar Corpo Criança SPF50+ pele frágil ao sol 200ml (11) ⇄ A-Derma Protect Kids Spray Solar Infantil FPS50+ 200 ml (25)"
   ]
  },
  "3282770073072": {
@@ -320,7 +328,7 @@
    "3282770105155"
   ],
   "reason": [
-   "CNP 6968511 · René Furterer Sublime Curl Champô Ativador de Caracóis - 200 mL - F... (9) ⇄ Sublime Curl (20)"
+   "CNP 6968511 · René Furterer Sublime Curl Champô Ativador de Caracóis - 200 mL - F... (9) ⇄ Sublime Curl (21)"
   ]
  },
  "3282770153187": {
@@ -369,6 +377,14 @@
   ],
   "reason": [
    "CNP 6599373 · Klorane Petit Junior Champô Desembaraçador Pêssego 500ml (15) ⇄ Klorane Petit Junior Champô Desembaraçador 500 ml (19)"
+  ]
+ },
+ "3282770206746": {
+  "aliases": [
+   "3282770111538"
+  ],
+  "reason": [
+   "CNP 6828608 · Klorane Petit Junior Champ� Desembara�ador P�ssego (5) ⇄ Klorane Champô Petit Junior Pêssego 200 ml (17)"
   ]
  },
  "3282770207446": {
@@ -582,7 +598,7 @@
    "2009899451571"
   ],
   "reason": [
-   "CNP 7127316 · ROCHE POSAY HYALU B5 SERUM OLHOS 15ML (7) ⇄ Sérum Ojos (46)"
+   "CNP 7127316 · ROCHE POSAY HYALU B5 SERUM OLHOS 15ML (8) ⇄ Sérum Ojos (46)"
   ]
  },
  "3372290000259": {
@@ -632,7 +648,7 @@
    "3701129811467"
   ],
   "reason": [
-   "CNP 6595520 · Sensibio Eye (14) ⇄ Bioderma Sensibio Gel Contorno de Olhos 15 ml (39)"
+   "CNP 6595520 · Sensibio Eye (14) ⇄ Bioderma Sensibio Gel Contorno de Olhos 15 ml (40)"
   ]
  },
  "3401353806399": {
@@ -839,14 +855,6 @@
    "CNP 6633370 · Sérum Vinoperfect Resplandor Antimanchas (3) ⇄ Caudalie Vinoperfect Sérum Luminosidade Anti-Manchas 30 ml (19)"
   ]
  },
- "3522930004523": {
-  "aliases": [
-   "3522930003007"
-  ],
-  "reason": [
-   "CNP 7492520 · Caudalie Resveratrol Lift Fluido Caxemira Redensificador 40ml (8) ⇄ Caudalie Resveratol-Lift Fluido Caxemira Redensificador - 40 mL - F... (35)"
-  ]
- },
  "3522930004554": {
   "aliases": [
    "3522931002214"
@@ -1011,14 +1019,6 @@
   ],
   "reason": [
    "CNP 6241703 · Neostrata Skin Active Tri-Therapy Sérum Lifting - 30mL - Farmácia B... (18) ⇄ Firming Skin Active Tritherapy Lifting Serum (22)"
-  ]
- },
- "3592610001791": {
-  "aliases": [
-   "3592619321609"
-  ],
-  "reason": [
-   "CNP 6205914 · Creme emoliente de dexeril, 500 ml (3) ⇄ Dexeryl Creme Corporal Emoliente 500g (6)"
   ]
  },
  "3606000495395": {
@@ -1418,7 +1418,7 @@
    "5601131016882"
   ],
   "reason": [
-   "CNP 6532564 · Eucerin Pele Sensível Creme Mãos pH 5 - 75ml (5) ⇄ Eucerin pH5 Creme de Mãos 75 mL (29)"
+   "CNP 6532564 · Eucerin Pele Sensível Creme Mãos pH 5 - 75ml (5) ⇄ Eucerin pH5 Creme de Mãos 75 mL (30)"
   ]
  },
  "4006000075716": {
@@ -1583,12 +1583,20 @@
    "CNP 7536011 · Apivita Aqua Beelicious Rotina Hidratante e Refrescante Coffret (6) ⇄ Apivita Aqua Beelicious Coffret Gel-Creme (10)"
   ]
  },
+ "5600069270953": {
+  "aliases": [
+   "5600757718484"
+  ],
+  "reason": [
+   "CNP 6927095 · Bioderma Cicabio Creme SOS Irritações 100ml (3) ⇄ Bioderma Cicabio Creme Reparador 100ml (3)"
+  ]
+ },
  "5600069475235": {
   "aliases": [
    "8019561432313"
   ],
   "reason": [
-   "CNP 6947523 · Saugella Poligyn Emulsão Com Doseador 250 ml (2) ⇄ Saugella Poligyn Emulsao C/Dosead 250ml (20)"
+   "CNP 6947523 · Saugella Poligyn Emulsão Com Doseador 250 ml (3) ⇄ Saugella Poligyn Emulsao C/Dosead 250ml (20)"
   ]
  },
  "5600254210912": {
@@ -1645,14 +1653,6 @@
   ],
   "reason": [
    "CNP 6326587 · Barral Motherprotect Creme Gordo Óleo Amêndoas Doces 200 mL (14) ⇄ Barral Creme de Óleo de Amêndoa MotherProtect 200 ml (14)"
-  ]
- },
- "5600757718484": {
-  "aliases": [
-   "5600069270953"
-  ],
-  "reason": [
-   "CNP 6927095 · Bioderma Cicabio Creme Reparador 100ml (2) ⇄ Bioderma Cicabio Creme SOS Irritações 100ml (3)"
   ]
  },
  "5601653005951": {
@@ -1748,7 +1748,7 @@
    "7610700614679"
   ],
   "reason": [
-   "CNP 7352872 · Rebuçados Ricola Sem Açúcar Flor Sabugueiro 50g (4) ⇄ Ricola Rebucados Sem Acucar Sabugueiro 50 g (10)"
+   "CNP 7352872 · Rebuçados Ricola Sem Açúcar Flor Sabugueiro 50g (4) ⇄ Ricola Rebucados Sem Acucar Sabugueiro 50 g (11)"
   ]
  },
  "7613037029512": {
@@ -2031,6 +2031,14 @@
    "CNP 7467407 · Repaskin Toque Seco SPF 50 facial de Sesderma. 50ml (4) ⇄ Sesderma Repaskin Toque Seco FPS50+ 50 ml (21)"
   ]
  },
+ "8431567726911": {
+  "aliases": [
+   "8431567678067"
+  ],
+  "reason": [
+   "CNP 7560011 · La Roche-posay Lipikar Syndet Ap+ Refil Ecopoup (3) ⇄ La Roche Posay Lipikar Syndet Ap+ 400ml +Refil 400ml (10)"
+  ]
+ },
  "8437015942285": {
   "aliases": [
    "5600060386202"
@@ -2068,7 +2076,7 @@
    "5609238444072"
   ],
   "reason": [
-   "CNP 6932210 · Lactacyd Sensitiv Higiene Intima 250ml (8) ⇄ Higiene Íntima Delicado (34)"
+   "CNP 6932210 · Lactacyd Sensitiv Higiene Intima 250ml (8) ⇄ Higiene Íntima Delicado (35)"
   ]
  },
  "8470001694492": {

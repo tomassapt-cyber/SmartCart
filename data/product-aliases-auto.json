@@ -8,7 +8,7 @@
   ]
  },
  "_comment": "Gerado por scripts/aliases-sinteticos.js — fichas sem EAN (código de loja) que são o mesmo produto que uma ficha com EAN. Aplicado na publicação por scripts/dedup-ean-variants.js, depois dos aliases manuais (data/product-aliases.json), que mandam. Não editar à mão: corrigir as regras ou acrescentar um par manual.",
- "_gerado": "2026-12-20",
+ "_gerado": "2026-12-27",
  "0020714382742": {
   "aliases": [
    "sweetcare-clinique-men-age-defense-contorno-olhos-"
@@ -127,14 +127,6 @@
   ],
   "reason": [
    "The Rejuvenating Night Cream ⇄ Creme de Noite The Rejuvenating Night Cream - 30ML (1.00)"
-  ]
- },
- "0768614178743": {
-  "aliases": [
-   "sweetcare-shiseido-waso-shikulime-desmaquilhante-g"
-  ],
-  "reason": [
-   "Waso Desmaquilhante Gel em Óleo  ⇄ Shiseido Waso Shikulime Gel de limpeza em óleo 125 ml (0.80)"
   ]
  },
  "0817919015175": {
@@ -5463,14 +5455,6 @@
   ],
   "reason": [
    "Hareem Al Sultan Blue Óleo de Perfume Concentrado ⇄ Khadlaj Hareem Al Sultan Blue Concentrated Perfume Oil 35ml (0.75)"
-  ]
- },
- "635494314205": {
-  "aliases": [
-   "skin-skinceuticals-phyto-corrective-serum-30ml"
-  ],
-  "reason": [
-   "SkinCeuticals Phyto Corrective Sérum 30ml ⇄ SkinCeuticals Phyto Corrective Sérum Calmante 30ml (0.75)"
   ]
  },
  "635494348200": {
