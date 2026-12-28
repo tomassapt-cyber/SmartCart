@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T11:42:45.532Z",
-  "seed_total_products": 107342,
+  "generated_at": "2026-12-28T11:04:30.720Z",
+  "seed_total_products": 107325,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -111,10 +111,10 @@
       "name": "Neutrogena Pack Creme Mãos Concentrado + Stick Labial",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/9/6932178.jpg",
-      "best_price": 4.63,
-      "best_store": "Unifarma",
-      "best_store_slug": "unifarma",
-      "best_url": "https://www.unifarma.pt/products/neutrogena-formula-norueguesa-creme-de-maos-concentrado-hidratacao-intensa-50ml"
+      "best_price": 4.35,
+      "best_store": "MegaFarma",
+      "best_store_slug": "megafarma",
+      "best_url": "https://megafarma.pt/pt-pt/product/neutrogena-creme-concentrado-para-maos-stick-labial"
     },
     {
       "ean": "3574661874951",
@@ -158,20 +158,6 @@
     }
   ],
   "em_alta": [
-    {
-      "ean": "8437021807080",
-      "name": "Olistic Women Solução Bebível",
-      "brand": "Olistic",
-      "image_url": "https://cdn.shopify.com/s/files/1/1019/9872/3421/files/21860-0-olistic-for-women-solucao-bebivel-25ml-0703202503401680279.png?v=1780413460",
-      "best_price": 25.45,
-      "best_store": "Farmácia BemEstar",
-      "best_store_slug": "farmaciabemestar",
-      "best_url": "https://farmaciabemestar.pt/pt-pt/product/olistic-for-men-sol-bebivel-25ml-abobora-cucurbita-pepo",
-      "previous_price": 42.42,
-      "discount_pct": 40,
-      "dropped_day": 20804,
-      "verified_live": true
-    },
     {
       "ean": "8721317739378",
       "name": "Sérum Corporal Overnight Radiance",
@@ -230,6 +216,21 @@
       "discount_pct": 35,
       "dropped_day": 20811,
       "verified_live": true
+    },
+    {
+      "ean": "3600523823680",
+      "name": "Champô Elvive Dream Long",
+      "brand": "Elvive",
+      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dwcbfe58a7/images/hi-res/002676529.jpg?sw=250&amp;sh=250&amp;sm=fit&amp;bgcolor=FFFFFF",
+      "best_price": 3.99,
+      "best_store": "Auchan",
+      "best_store_slug": "auchan",
+      "best_url": "https://www.auchan.pt/pt/beleza-e-higiene/champo-e-coloracao/champo-tratamento/champo-elvive-dream-long-400ml/2676524.html",
+      "volume_ml": 400,
+      "previous_price": 6.14,
+      "discount_pct": 35,
+      "dropped_day": 20811,
+      "verified_live": true
     }
   ],
   "top_brands": [
@@ -251,7 +252,7 @@
     },
     {
       "name": "Avène",
-      "products": 835
+      "products": 833
     },
     {
       "name": "Isdin",
@@ -259,7 +260,7 @@
     },
     {
       "name": "Nivea",
-      "products": 814
+      "products": 815
     },
     {
       "name": "La Roche-Posay",
@@ -297,7 +298,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 68251,
+    "products": 68649,
     "avg_savings_pct": 28
   },
   "shard_version": "",
