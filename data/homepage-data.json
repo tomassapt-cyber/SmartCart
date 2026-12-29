@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T14:03:58.727Z",
-  "seed_total_products": 107337,
+  "generated_at": "2026-12-29T10:34:45.341Z",
+  "seed_total_products": 107341,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -37,10 +37,10 @@
       "name": "Bioderma Atoderm Creme de Mãos",
       "brand": "Bioderma",
       "image_url": "https://assets.atida.com/transform/915a1e61-d5e3-4d09-86a9-7b438830bb19/Bioderma-Atoderm-Crema-de-Manos-50-ml",
-      "best_price": 3.79,
-      "best_store": "Farmaciasdirect",
-      "best_store_slug": "farmaciasdirect",
-      "best_url": "https://www.farmaciasdirect.pt/products/creme-de-maos-bioderma-atoderm-50-ml"
+      "best_price": 4.1,
+      "best_store": "Cocooncenter",
+      "best_store_slug": "cocooncenter",
+      "best_url": "https://www.cocooncenter.pt/bioderma-atoderm-creme-ultra-nutritivo-maos-amp-unhas-50-ml/6953.html"
     },
     {
       "ean": "020714002527",
@@ -121,10 +121,10 @@
       "name": "Neutrogena Collagen Bank Coffret Creme SPF + Oferta Creme de Olhos",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/8/68ec01e3918c0_Neutrogenacollagenbankcoffretcremeofertaolhos_1.png",
-      "best_price": 16.36,
-      "best_store": "WOWFARMA",
-      "best_store_slug": "wowfarma",
-      "best_url": "https://www.wowfarma.pt/neutrogena-collagenbankcrspf30-gelcrolh"
+      "best_price": 16.23,
+      "best_store": "Love My Pharma",
+      "best_store_slug": "lovemypharma",
+      "best_url": "https://lovemypharma.com/products/neutrogena-coffret-collagen-bank-creme-spf30-gel-creme-olhos"
     },
     {
       "ean": "8431567752088",
@@ -158,20 +158,6 @@
     }
   ],
   "em_alta": [
-    {
-      "ean": "8721317739378",
-      "name": "Sérum Corporal Overnight Radiance",
-      "brand": "Vaseline",
-      "image_url": "https://www.druni.pt/media/catalog/product/1/5/1560673.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
-      "best_price": 5.14,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/vaseline-gluta-hya-serum-corporal-overnight-radiance-129643.html",
-      "previous_price": 7.95,
-      "discount_pct": 35,
-      "dropped_day": 20810,
-      "verified_live": true
-    },
     {
       "ean": "4005900868619",
       "name": "Nivea Body Milk Leite Corporal Nutritivo",
@@ -231,6 +217,20 @@
       "discount_pct": 35,
       "dropped_day": 20811,
       "verified_live": true
+    },
+    {
+      "ean": "3600524073466",
+      "name": "L'Oréal Men Expert Total Clean Gel de Banho",
+      "brand": "L'Oréal Paris",
+      "image_url": "https://aveirofarma.pt/image/cache/catalog/products/loreal_paris/3600524073466-800x800.jpg",
+      "best_price": 2.44,
+      "best_store": "Primor",
+      "best_store_slug": "primor",
+      "best_url": "https://pt.primor.eu/pt_pt/l-oreal-men-expert-l-oreal-men-expert-pure-carv-o-gel-de-banho-5-em-1-para-homem-71931.html",
+      "previous_price": 3.75,
+      "discount_pct": 35,
+      "dropped_day": 20816,
+      "verified_live": true
     }
   ],
   "top_brands": [
@@ -252,11 +252,11 @@
     },
     {
       "name": "Avène",
-      "products": 835
+      "products": 833
     },
     {
       "name": "Isdin",
-      "products": 826
+      "products": 825
     },
     {
       "name": "Nivea",
@@ -264,7 +264,7 @@
     },
     {
       "name": "La Roche-Posay",
-      "products": 788
+      "products": 789
     }
   ],
   "telegram_alerts": [
@@ -298,7 +298,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 68649,
+    "products": 68747,
     "avg_savings_pct": 28
   },
   "shard_version": "",
