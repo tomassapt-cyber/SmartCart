@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T10:28:45.598Z",
-  "seed_total_products": 107354,
+  "generated_at": "2026-12-30T12:43:15.829Z",
+  "seed_total_products": 107373,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -147,14 +147,14 @@
       "best_url": "https://easyfarma.pt/products/la-roche-posay-retinol-b3-serum-coffret-xmas26"
     },
     {
-      "ean": "3574661879185",
-      "name": "Neutrogena Corpo Pack Loção Hidratante Profunda Hidratação Intensa +",
-      "brand": "Neutrogena",
-      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a2f19e694f15_corpo15_1.jpg",
-      "best_price": 13,
-      "best_store": "WOWFARMA",
-      "best_store_slug": "wowfarma",
-      "best_url": "https://www.wowfarma.pt/neutrogena-corp-hidprof-loc750-400-25"
+      "ean": "8431567752002",
+      "name": "La Roche-Posay Hyalu B5 Coffret Cuidado Anti-Rugas Hidratante Creme + Sérum + Protetor Solar",
+      "brand": "La Roche-Posay",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a872f16564f8_la-roche-posay-hyalu-b5-coffret-1_1.jpg",
+      "best_price": 37.25,
+      "best_store": "Farmácia 365",
+      "best_store_slug": "farmacia365",
+      "best_url": "https://www.farmacia365.pt/la-roche-posay-hyalu-b5-suractivated-serum-coffret-natal-2026"
     }
   ],
   "em_alta": [
@@ -247,16 +247,16 @@
       "products": 878
     },
     {
+      "name": "Avène",
+      "products": 840
+    },
+    {
       "name": "Chicco",
       "products": 840
     },
     {
-      "name": "Avène",
-      "products": 833
-    },
-    {
       "name": "Isdin",
-      "products": 825
+      "products": 826
     },
     {
       "name": "Nivea",
