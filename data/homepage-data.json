@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T13:28:09.097Z",
-  "seed_total_products": 107357,
+  "generated_at": "2026-12-30T10:28:45.598Z",
+  "seed_total_products": 107354,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -121,10 +121,20 @@
       "name": "Neutrogena Collagen Bank Coffret Creme SPF + Oferta Creme de Olhos",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/8/68ec01e3918c0_Neutrogenacollagenbankcoffretcremeofertaolhos_1.png",
-      "best_price": 16.23,
+      "best_price": 16.24,
       "best_store": "Love My Pharma",
       "best_store_slug": "lovemypharma",
       "best_url": "https://lovemypharma.com/products/neutrogena-coffret-collagen-bank-creme-spf30-gel-creme-olhos"
+    },
+    {
+      "ean": "3574661540887",
+      "name": "Aveeno Dermexa Kit Creme + Gel de Banho",
+      "brand": "Aveeno",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/a/v/aveeno_dermexageldebanho_creme.jpg",
+      "best_price": 9,
+      "best_store": "A Tua Farmácia",
+      "best_store_slug": "atuafarmacia",
+      "best_url": "https://www.atuafarmacia.pt/products/aveeno-dermexa-creme-emoliente-200-ml-gel-banho-300-ml"
     },
     {
       "ean": "8431567752088",
@@ -137,24 +147,14 @@
       "best_url": "https://easyfarma.pt/products/la-roche-posay-retinol-b3-serum-coffret-xmas26"
     },
     {
-      "ean": "3574661540887",
-      "name": "Aveeno Dermexa Kit Creme + Gel de Banho",
-      "brand": "Aveeno",
-      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/a/v/aveeno_dermexageldebanho_creme.jpg",
-      "best_price": 9.18,
-      "best_store": "MegaFarma",
-      "best_store_slug": "megafarma",
-      "best_url": "https://megafarma.pt/pt-pt/product/aveeno-dermexa-creme-emoliente-200ml-gel-banho-300ml"
-    },
-    {
-      "ean": "8431567752002",
-      "name": "La Roche-Posay Hyalu B5 Coffret Cuidado Anti-Rugas Hidratante Creme + Sérum + Protetor Solar",
-      "brand": "La Roche-Posay",
-      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a872f16564f8_la-roche-posay-hyalu-b5-coffret-1_1.jpg",
-      "best_price": 37.25,
-      "best_store": "Farmácia 365",
-      "best_store_slug": "farmacia365",
-      "best_url": "https://www.farmacia365.pt/la-roche-posay-hyalu-b5-suractivated-serum-coffret-natal-2026"
+      "ean": "3574661879185",
+      "name": "Neutrogena Corpo Pack Loção Hidratante Profunda Hidratação Intensa +",
+      "brand": "Neutrogena",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a2f19e694f15_corpo15_1.jpg",
+      "best_price": 13,
+      "best_store": "WOWFARMA",
+      "best_store_slug": "wowfarma",
+      "best_url": "https://www.wowfarma.pt/neutrogena-corp-hidprof-loc750-400-25"
     }
   ],
   "em_alta": [
@@ -240,7 +240,7 @@
     },
     {
       "name": "Essence",
-      "products": 908
+      "products": 911
     },
     {
       "name": "L'Oréal Paris",
@@ -252,11 +252,11 @@
     },
     {
       "name": "Avène",
-      "products": 835
+      "products": 833
     },
     {
       "name": "Isdin",
-      "products": 826
+      "products": 825
     },
     {
       "name": "Nivea",
@@ -298,8 +298,8 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 68747,
-    "avg_savings_pct": 28
+    "products": 64731,
+    "avg_savings_pct": 29
   },
   "shard_version": "",
   "idx_version": "",
