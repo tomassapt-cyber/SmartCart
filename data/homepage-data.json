@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T10:20:51.221Z",
-  "seed_total_products": 107901,
+  "generated_at": "2026-12-31T12:58:49.680Z",
+  "seed_total_products": 107910,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -141,20 +141,20 @@
       "name": "La Roche-Posay Retinol B3 Coffret Cuidado Anti-Idade Sérum + Creme + Protetor Solar",
       "brand": "La Roche-Posay",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a8747b3a879d_la-roche-posay-retinol-b3-coff-1_1.jpg",
-      "best_price": 35.63,
-      "best_store": "Easyfarma",
-      "best_store_slug": "easyfarma",
-      "best_url": "https://easyfarma.pt/products/la-roche-posay-retinol-b3-serum-coffret-xmas26"
-    },
-    {
-      "ean": "3574661879185",
-      "name": "Neutrogena Corpo Pack Loção Hidratante Profunda Hidratação Intensa +",
-      "brand": "Neutrogena",
-      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a2f19e694f15_corpo15_1.jpg",
-      "best_price": 13,
+      "best_price": 37.12,
       "best_store": "WOWFARMA",
       "best_store_slug": "wowfarma",
-      "best_url": "https://www.wowfarma.pt/neutrogena-corp-hidprof-loc750-400-25"
+      "best_url": "https://www.wowfarma.pt//products/la-roche-posay-retinol-b3-coffret-renovador-antimanchas"
+    },
+    {
+      "ean": "8431567752002",
+      "name": "La Roche-Posay Hyalu B5 Coffret Cuidado Anti-Rugas Hidratante Creme + Sérum + Protetor Solar",
+      "brand": "La Roche-Posay",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a872f16564f8_la-roche-posay-hyalu-b5-coffret-1_1.jpg",
+      "best_price": 37.25,
+      "best_store": "Farmácia 365",
+      "best_store_slug": "farmacia365",
+      "best_url": "https://www.farmacia365.pt/la-roche-posay-hyalu-b5-suractivated-serum-coffret-natal-2026"
     }
   ],
   "em_alta": [
@@ -247,16 +247,16 @@
       "products": 880
     },
     {
+      "name": "Avène",
+      "products": 840
+    },
+    {
       "name": "Chicco",
       "products": 840
     },
     {
-      "name": "Avène",
-      "products": 838
-    },
-    {
       "name": "Isdin",
-      "products": 825
+      "products": 826
     },
     {
       "name": "Nivea",
@@ -264,7 +264,7 @@
     },
     {
       "name": "La Roche-Posay",
-      "products": 789
+      "products": 788
     }
   ],
   "telegram_alerts": [
