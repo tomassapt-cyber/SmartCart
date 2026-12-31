@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T12:43:15.829Z",
-  "seed_total_products": 107373,
+  "generated_at": "2026-12-31T10:20:51.221Z",
+  "seed_total_products": 107901,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -37,10 +37,10 @@
       "name": "Bioderma Atoderm Creme de Mãos",
       "brand": "Bioderma",
       "image_url": "https://assets.atida.com/transform/915a1e61-d5e3-4d09-86a9-7b438830bb19/Bioderma-Atoderm-Crema-de-Manos-50-ml",
-      "best_price": 4.1,
-      "best_store": "Cocooncenter",
-      "best_store_slug": "cocooncenter",
-      "best_url": "https://www.cocooncenter.pt/bioderma-atoderm-creme-ultra-nutritivo-maos-amp-unhas-50-ml/6953.html"
+      "best_price": 3.95,
+      "best_store": "Farmaciasdirect",
+      "best_store_slug": "farmaciasdirect",
+      "best_url": "https://www.farmaciasdirect.pt/products/creme-de-maos-bioderma-atoderm-50-ml"
     },
     {
       "ean": "020714002527",
@@ -121,10 +121,10 @@
       "name": "Neutrogena Collagen Bank Coffret Creme SPF + Oferta Creme de Olhos",
       "brand": "Neutrogena",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/8/68ec01e3918c0_Neutrogenacollagenbankcoffretcremeofertaolhos_1.png",
-      "best_price": 16.24,
-      "best_store": "Love My Pharma",
-      "best_store_slug": "lovemypharma",
-      "best_url": "https://lovemypharma.com/products/neutrogena-coffret-collagen-bank-creme-spf30-gel-creme-olhos"
+      "best_price": 16.36,
+      "best_store": "WOWFARMA",
+      "best_store_slug": "wowfarma",
+      "best_url": "https://www.wowfarma.pt/neutrogena-collagenbankcrspf30-gelcrolh"
     },
     {
       "ean": "3574661540887",
@@ -147,14 +147,14 @@
       "best_url": "https://easyfarma.pt/products/la-roche-posay-retinol-b3-serum-coffret-xmas26"
     },
     {
-      "ean": "8431567752002",
-      "name": "La Roche-Posay Hyalu B5 Coffret Cuidado Anti-Rugas Hidratante Creme + Sérum + Protetor Solar",
-      "brand": "La Roche-Posay",
-      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a872f16564f8_la-roche-posay-hyalu-b5-coffret-1_1.jpg",
-      "best_price": 37.25,
-      "best_store": "Farmácia 365",
-      "best_store_slug": "farmacia365",
-      "best_url": "https://www.farmacia365.pt/la-roche-posay-hyalu-b5-suractivated-serum-coffret-natal-2026"
+      "ean": "3574661879185",
+      "name": "Neutrogena Corpo Pack Loção Hidratante Profunda Hidratação Intensa +",
+      "brand": "Neutrogena",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a2f19e694f15_corpo15_1.jpg",
+      "best_price": 13,
+      "best_store": "WOWFARMA",
+      "best_store_slug": "wowfarma",
+      "best_url": "https://www.wowfarma.pt/neutrogena-corp-hidprof-loc750-400-25"
     }
   ],
   "em_alta": [
@@ -219,17 +219,17 @@
       "verified_live": true
     },
     {
-      "ean": "3600524073466",
-      "name": "L'Oréal Men Expert Total Clean Gel de Banho",
+      "ean": "3600523959860",
+      "name": "L'Oréal Paris Superliner Perfect Slim 02 Grey Delineador de Olhos com Ponta de Feltro",
       "brand": "L'Oréal Paris",
-      "image_url": "https://aveirofarma.pt/image/cache/catalog/products/loreal_paris/3600524073466-800x800.jpg",
-      "best_price": 2.44,
+      "image_url": "https://aveirofarma.pt/image/cache/catalog/products/loreal_paris/21416_main-800x800.jpg",
+      "best_price": 6.34,
       "best_store": "Primor",
       "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/l-oreal-men-expert-l-oreal-men-expert-pure-carv-o-gel-de-banho-5-em-1-para-homem-71931.html",
-      "previous_price": 3.75,
+      "best_url": "https://pt.primor.eu/pt_pt/l-oreal-paris-perfect-slim-liquid-eyeliner-111070.html#variant-0MO21354",
+      "previous_price": 9.75,
       "discount_pct": 35,
-      "dropped_day": 20816,
+      "dropped_day": 20818,
       "verified_live": true
     }
   ],
@@ -244,19 +244,19 @@
     },
     {
       "name": "L'Oréal Paris",
-      "products": 878
-    },
-    {
-      "name": "Avène",
-      "products": 840
+      "products": 880
     },
     {
       "name": "Chicco",
       "products": 840
     },
     {
+      "name": "Avène",
+      "products": 838
+    },
+    {
       "name": "Isdin",
-      "products": 826
+      "products": 825
     },
     {
       "name": "Nivea",
@@ -264,7 +264,7 @@
     },
     {
       "name": "La Roche-Posay",
-      "products": 788
+      "products": 789
     }
   ],
   "telegram_alerts": [
@@ -298,7 +298,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 64731,
+    "products": 64922,
     "avg_savings_pct": 29
   },
   "shard_version": "",
