@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T12:58:49.680Z",
-  "seed_total_products": 107910,
+  "generated_at": "2027-01-01T10:51:10.515Z",
+  "seed_total_products": 107930,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -141,20 +141,20 @@
       "name": "La Roche-Posay Retinol B3 Coffret Cuidado Anti-Idade Sérum + Creme + Protetor Solar",
       "brand": "La Roche-Posay",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a8747b3a879d_la-roche-posay-retinol-b3-coff-1_1.jpg",
-      "best_price": 37.12,
-      "best_store": "WOWFARMA",
-      "best_store_slug": "wowfarma",
-      "best_url": "https://www.wowfarma.pt//products/la-roche-posay-retinol-b3-coffret-renovador-antimanchas"
+      "best_price": 33.15,
+      "best_store": "Bairro da Saúde",
+      "best_store_slug": "bairro-saude",
+      "best_url": "https://bairrodasaude.pt/products/la-roche-posay-coffret-anti-idade-retinol-b3-1"
     },
     {
-      "ean": "8431567752002",
-      "name": "La Roche-Posay Hyalu B5 Coffret Cuidado Anti-Rugas Hidratante Creme + Sérum + Protetor Solar",
-      "brand": "La Roche-Posay",
-      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a872f16564f8_la-roche-posay-hyalu-b5-coffret-1_1.jpg",
-      "best_price": 37.25,
-      "best_store": "Farmácia 365",
-      "best_store_slug": "farmacia365",
-      "best_url": "https://www.farmacia365.pt/la-roche-posay-hyalu-b5-suractivated-serum-coffret-natal-2026"
+      "ean": "3574661879185",
+      "name": "Neutrogena Corpo Pack Loção Hidratante Profunda Hidratação Intensa +",
+      "brand": "Neutrogena",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a2f19e694f15_corpo15_1.jpg",
+      "best_price": 13,
+      "best_store": "WOWFARMA",
+      "best_store_slug": "wowfarma",
+      "best_url": "https://www.wowfarma.pt/neutrogena-corp-hidprof-loc750-400-25"
     }
   ],
   "em_alta": [
@@ -219,44 +219,45 @@
       "verified_live": true
     },
     {
-      "ean": "3600523959860",
-      "name": "L'Oréal Paris Superliner Perfect Slim 02 Grey Delineador de Olhos com Ponta de Feltro",
-      "brand": "L'Oréal Paris",
-      "image_url": "https://aveirofarma.pt/image/cache/catalog/products/loreal_paris/21416_main-800x800.jpg",
-      "best_price": 6.34,
-      "best_store": "Primor",
-      "best_store_slug": "primor",
-      "best_url": "https://pt.primor.eu/pt_pt/l-oreal-paris-perfect-slim-liquid-eyeliner-111070.html#variant-0MO21354",
-      "previous_price": 9.75,
+      "ean": "3264680050480",
+      "name": "Nuxe Os Icónicos - Conjunto de Produtos de Beleza Essenciais",
+      "brand": "Nuxe",
+      "image_url": "https://farmacianovadamaia.pt/75769-large_default/nuxe-os-iconicos-coffret.jpg",
+      "best_price": 18.14,
+      "best_store": "Bairro da Saúde",
+      "best_store_slug": "bairro-saude",
+      "best_url": "https://bairrodasaude.pt/products/nuxe-coffret-os-iconicos",
+      "volume_ml": 50,
+      "previous_price": 27.9,
       "discount_pct": 35,
-      "dropped_day": 20818,
+      "dropped_day": 20819,
       "verified_live": true
     }
   ],
   "top_brands": [
     {
       "name": "Clarins",
-      "products": 915
+      "products": 916
     },
     {
       "name": "Essence",
-      "products": 911
+      "products": 914
     },
     {
       "name": "L'Oréal Paris",
       "products": 880
     },
     {
-      "name": "Avène",
-      "products": 840
+      "name": "Chicco",
+      "products": 841
     },
     {
-      "name": "Chicco",
-      "products": 840
+      "name": "Avène",
+      "products": 838
     },
     {
       "name": "Isdin",
-      "products": 826
+      "products": 825
     },
     {
       "name": "Nivea",
@@ -298,7 +299,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 64922,
+    "products": 64940,
     "avg_savings_pct": 29
   },
   "shard_version": "",
