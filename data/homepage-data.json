@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T13:31:50.387Z",
-  "seed_total_products": 107951,
+  "generated_at": "2027-01-02T10:04:07.494Z",
+  "seed_total_products": 108614,
   "hero_sponsored": [
     {
       "ean": "8429420230859",
@@ -131,10 +131,10 @@
       "name": "Aveeno Dermexa Kit Creme + Gel de Banho",
       "brand": "Aveeno",
       "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/a/v/aveeno_dermexageldebanho_creme.jpg",
-      "best_price": 9,
-      "best_store": "A Tua Farmácia",
-      "best_store_slug": "atuafarmacia",
-      "best_url": "https://www.atuafarmacia.pt/products/aveeno-dermexa-creme-emoliente-200-ml-gel-banho-300-ml"
+      "best_price": 9.18,
+      "best_store": "MegaFarma",
+      "best_store_slug": "megafarma",
+      "best_url": "https://megafarma.pt/pt-pt/product/aveeno-dermexa-creme-emoliente-200ml-gel-banho-300ml"
     },
     {
       "ean": "8431567752088",
@@ -147,17 +147,32 @@
       "best_url": "https://bairrodasaude.pt/products/la-roche-posay-coffret-anti-idade-retinol-b3-1"
     },
     {
-      "ean": "8431567752002",
-      "name": "La Roche-Posay Hyalu B5 Coffret Cuidado Anti-Rugas Hidratante Creme + Sérum + Protetor Solar",
-      "brand": "La Roche-Posay",
-      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a872f16564f8_la-roche-posay-hyalu-b5-coffret-1_1.jpg",
-      "best_price": 33.15,
-      "best_store": "Bairro da Saúde",
-      "best_store_slug": "bairro-saude",
-      "best_url": "https://bairrodasaude.pt/products/la-roche-posay-coffret-anti-idade-hyalu-b5"
+      "ean": "3574661879185",
+      "name": "Neutrogena Corpo Pack Loção Hidratante Profunda Hidratação Intensa +",
+      "brand": "Neutrogena",
+      "image_url": "https://farmacia.pt/media/catalog/product/cache/d48daf67b0acadf9e1a1252e0e138280/6/a/6a2f19e694f15_corpo15_1.jpg",
+      "best_price": 13,
+      "best_store": "WOWFARMA",
+      "best_store_slug": "wowfarma",
+      "best_url": "https://www.wowfarma.pt/neutrogena-corp-hidprof-loc750-400-25"
     }
   ],
   "em_alta": [
+    {
+      "ean": "3614273010108",
+      "name": "Aqua Super Masque Bounce",
+      "brand": "Biotherm",
+      "image_url": "https://www.druni.pt/media/catalog/product/1/7/1747031.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "best_price": 3.7,
+      "best_store": "Cocooncenter",
+      "best_store_slug": "cocooncenter",
+      "best_url": "https://www.cocooncenter.pt/biotherm-aqua-bounce-flash-mascara-hidratacao-e-preenchimento-31-g/76536.html",
+      "volume_ml": 31,
+      "previous_price": 6.7,
+      "discount_pct": 45,
+      "dropped_day": 20820,
+      "verified_live": true
+    },
     {
       "ean": "4005900868619",
       "name": "Nivea Body Milk Leite Corporal Nutritivo",
@@ -217,21 +232,6 @@
       "discount_pct": 35,
       "dropped_day": 20811,
       "verified_live": true
-    },
-    {
-      "ean": "3264680050480",
-      "name": "Nuxe Os Icónicos - Conjunto de Produtos de Beleza Essenciais",
-      "brand": "Nuxe",
-      "image_url": "https://farmacianovadamaia.pt/75769-large_default/nuxe-os-iconicos-coffret.jpg",
-      "best_price": 18.14,
-      "best_store": "Bairro da Saúde",
-      "best_store_slug": "bairro-saude",
-      "best_url": "https://bairrodasaude.pt/products/nuxe-coffret-os-iconicos",
-      "volume_ml": 50,
-      "previous_price": 27.9,
-      "discount_pct": 35,
-      "dropped_day": 20819,
-      "verified_live": true
     }
   ],
   "top_brands": [
@@ -241,7 +241,7 @@
     },
     {
       "name": "Essence",
-      "products": 914
+      "products": 915
     },
     {
       "name": "L'Oréal Paris",
@@ -249,11 +249,11 @@
     },
     {
       "name": "Chicco",
-      "products": 841
+      "products": 843
     },
     {
       "name": "Avène",
-      "products": 840
+      "products": 838
     },
     {
       "name": "Isdin",
@@ -265,7 +265,7 @@
     },
     {
       "name": "La Roche-Posay",
-      "products": 788
+      "products": 789
     }
   ],
   "telegram_alerts": [
@@ -299,7 +299,7 @@
   ],
   "stats": {
     "stores": 104,
-    "products": 64940,
+    "products": 65182,
     "avg_savings_pct": 29
   },
   "shard_version": "",
